@@ -2476,10 +2476,12 @@
   "https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026",
   "https://www.pushsquare.com/#article-209743",
   "https://www.nintendolife.com/#article-209714",
-  "598DxNXKCWQzLzeNmTDtd"
+  "598DxNXKCWQzLzeNmTDtd",
+  "https://www.eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise",
+  "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
+  "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought"
  ],
  "titles": [
-  "Собираем карманный гардероб",
   "Коллаборация века или просто шутка?",
   "Черная пятница для тренеров",
   "Успеть до праздников",
@@ -2498,7 +2500,8 @@
   "Роботы не заменят самураев",
   "Драконы уходят в отрыв",
   "Четыре часа на один заход",
-  "Легкие деньги до патча"
+  "Легкие деньги до патча",
+  "Одиночки поневоле"
  ],
  "queue": [
   {
@@ -2511,6 +2514,12 @@
    "post": "<b>Легкие деньги до патча</b>\n\nВ GTA Online нашли крайне простой глитч, который позволяет заработать миллион долларов всего за пять минут. Rockstar наверняка быстро прикроет эту лавочку, так что спекулянтам стоит поторопиться.\n\n#новости\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg",
    "ts": "2026-11-28T18:45:41.468960+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Одиночки поневоле</b>\n\nБывший ветеран BioWare Марк Дарrah считает, что EA купила студию ради MMO по Star Wars, хотя легендарный разработчик всегда славился сюжетными RPG. По его словам, издатель годами пытался перевести всё свои франшизы на рельсы сервисных игр, а одиночные проекты воспринимал как второстепенные.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/star-wars-old-republic.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-11-28T20:01:05.589072+00:00",
    "tries": 0
   }
  ],
