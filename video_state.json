@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-07 19:10",
   "2026-11-08 12:00",
   "2026-11-08 19:00",
   "2026-11-09 12:00",
@@ -59,7 +58,8 @@
   "2026-11-27 19:00",
   "2026-11-28 12:00",
   "вручную 2026-11-28 12:04",
-  "2026-11-28 19:00"
+  "2026-11-28 19:00",
+  "2026-11-29 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -136,15 +136,10 @@
   "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before",
   "TTXUCdAUPTC5yHNJECAGzA",
   "https://www.nintendolife.com/#article-209749",
-  "da6ee614-5a48-4565-b4b3-d9c8530bbc0d"
+  "da6ee614-5a48-4565-b4b3-d9c8530bbc0d",
+  "ibuH6fjzJeewcnpvqfyWFP"
  ],
  "topics": [
-  {
-   "ts": "2026-11-14T16:01:50.202827+00:00",
-   "game": "Tom Clancy's Rainbow Six Vegas 2",
-   "title": "Rainbow Six: Vegas 3 в разработке?",
-   "src": "Rumour: Rainbow Six: Vegas 3 Now in the Works at Ubisoft"
-  },
   {
    "ts": "2026-11-15T09:01:40.733059+00:00",
    "game": "Grand Theft Auto VI",
@@ -378,6 +373,12 @@
    "game": "Grand Theft Auto VI",
    "title": "GTA 6: Криминальный профиль — это RPG?",
    "src": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System"
+  },
+  {
+   "ts": "2026-11-29T09:02:19.606821+00:00",
+   "game": "Alien: Isolation 2",
+   "title": "Alien Isolation 2: чужого не убить!",
+   "src": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'"
   }
  ]
 }
