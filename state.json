@@ -2500,10 +2500,11 @@
   "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
   "https://www.nintendolife.com/#article-209727",
   "https://www.rockpapershotgun.com/the-sunday-papers-838",
-  "zHnMXozGwbYM7SmYJy9AJQ"
+  "zHnMXozGwbYM7SmYJy9AJQ",
+  "https://www.pushsquare.com/#article-209697",
+  "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home"
  ],
  "titles": [
-  "Маяк не гасить, жителей держать в узде",
   "Не дождались в Спрингфилде",
   "Не дождались в Спрингфилде",
   "Warframe потянет на сиквел",
@@ -2522,7 +2523,8 @@
   "Королевская пошлина всего в десять баксов",
   "Тень доберется до нового железа",
   "Утонуло в дне оке",
-  "Горе с пожитками"
+  "Горе с пожитками",
+  "Судебный кошмар для блогера"
  ],
  "queue": [
   {
@@ -2536,15 +2538,16 @@
    "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
    "ts": "2026-11-29T11:15:42.875549+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Судебный кошмар для блогера</b>\n\nСоздатели MindsEye из студии Build a Rocket Boy засудили ютубера. Даже в случае победы в суде блогер рискует остаться без крыши над головой из-за огромных издержек.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-11-29T12:45:41.549074+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-11-29T12:30:56.309191+00:00",
  "published": [
-  {
-   "ts": "2026-11-21T12:31:06.687487+00:00",
-   "title": "Пивной кризис в GTA 6",
-   "body": "Журналист IGN решил выпить пива за шесть долларов в GTA 6, но этот безобидный жест неожиданно запустил цепочку хаоса, паники и криминала. Мелкая покупка в открытом мире привела к комичной, но нервной катастрофе."
-  },
   {
    "ts": "2026-11-21T14:01:03.171141+00:00",
    "title": "Полный газ Сакураи",
