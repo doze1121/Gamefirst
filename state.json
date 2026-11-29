@@ -2493,10 +2493,16 @@
   "https://www.nintendolife.com/#article-209760",
   "https://www.gematsu.com/?p=1089841",
   "6cea6d6d-ab63-4e4b-8322-b0c52d530711",
-  "iA369d9MbWDbnuycBXvThe"
+  "iA369d9MbWDbnuycBXvThe",
+  "vbypH5FtDrDtU4pQY984mi",
+  "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+  "https://www.eurogamer.net/all-will-rise-speculative-agency-preview",
+  "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
+  "https://www.nintendolife.com/#article-209727",
+  "https://www.rockpapershotgun.com/the-sunday-papers-838",
+  "zHnMXozGwbYM7SmYJy9AJQ"
  ],
  "titles": [
-  "Десять лет ради одной роли",
   "Маяк не гасить, жителей держать в узде",
   "Не дождались в Спрингфилде",
   "Не дождались в Спрингфилде",
@@ -2515,7 +2521,8 @@
   "Рейман еще поборется",
   "Королевская пошлина всего в десять баксов",
   "Тень доберется до нового железа",
-  "Утонуло в дне оке"
+  "Утонуло в дне оке",
+  "Горе с пожитками"
  ],
  "queue": [
   {
@@ -2528,6 +2535,12 @@
    "post": "<b>Утонуло в дне оке\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg",
    "ts": "2026-11-29T09:45:40.222945+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Горе с пожитками</b>\n\nОгромный срок разработки GTA 6 отчасти объясняется маньячным вниманием к деталям. Rockstar пришлось создавать по три уникальные версии анимаций для каждого предмета, чтобы Джейсон и Люсия могли носить и передавать вещи самыми разными способами.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
+   "ts": "2026-11-29T11:15:42.875549+00:00",
    "tries": 0
   }
  ],
