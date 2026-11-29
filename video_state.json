@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-08 12:00",
   "2026-11-08 19:00",
   "2026-11-09 12:00",
   "2026-11-09 19:00",
@@ -59,7 +58,8 @@
   "2026-11-28 12:00",
   "вручную 2026-11-28 12:04",
   "2026-11-28 19:00",
-  "2026-11-29 12:00"
+  "2026-11-29 12:00",
+  "2026-11-29 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -137,15 +137,10 @@
   "TTXUCdAUPTC5yHNJECAGzA",
   "https://www.nintendolife.com/#article-209749",
   "da6ee614-5a48-4565-b4b3-d9c8530bbc0d",
-  "ibuH6fjzJeewcnpvqfyWFP"
+  "ibuH6fjzJeewcnpvqfyWFP",
+  "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000"
  ],
  "topics": [
-  {
-   "ts": "2026-11-15T09:01:40.733059+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "GTA 6 весит 212 гигабайт!",
-   "src": "GTA 6's 212GB PS5 File Size Prompts Madden NFL 27 to Beg You Not to Delete It"
-  },
   {
    "ts": "2026-11-15T09:11:17.754960+00:00",
    "game": "League of Legends",
@@ -379,6 +374,12 @@
    "game": "Alien: Isolation 2",
    "title": "Alien Isolation 2: чужого не убить!",
    "src": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'"
+  },
+  {
+   "ts": "2026-11-29T16:01:19.985471+00:00",
+   "game": "Assassin's Creed IV: Black Flag",
+   "title": "Реальный клад на полмиллиона от Ubisoft!",
+   "src": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt"
   }
  ]
 }
