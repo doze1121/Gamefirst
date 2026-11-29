@@ -2502,10 +2502,11 @@
   "https://www.rockpapershotgun.com/the-sunday-papers-838",
   "zHnMXozGwbYM7SmYJy9AJQ",
   "https://www.pushsquare.com/#article-209697",
-  "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home"
+  "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+  "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
+  "WFJ5tkMXz2Dwc7xHaMZg67"
  ],
  "titles": [
-  "Не дождались в Спрингфилде",
   "Не дождались в Спрингфилде",
   "Warframe потянет на сиквел",
   "Mii-драйв подвезли в наушники",
@@ -2524,7 +2525,8 @@
   "Тень доберется до нового железа",
   "Утонуло в дне оке",
   "Горе с пожитками",
-  "Судебный кошмар для блогера"
+  "Судебный кошмар для блогера",
+  "Культ без внимания"
  ],
  "queue": [
   {
@@ -2537,6 +2539,12 @@
    "post": "<b>Судебный кошмар для блогера</b>\n\nСоздатели MindsEye из студии Build a Rocket Boy засудили ютубера. Даже в случае победы в суде блогер рискует остаться без крыши над головой из-за огромных издержек.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-11-29T12:45:41.549074+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Культ без внимания</b>\n\nДжон Ромеро в восторге от того, что id Software делает с серией Doom, но создатель легенды считает несправедливым забвение другой культовой франшизы. Геймдизайнер надеется, что студия еще вернется к мрачной вселенной Quake, чей уникальный потенциал нельзя просто так выбрасывать на свалку.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/XUibMxV6viKMp8vQzgpUSc-1583-80.jpg",
+   "ts": "2026-11-29T14:15:41.400806+00:00",
    "tries": 0
   }
  ],
