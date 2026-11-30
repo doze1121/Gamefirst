@@ -2531,10 +2531,11 @@
   "5eb912f1-53ee-40a9-8190-8e2a0980a900",
   "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
   "https://www.nintendolife.com/#article-209716",
-  "xKk9FRuZgaELAKQxhw7U6J"
+  "xKk9FRuZgaELAKQxhw7U6J",
+  "9F7kPMbVbDsgFtDejoMuC4",
+  "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party"
  ],
  "titles": [
-  "Роботы не заменят самураев",
   "Драконы уходят в отрыв",
   "Четыре часа на один заход",
   "Легкие деньги до патча",
@@ -2553,7 +2554,8 @@
   "Играем каждый день",
   "Свобода творчества по-взрослому",
   "В ожидании чужоего триумфа",
-  "Уютные вечера под лампой"
+  "Уютные вечера под лампой",
+  "Dawn of War 4, ремастер Thief и возвращение Rayman"
  ],
  "queue": [
   {
@@ -2566,6 +2568,12 @@
    "post": "<b>Уютные вечера под лампой</b>\n\nСамое время кутаться в плед и обустраивать миниатюрные уголки в новой залипательной головоломке Book Nook. Игра предлагает медитативный крафт и приятное тепло без лишнего стресса. Идеальный антидепрессант для долгих холодных ночей.\n\n#новости\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/wZqQW8aSUCdq6KPccBVPZ8-1920-80.jpg",
    "ts": "2026-11-30T11:15:43.524580+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Dawn of War 4, ремастер Thief и возвращение Rayman</b>\n\nПервая неделя декабря принесла сразу несколько громких поводов для обсуждения. На подходе долгожданные продолжения и ремастеры культовых серий, а также свежие фанатские проекты, способные удивить ветеранов индустрии.\n\n#новости #анонс\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-11-30T12:45:45.461132+00:00",
    "tries": 0
   }
  ],
