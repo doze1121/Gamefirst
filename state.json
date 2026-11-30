@@ -2533,10 +2533,12 @@
   "https://www.nintendolife.com/#article-209716",
   "xKk9FRuZgaELAKQxhw7U6J",
   "9F7kPMbVbDsgFtDejoMuC4",
-  "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party"
+  "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
+  "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+  "https://www.nintendolife.com/#article-209557",
+  "https://www.gematsu.com/?p=1089948"
  ],
  "titles": [
-  "Драконы уходят в отрыв",
   "Четыре часа на один заход",
   "Легкие деньги до патча",
   "Одиночки поневоле",
@@ -2555,7 +2557,8 @@
   "Свобода творчества по-взрослому",
   "В ожидании чужоего триумфа",
   "Уютные вечера под лампой",
-  "Dawn of War 4, ремастер Thief и возвращение Rayman"
+  "Dawn of War 4, ремастер Thief и возвращение Rayman",
+  "Парк снова ждет гостей"
  ],
  "queue": [
   {
@@ -2568,6 +2571,12 @@
    "post": "<b>Dawn of War 4, ремастер Thief и возвращение Rayman</b>\n\nПервая неделя декабря принесла сразу несколько громких поводов для обсуждения. На подходе долгожданные продолжения и ремастеры культовых серий, а также свежие фанатские проекты, способные удивить ветеранов индустрии.\n\n#новости #анонс\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-11-30T12:45:45.461132+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Парк снова ждет гостей</b>\n\nСтудия Frontier Developments анонсировала масштабное дополнение Sanctuary Expansion для экономического симулятора Jurassic World Evolution 3. Игроков жмут новые биомы, улучшенные механики ухода за доисторическими рептилиями и свежие сценарии для развития своего заповедника.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Jurassic-World-3-Sanctuary-Expansion_11-30-26.jpg",
+   "ts": "2026-11-30T14:15:40.188792+00:00",
    "tries": 0
   }
  ],
