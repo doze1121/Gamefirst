@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-09 12:00",
   "2026-11-09 19:00",
   "вручную 2026-11-09 21:27",
   "2026-11-10 12:00",
@@ -59,7 +58,8 @@
   "2026-11-28 19:00",
   "2026-11-29 12:00",
   "2026-11-29 19:00",
-  "2026-11-30 12:00"
+  "2026-11-30 12:00",
+  "2026-11-30 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -139,15 +139,10 @@
   "da6ee614-5a48-4565-b4b3-d9c8530bbc0d",
   "ibuH6fjzJeewcnpvqfyWFP",
   "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
-  "https://www.nintendolife.com/#article-207472"
+  "https://www.nintendolife.com/#article-207472",
+  "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map"
  ],
  "topics": [
-  {
-   "ts": "2026-11-15T16:01:23.996284+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Слил треклист GTA 6?",
-   "src": "The latest GTA 6 leak comes in the form of a 34-song tracklist for GTA 6: The Album, featuring Dua Lipa, Lana Del Rey, Rina Sawayama, and more"
-  },
   {
    "ts": "2026-11-15T16:15:19.023326+00:00",
    "game": "Dune: Awakening",
@@ -381,6 +376,12 @@
    "game": "Fatal Fury: City of the Wolves",
    "title": "Fatal Fury + Tekken!",
    "src": "Fatal Fury: City Of The Wolves Announces Tekken Collab"
+  },
+  {
+   "ts": "2026-11-30T16:01:36.877582+00:00",
+   "game": "The Elder Scrolls VI",
+   "title": "Древние Свитки шесть: где пройдут события?",
+   "src": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\""
   }
  ]
 }
