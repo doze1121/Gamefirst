@@ -2523,10 +2523,13 @@
   "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
   "https://www.pushsquare.com/#article-209758",
   "https://www.pushsquare.com/#article-209757",
-  "https://www.gematsu.com/?p=1089894"
+  "https://www.gematsu.com/?p=1089894",
+  "419f213f-96e0-4337-a58d-cb1dd5c69412",
+  "01d75195-ec6d-426a-b8e1-703cd7a5db39",
+  "1a52dd95-7bd7-4904-bd3c-0b36058a29fd",
+  "p5jCMub6s9Bc9LkWDUJWoi"
  ],
  "titles": [
-  "Косые взгляды и шарлатаны",
   "Мягкий старт нового поколения",
   "Убийца легенды",
   "Спрингфилд остался без ремастера",
@@ -2545,7 +2548,8 @@
   "Война с «мусором» в квестах",
   "Десятилетний спор вокруг принца",
   "Эффект GTA 6",
-  "Ритм приносит прибыль"
+  "Ритм приносит прибыль",
+  "Играем каждый день"
  ],
  "queue": [
   {
@@ -2558,6 +2562,12 @@
    "post": "<b>Ритм приносит прибыль</b>\n\nДуховный наследник Patapon нашел свою аудиторию. Мировые продажи яркого экшена Ratatan от издателя Game перешагнули отметку в 200 тысяч проданных копий.\n\n#релиз\n\n🎮 Первый игровой",
    "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Ratatan-Sales_11-29-26_Top.jpg",
    "ts": "2026-11-30T05:15:44.537063+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Играем каждый день</b>\n\nТодд Говард заверил фанатов, что разработка The Elder Scrolls 6 идет полным ходом и команда уже вовсю тестирует билды. Рано надеяться на скорый релиз с подзаголовком Sentinel, но процесс наконец-то набрал отличную скорость.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/4Taq5FPtXRPzwaftWTkQSf-1920-80.jpg",
+   "ts": "2026-11-30T06:45:43.461168+00:00",
    "tries": 0
   }
  ],
