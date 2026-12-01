@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-09 19:00",
   "вручную 2026-11-09 21:27",
   "2026-11-10 12:00",
   "2026-11-10 19:00",
@@ -59,7 +58,8 @@
   "2026-11-29 12:00",
   "2026-11-29 19:00",
   "2026-11-30 12:00",
-  "2026-11-30 19:00"
+  "2026-11-30 19:00",
+  "2026-12-01 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -140,15 +140,10 @@
   "ibuH6fjzJeewcnpvqfyWFP",
   "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
   "https://www.nintendolife.com/#article-207472",
-  "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map"
+  "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+  "https://www.pushsquare.com/#article-209827"
  ],
  "topics": [
-  {
-   "ts": "2026-11-15T16:15:19.023326+00:00",
-   "game": "Dune: Awakening",
-   "title": "Dune: Awakening без интернета!",
-   "src": "Former survival MMO Dune: Awakening can now be played 'without requiring an Internet connection at any point' as its much requested offline mode arrives"
-  },
   {
    "ts": "2026-11-16T09:01:33.400782+00:00",
    "game": "",
@@ -382,6 +377,12 @@
    "game": "The Elder Scrolls VI",
    "title": "Древние Свитки шесть: где пройдут события?",
    "src": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\""
+  },
+  {
+   "ts": "2026-12-01T09:03:12.337919+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "Карли Рэй Джепсен купила PS5 из-за GTA 6",
+   "src": "Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts"
   }
  ]
 }
