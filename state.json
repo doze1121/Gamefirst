@@ -2582,10 +2582,14 @@
   "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
   "https://www.pushsquare.com/#article-209770",
   "https://www.pushsquare.com/#article-209767",
-  "https://www.gematsu.com/?p=1090128"
+  "https://www.gematsu.com/?p=1090128",
+  "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
+  "https://www.pushsquare.com/#article-209139",
+  "https://www.pushsquare.com/#article-209789",
+  "https://www.nintendolife.com/#article-208850",
+  "https://www.gematsu.com/?p=1090054"
  ],
  "titles": [
-  "Десятилетний спор вокруг принца",
   "Эффект GTA 6",
   "Ритм приносит прибыль",
   "Играем каждый день",
@@ -2604,7 +2608,8 @@
   "Завал из демок",
   "Фабрика безумия от Devolver",
   "Цена каждого шага — прощание",
-  "Новое путешествие розового шарика"
+  "Новое путешествие розового шарика",
+  "Планы выросли вместе с поколением"
  ],
  "queue": [
   {
@@ -2617,6 +2622,12 @@
    "post": "<b>Новое путешествие розового шарика</b>\n\nNintendo определилась со сроками выхода Kirby and the World Beyond. Новое масштабное приключение культового персонажа заглянет на Switch 2 в самом начале весны — 4 марта 2027 года.\n\n#релиз #Nintendo\n\n🎮 Первый игровой",
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Kirby-World-Beyond-Release-Date_12-01-26.jpg",
    "ts": "2026-12-01T14:15:44.513226+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Планы выросли вместе с поколением</b>\n\nЭкшен-RPG Second Stone готовится покорить не только актуальные консоли, но и заглянуть на будущую Nintendo Switch 2. Авторы явно решили охватить максимум аудитории на старте.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Second-Stone-Consoles-Announce_12-01-26.jpg",
+   "ts": "2026-12-01T15:45:41.749913+00:00",
    "tries": 0
   }
  ],
