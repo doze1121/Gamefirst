@@ -2572,10 +2572,19 @@
   "fyPyj6eCcXnQ8iFYMcmiP3",
   "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
   "https://www.nintendolife.com/#article-209777",
-  "https://www.gematsu.com/?p=1089001"
+  "https://www.gematsu.com/?p=1089001",
+  "yo3j9a4nzVpAxmhNsKbCye",
+  "5snd6YWfyThADLCxxqYjnW",
+  "y4fC4nW9yiKQ8XSouQTUpJ",
+  "https://www.eurogamer.net/milki-delivery-now-playing",
+  "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
+  "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+  "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
+  "https://www.pushsquare.com/#article-209770",
+  "https://www.pushsquare.com/#article-209767",
+  "https://www.gematsu.com/?p=1090128"
  ],
  "titles": [
-  "Война с «мусором» в квестах",
   "Десятилетний спор вокруг принца",
   "Эффект GTA 6",
   "Ритм приносит прибыль",
@@ -2594,7 +2603,8 @@
   "Финал эпохи близко",
   "Завал из демок",
   "Фабрика безумия от Devolver",
-  "Цена каждого шага — прощание"
+  "Цена каждого шага — прощание",
+  "Новое путешествие розового шарика"
  ],
  "queue": [
   {
@@ -2607,6 +2617,12 @@
    "post": "<b>Цена каждого шага — прощание</b>\n\nКомпания FuRyu анонсировала ASTERCORD — мрачный экшен в жанре Soulslike. Авторы обещают суровые испытания, где каждая схватка неумолимо приближает неизбежную развязку.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Astercord-Announce_12-01-26.jpg",
    "ts": "2026-12-01T12:45:53.211995+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Новое путешествие розового шарика</b>\n\nNintendo определилась со сроками выхода Kirby and the World Beyond. Новое масштабное приключение культового персонажа заглянет на Switch 2 в самом начале весны — 4 марта 2027 года.\n\n#релиз #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Kirby-World-Beyond-Release-Date_12-01-26.jpg",
+   "ts": "2026-12-01T14:15:44.513226+00:00",
    "tries": 0
   }
  ],
