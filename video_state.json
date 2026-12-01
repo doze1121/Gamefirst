@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-09 21:27",
   "2026-11-10 12:00",
   "2026-11-10 19:00",
   "2026-11-11 12:00",
@@ -59,7 +58,8 @@
   "2026-11-29 19:00",
   "2026-11-30 12:00",
   "2026-11-30 19:00",
-  "2026-12-01 12:00"
+  "2026-12-01 12:00",
+  "2026-12-01 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -141,15 +141,10 @@
   "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
   "https://www.nintendolife.com/#article-207472",
   "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
-  "https://www.pushsquare.com/#article-209827"
+  "https://www.pushsquare.com/#article-209827",
+  "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6"
  ],
  "topics": [
-  {
-   "ts": "2026-11-16T09:01:33.400782+00:00",
-   "game": "",
-   "title": "Xbox Project Helix: ПК-игры на консоли",
-   "src": "Xbox Confirms Project Helix Is 'a Console Capable of Playing Games From Your PC'"
-  },
   {
    "ts": "2026-11-16T16:02:11.196988+00:00",
    "game": "",
@@ -383,6 +378,12 @@
    "game": "Grand Theft Auto VI",
    "title": "Карли Рэй Джепсен купила PS5 из-за GTA 6",
    "src": "Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts"
+  },
+  {
+   "ts": "2026-12-01T16:01:32.202299+00:00",
+   "game": "",
+   "title": "В школах будут учить делать игры!",
+   "src": "England's schools will get a game design GCSE from 2028, so \"young people can get started on building GTA 7, rather than just playing GTA 6\""
   }
  ]
 }
