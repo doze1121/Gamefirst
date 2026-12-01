@@ -2568,10 +2568,13 @@
   "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
   "https://www.pushsquare.com/#article-209772",
   "https://www.nintendolife.com/#article-209775",
-  "https://www.pushsquare.com/#article-209836"
+  "https://www.pushsquare.com/#article-209836",
+  "fyPyj6eCcXnQ8iFYMcmiP3",
+  "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+  "https://www.nintendolife.com/#article-209777",
+  "https://www.gematsu.com/?p=1089001"
  ],
  "titles": [
-  "Культ без внимания",
   "Война с «мусором» в квестах",
   "Десятилетний спор вокруг принца",
   "Эффект GTA 6",
@@ -2590,7 +2593,8 @@
   "Удар мимо кассы",
   "Финал эпохи близко",
   "Завал из демок",
-  "Фабрика безумия от Devolver"
+  "Фабрика безумия от Devolver",
+  "Цена каждого шага — прощание"
  ],
  "queue": [
   {
@@ -2604,15 +2608,16 @@
    "image": "https://images.pushsquare.com/907b21aa12339/1280x720.jpg",
    "ts": "2026-12-01T11:15:39.477271+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Цена каждого шага — прощание</b>\n\nКомпания FuRyu анонсировала ASTERCORD — мрачный экшен в жанре Soulslike. Авторы обещают суровые испытания, где каждая схватка неумолимо приближает неизбежную развязку.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Astercord-Announce_12-01-26.jpg",
+   "ts": "2026-12-01T12:45:53.211995+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-01T12:30:55.353877+00:00",
  "published": [
-  {
-   "ts": "2026-11-23T12:30:57.672579+00:00",
-   "title": "Пополнение в рядах Мстителей",
-   "body": "Хейли Стайнфелд официально вернется к роли Кейт Бишоп в грядущем блокбастере Avengers: Doomsday от Marvel Studios. Актриса присоединилась к звёздному касту картины в самый последний момент."
-  },
   {
    "ts": "2026-11-23T14:01:09.077359+00:00",
    "title": "Каждому по клону",
