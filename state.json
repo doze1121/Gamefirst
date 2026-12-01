@@ -2564,10 +2564,13 @@
   "https://www.gematsu.com/?p=1089943",
   "https://www.nintendolife.com/#article-209773",
   "077669c3-bcde-4f9b-9b20-a836157c9ed8",
-  "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled"
+  "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
+  "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
+  "https://www.pushsquare.com/#article-209772",
+  "https://www.nintendolife.com/#article-209775",
+  "https://www.pushsquare.com/#article-209836"
  ],
  "titles": [
-  "Судебный кошмар для блогера",
   "Культ без внимания",
   "Война с «мусором» в квестах",
   "Десятилетний спор вокруг принца",
@@ -2586,7 +2589,8 @@
   "Праздник с привкусом кроссовера",
   "Удар мимо кассы",
   "Финал эпохи близко",
-  "Завал из демок"
+  "Завал из демок",
+  "Фабрика безумия от Devolver"
  ],
  "queue": [
   {
@@ -2599,6 +2603,12 @@
    "post": "<b>Завал из демок</b>\n\nValve отменила февральский фестиваль «Играм быть» в 2027 году. Компания просто не справляется с гигантским потоком заявок от разработчиков, желающих показать свои пробные версии.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/steam-next-fest-october-2023-logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-12-01T09:45:43.634317+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Фабрика безумия от Devolver</b>\n\nИздатель Devolver Digital анонсировал новое шоу Devolver Direct, которое пройдет уже на этой неделе. На этот раз презентация пройдет в пугающем стиле «Чарли и шоколадной фабрики» с участием маскота по имени Volvy, обещая порцию безумных анонсов и странных трейлеров.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/907b21aa12339/1280x720.jpg",
+   "ts": "2026-12-01T11:15:39.477271+00:00",
    "tries": 0
   }
  ],
