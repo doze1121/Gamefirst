@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-10 12:00",
   "2026-11-10 19:00",
   "2026-11-11 12:00",
   "2026-11-11 19:00",
@@ -59,7 +58,8 @@
   "2026-11-30 12:00",
   "2026-11-30 19:00",
   "2026-12-01 12:00",
-  "2026-12-01 19:00"
+  "2026-12-01 19:00",
+  "2026-12-02 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -142,15 +142,10 @@
   "https://www.nintendolife.com/#article-207472",
   "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
   "https://www.pushsquare.com/#article-209827",
-  "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6"
+  "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6",
+  "d665e1d3-7fc2-4693-8053-7acb2e95799c"
  ],
  "topics": [
-  {
-   "ts": "2026-11-16T16:02:11.196988+00:00",
-   "game": "",
-   "title": "Роберт Паттинсон — новый Джеймс Бонд!",
-   "src": "Robert Pattinson Cast as James Bond in Next 007 Movie"
-  },
   {
    "ts": "2026-11-16T17:11:05.069008+00:00",
    "game": "Persona 6",
@@ -384,6 +379,12 @@
    "game": "",
    "title": "В школах будут учить делать игры!",
    "src": "England's schools will get a game design GCSE from 2028, so \"young people can get started on building GTA 7, rather than just playing GTA 6\""
+  },
+  {
+   "ts": "2026-12-02T09:01:26.945967+00:00",
+   "game": "BioShock",
+   "title": "Bioshock в Xbox Game Pass",
+   "src": "Every BioShock Game Is Coming to Xbox Game Pass This Month"
   }
  ]
 }
