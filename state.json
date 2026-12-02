@@ -2696,10 +2696,22 @@
   "https://www.nintendolife.com/#article-209864",
   "https://news.xbox.com/en-us/?p=228632",
   "https://news.xbox.com/en-us/?p=228640",
-  "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch"
+  "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
+  "tBNYZXkMBgkJfXiD4r4cwM",
+  "WtHDNrWnmj8U88XpVSVNMm",
+  "TzEeqSsbpMy8VqHBaUaTkK",
+  "https://www.rockpapershotgun.com/arkane-arent-out-of-the-woods-yet-and-ubisoft-seemingly-wont-be-the-buyer-but-a-report-suggests-xbox-are-closing-in-on-a-new-deal-for-the-dishonred-studio",
+  "https://www.rockpapershotgun.com/blizzard-form-a-new-team-dedicated-to-their-foundational-warcraft-starcraft-and-diablo-games-as-world-of-warcraft-undergoes-an-executive-producer-switch",
+  "https://www.gematsu.com/?p=1090166",
+  "https://www.pushsquare.com/#article-209885",
+  "https://www.pushsquare.com/#article-209882",
+  "https://www.nintendolife.com/#article-209875",
+  "https://news.xbox.com/en-us/?p=228607",
+  "https://news.xbox.com/en-us/?p=228621",
+  "https://news.xbox.com/en-us/?p=228637",
+  "https://www.nintendolife.com/#article-209960"
  ],
  "titles": [
-  "Праздник с привкусом кроссовера",
   "Удар мимо кассы",
   "Финал эпохи близко",
   "Завал из демок",
@@ -2718,7 +2730,8 @@
   "Замена для Steam Next Fest",
   "Прогрев кремниевых моторов",
   "Ранний доступ для зомби-апокалипсиса",
-  "Ценник за чужие очереди"
+  "Ценник за чужие очереди",
+  "Пустая коробочка за полную цену"
  ],
  "queue": [
   {
@@ -2731,6 +2744,12 @@
    "post": "<b>Ценник за чужие очереди</b>\n\nРелиз тактической RPG Food Devils от Studio Daimon обернулся финансовой катастрофой из-за гигантской очереди на модерацию в Steam. Из-за задержки разработчики накопили долгов более чем на 80 тысяч долларов, а сам запуск прошел намного хуже ожиданий.\n\n#новости #индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/food-devils-open-letter.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-12-02T17:15:46.462938+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Пустая коробочка за полную цену</b>\n\nNintendo огорчила фанатов анонсом физического издания Kirby and the World Beyond для Switch 2. Картридж в коробке практически пустой, а для запуска игры придется скачивать из eShop около 10 ГБ данных.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/70568ed5aa042/1280x720.jpg",
+   "ts": "2026-12-02T18:45:44.824953+00:00",
    "tries": 0
   }
  ],
