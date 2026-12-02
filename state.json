@@ -2709,10 +2709,13 @@
   "https://news.xbox.com/en-us/?p=228607",
   "https://news.xbox.com/en-us/?p=228621",
   "https://news.xbox.com/en-us/?p=228637",
-  "https://www.nintendolife.com/#article-209960"
+  "https://www.nintendolife.com/#article-209960",
+  "CmUUE2e5Tuz2yKzvhKRRoG",
+  "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
+  "https://news.xbox.com/en-us/?p=228535",
+  "https://news.xbox.com/en-us/?p=228710"
  ],
  "titles": [
-  "Удар мимо кассы",
   "Финал эпохи близко",
   "Завал из демок",
   "Фабрика безумия от Devolver",
@@ -2731,7 +2734,8 @@
   "Прогрев кремниевых моторов",
   "Ранний доступ для зомби-апокалипсиса",
   "Ценник за чужие очереди",
-  "Пустая коробочка за полную цену"
+  "Пустая коробочка за полную цену",
+  "Чума возвращается в раннем доступе"
  ],
  "queue": [
   {
@@ -2745,15 +2749,16 @@
    "image": "https://images.nintendolife.com/70568ed5aa042/1280x720.jpg",
    "ts": "2026-12-02T18:45:44.824953+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Чума возвращается в раннем доступе</b>\n\nUndead Labs назвали дату выхода State of Decay 3 в Xbox PC Game Preview. Зомби-песочница отправится покорять ранний доступ 2 марта 2027 года, предлагая игрокам вновь заняться выживанием и строительством общины в суровых условиях.\n\n#релиз #Xbox\n\n🎮 Первый игровой",
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/screen_1-4f4f59f84a0aeff2d9be-1024x576.jpg",
+   "ts": "2026-12-02T20:15:45.805411+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-02T20:01:07.240532+00:00",
  "published": [
-  {
-   "ts": "2026-11-24T20:02:29.046423+00:00",
-   "title": "Звездные тачки на полной скорости",
-   "body": "В декабре аркада Star Wars: Galactic Racer получит масштабное обновление Speed Legends. Разработчики из Fuse Games добавят легендарный спидер Хана Соло и сразу три футуристических транспорта из сериала The Mandalorian. Ч"
-  },
   {
    "ts": "2026-11-25T05:01:00.933562+00:00",
    "title": "Уход в спячку",
