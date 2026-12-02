@@ -2636,10 +2636,11 @@
   "https://news.xbox.com/en-us/?p=228610",
   "https://www.nintendolife.com/#article-209893",
   "https://www.gematsu.com/?p=1090224",
-  "https://www.nintendolife.com/#article-209894"
+  "https://www.nintendolife.com/#article-209894",
+  "https://www.nintendolife.com/#article-209835",
+  "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded"
  ],
  "titles": [
-  "Dawn of War 4, ремастер Thief и возвращение Rayman",
   "Парк снова ждет гостей",
   "Тень доберется до PS5",
   "Консольное наследство Deus Ex",
@@ -2658,7 +2659,8 @@
   "Волка ноги кормят, а наука — воскрешает",
   "Прыжок на вершину стриминга",
   "Тройная порция романтического тира",
-  "Танцующий гость в прямом эфире"
+  "Танцующий гость в прямом эфире",
+  "Одиночный побег без лишних нервов"
  ],
  "queue": [
   {
@@ -2671,6 +2673,12 @@
    "post": "<b>Танцующий гость в прямом эфире</b>\n\nThe Pokémon Company запустила неожиданный стрим на YouTube и Twitch, где загадочный покемон безостановочно отплясывает прямо перед зрителями. Трансляция завершится показом специального видео, посвященного второй части дополнения Dazzling Decorations для Pokémon Pokopia.\n\n#Nintendo #трейлер\n\n🎮 Первый игровой",
    "image": "https://images.nintendolife.com/ae53fa996a961/1280x720.jpg",
    "ts": "2026-12-02T08:15:42.412335+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Одиночный побег без лишних нервов</b>\n\nРазработчики Call of Duty: Modern Warfare 4 наконец-то услышали фанатов и добавили в DMZ долгожданный PvE-режим. Теперь игроки смогут спокойно исследовать карту и эвакуироваться, не опасаясь внезапных нападений со стороны других пользователей.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/modern-warfare-4-dmz-helicopter-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-12-02T09:45:38.850463+00:00",
    "tries": 0
   }
  ],
