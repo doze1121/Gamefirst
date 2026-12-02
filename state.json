@@ -2613,10 +2613,30 @@
   "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
   "https://www.pushsquare.com/#article-209794",
   "https://www.pushsquare.com/#article-209819",
-  "249509a8-5262-441e-a9ef-79da564617c8"
+  "249509a8-5262-441e-a9ef-79da564617c8",
+  "8JZmcbhKdZi9Di7rEi8P3X",
+  "VeN3SDHUHbivdD5y4LVNR3",
+  "awPqMBFQWXe8dEiz7czLcE",
+  "qcP42GU8Cp4suLkwMsp69V",
+  "STmCw3iSpVNDp3dhm9fsmb",
+  "Grao6hFs8K8ByhaLvG8FJX",
+  "UcHJJ9BmJHXyF46iNtSkse",
+  "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
+  "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers",
+  "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+  "https://www.eurogamer.net/world-of-warcraft-talebound-mmo-roguelite",
+  "https://www.pushsquare.com/#article-209828",
+  "https://www.pushsquare.com/#article-209827",
+  "https://www.pushsquare.com/#article-209824",
+  "https://www.pushsquare.com/#article-209811",
+  "https://www.pushsquare.com/#article-209820",
+  "https://www.nintendolife.com/#article-209831",
+  "https://www.nintendolife.com/#article-209829",
+  "https://www.nintendolife.com/#article-209826",
+  "https://news.xbox.com/en-us/?p=228610",
+  "https://www.nintendolife.com/#article-209893"
  ],
  "titles": [
-  "Свобода творчества по-взрослому",
   "В ожидании чужоего триумфа",
   "Уютные вечера под лампой",
   "Dawn of War 4, ремастер Thief и возвращение Rayman",
@@ -2635,7 +2655,8 @@
   "Планы выросли вместе с поколением",
   "Железная дисциплина в виртуальном мире",
   "Две стороны одного преступления",
-  "Волка ноги кормят, а наука — воскрешает"
+  "Волка ноги кормят, а наука — воскрешает",
+  "Прыжок на вершину стриминга"
  ],
  "queue": [
   {
@@ -2648,6 +2669,12 @@
    "post": "<b>Волка ноги кормят, а наука — воскрешает</b>\n\nБиотехнологическая компания Colossal продолжает эксперименты по возвращению исчезнувших видов и объявила о рождении еще двух щенков ужасного волка. Ученые уверены, что подобные проекты помогут не только восстановить древнюю фауну, но и применить эти прорывные технологии для спасения современных вымирающих животных.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assets-prd.ignimgs.com/2026/12/01/colossal-dire-wolf-puppies-1796152770671.jpg?width=1280&format=jpg&auto=webp&quality=80",
    "ts": "2026-12-01T20:15:41.903394+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Прыжок на вершину стриминга</b>\n\nНедавний мультфильм по мотивам Super Mario Galaxy добрался до американского Netflix и моментально взлетел на первую строчку локального топа фильмов. Картина, полная отсылок к культовым играм Nintendo, покорила зрителей всего за сутки после релиза на платформе.\n\n#Nintendo #релиз\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/490e0455c6ec0/1280x720.jpg",
+   "ts": "2026-12-02T05:15:42.014863+00:00",
    "tries": 0
   }
  ],
