@@ -2688,10 +2688,17 @@
   "https://www.nintendolife.com/#article-209869",
   "https://www.nintendolife.com/#article-209872",
   "https://www.nintendolife.com/#article-209866",
-  "https://www.pushsquare.com/#article-209943"
+  "https://www.pushsquare.com/#article-209943",
+  "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
+  "https://www.eurogamer.net/steam-monopoly-player-survey-platform-features",
+  "https://www.rockpapershotgun.com/expectations-have-changed-unknown-worlds-reflect-on-subnautica-2s-early-access-voyage-as-the-huge-tar-trek-update-goes-live",
+  "https://www.nintendolife.com/#article-209879",
+  "https://www.nintendolife.com/#article-209864",
+  "https://news.xbox.com/en-us/?p=228632",
+  "https://news.xbox.com/en-us/?p=228640",
+  "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch"
  ],
  "titles": [
-  "Лезвие рубит планы наотмашь",
   "Праздник с привкусом кроссовера",
   "Удар мимо кассы",
   "Финал эпохи близко",
@@ -2710,7 +2717,8 @@
   "Аналоговый ответ Logitech",
   "Замена для Steam Next Fest",
   "Прогрев кремниевых моторов",
-  "Ранний доступ для зомби-апокалипсиса"
+  "Ранний доступ для зомби-апокалипсиса",
+  "Ценник за чужие очереди"
  ],
  "queue": [
   {
@@ -2723,6 +2731,12 @@
    "post": "<b>Ранний доступ для зомби-апокалипсиса</b>\n\nUndead Labs решила выпустить State of Decay 3 поэтапно. Сначала суровый выживач заглянет в ранний доступ на ПК уже 2 марта 2027 года, а полноценный релиз на консолях состоится позже.\n\n#анонс #трейлер\n\n🎮 Первый игровой",
    "image": "https://images.pushsquare.com/c8f72138476c2/1280x720.jpg",
    "ts": "2026-12-02T15:45:49.464725+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Ценник за чужие очереди</b>\n\nРелиз тактической RPG Food Devils от Studio Daimon обернулся финансовой катастрофой из-за гигантской очереди на модерацию в Steam. Из-за задержки разработчики накопили долгов более чем на 80 тысяч долларов, а сам запуск прошел намного хуже ожиданий.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/food-devils-open-letter.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-12-02T17:15:46.462938+00:00",
    "tries": 0
   }
  ],
