@@ -2800,10 +2800,19 @@
   "https://www.pushsquare.com/#article-209947",
   "https://news.xbox.com/en-us/?p=228540",
   "QTyeRLipDUBQfztxppWUXV",
-  "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+  "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+  "ada8e873-9375-452e-86a6-6b73d67842a6",
+  "5133648e-a0b9-43a3-9299-ebbfdb207281",
+  "8caf7c0a-e5a1-4e91-aae7-ed80a5e7a77e",
+  "1c7d2572-1e65-4f68-982d-f8d77683be3d",
+  "o9Za39t4z7CCofYeNbBsah",
+  "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
+  "https://www.gematsu.com/?p=1090325",
+  "https://news.xbox.com/en-us/?p=228655",
+  "https://news.xbox.com/en-us/?p=228699",
+  "6zGM2ciWEE9XugBh5eJkDN"
  ],
  "titles": [
-  "Тройная порция романтического тира",
   "Танцующий гость в прямом эфире",
   "Одиночный побег без лишних нервов",
   "Аналоговый ответ Logitech",
@@ -2822,7 +2831,8 @@
   "Охота на блогеров отменяется",
   "Охота на ведьм срывается в судах",
   "Ведьмак возвращается на сцену",
-  "Halo уходит к Activision"
+  "Halo уходит к Activision",
+  "Трактирщик вместо дракона"
  ],
  "queue": [
   {
@@ -2836,15 +2846,16 @@
    "image": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-12-03T18:45:43.820851+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Трактирщик вместо дракона</b>\n\nВ анонсированном симуляторе Dungeons & Dragons: Long Rest Tavern игрокам предлагают отдохнуть от героических подвигов и заняться управлением таверной для приключенцев. Здесь придется смешивать необычные коктейли вроде змеиного зелья и выслушивать байки уставших странников.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/R7RvcfvkEc45CP6ZLuTJo3-2200-80.png",
+   "ts": "2026-12-03T20:15:40.048316+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-03T20:01:06.511306+00:00",
  "published": [
-  {
-   "ts": "2026-11-25T20:01:08.715326+00:00",
-   "title": "Веселье отменяется",
-   "body": "Разработчики World of Warcraft: Forever тихо прикрыли имбовое зачарование для оружия, которое делало AoE-заклинания невероятно мощными. Свежий хотфикс внезапно испортил жизнь многим кастерам, лишив их главного козыря в б"
-  },
   {
    "ts": "2026-11-26T05:01:04.164602+00:00",
    "title": "Новый уровень для хардкорного платформера",
