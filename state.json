@@ -2777,10 +2777,23 @@
   "https://www.nintendolife.com/#article-209937",
   "https://www.nintendolife.com/#article-208531",
   "https://www.nintendolife.com/#article-209931",
-  "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims"
+  "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims",
+  "CxRkNfJBWYssaWeHVRbSK9",
+  "5VNfLuqkg2EVNfhGzkWPWW",
+  "swPuUefnp8ekbDYtweJjTo",
+  "xgmWB9Mvwjw9dxTeRNuWsG",
+  "m9sfhcxD8hfJHUfs2cAiTZ",
+  "rEqf5joAbep7MqiFmCbSLQ",
+  "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
+  "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
+  "https://www.gematsu.com/?p=1089685",
+  "https://www.pushsquare.com/#article-209949",
+  "https://www.pushsquare.com/#article-209946",
+  "https://www.nintendolife.com/#article-209925",
+  "https://www.nintendolife.com/#article-209921",
+  "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
  ],
  "titles": [
-  "Волка ноги кормят, а наука — воскрешает",
   "Прыжок на вершину стриминга",
   "Тройная порция романтического тира",
   "Танцующий гость в прямом эфире",
@@ -2799,7 +2812,8 @@
   "Защита от взлома не дремлет",
   "Ушли от Xbox к зомби-хиту",
   "Охота на блогеров отменяется",
-  "Охота на ведьм срывается в судах"
+  "Охота на ведьм срывается в судах",
+  "Ведьмак возвращается на сцену"
  ],
  "queue": [
   {
@@ -2812,6 +2826,12 @@
    "post": "<b>Охота на ведьм срывается в судах</b>\n\nСтудия Build a Rocket Boy тихо удалила из экшена MindsEye миссию Blacklisted, которая должна была доказать теорию о «саботаже» игры на релизе. Проект столкнулся с разгромными оценками, а руководство компании решило судиться с блогерами, но теперь разработчики сами увязли в юридических разборках и административных проблемах.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/mindseye-blacklisted-mission-alleged-sabotage-theme-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-12-03T15:45:41.082632+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Ведьмак возвращается на сцену</b>\n\nПохоже, на следующей церемонии The Game Awards нас ждет свежий показ долгожданной The Witcher 4 от CD Projekt Red. Судя по всему, разработчики готовы приоткрыть завесу тайны над новым проектом серии.\n\n#анонс #трейлер\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-12-03T17:15:46.318358+00:00",
    "tries": 0
   }
  ],
