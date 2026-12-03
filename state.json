@@ -2753,10 +2753,18 @@
   "https://www.rockpapershotgun.com/cyberpunk-2077-modders-jam-edgerunners-2s-capri-into-vs-busy-brain-in-case-you-fancy-another-misbehaving-construct-with-its-own-quests-and-quirks",
   "https://www.pushsquare.com/#article-209913",
   "https://www.nintendolife.com/#article-209906",
-  "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date"
+  "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
+  "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
+  "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+  "https://www.pushsquare.com/#article-209918",
+  "https://www.pushsquare.com/#article-209917",
+  "https://www.pushsquare.com/#article-209915",
+  "https://www.nintendolife.com/#article-209926",
+  "https://www.nintendolife.com/#article-209586",
+  "https://www.nintendolife.com/#article-209907",
+  "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit"
  ],
  "titles": [
-  "Железная дисциплина в виртуальном мире",
   "Две стороны одного преступления",
   "Волка ноги кормят, а наука — воскрешает",
   "Прыжок на вершину стриминга",
@@ -2775,7 +2783,8 @@
   "Новый полет откладывается",
   "Парный размах вместо тройного",
   "Защита от взлома не дремлет",
-  "Ушли от Xbox к зомби-хиту"
+  "Ушли от Xbox к зомби-хиту",
+  "Охота на блогеров отменяется"
  ],
  "queue": [
   {
@@ -2788,6 +2797,12 @@
    "post": "<b>Ушли от Xbox к зомби-хиту</b>\n\nСтудия Undead Labs рассталась с Microsoft и нашла нового издателя в лице Secret Mode. Теперь долгострой State of Decay 3 планируют выпустить в ранний доступ Steam 2 марта 2027 года.\n\n#новости #индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-12-03T12:45:44.942909+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Охота на блогеров отменяется</b>\n\nРазработчики Build a Rocket Boy тихо вырезали из MindsEye скандальное задание Blacklisted. По сюжету игрокам нужно было преследовать инфлюенсера, но в реальности студия использовала этот образ для оправдания собственных неудач на фоне судебных разбирательств.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/MindsEye-header-showing-a-male-character-bathed-in-a-red-light.jfif?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-12-03T14:15:45.729550+00:00",
    "tries": 0
   }
  ],
