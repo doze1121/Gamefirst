@@ -2743,10 +2743,19 @@
   "https://www.gematsu.com/?p=1087165",
   "https://www.pushsquare.com/#article-209850",
   "https://www.nintendolife.com/#article-209552",
-  "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00"
+  "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
+  "gCuHdZmEvgERptKFVoooXS",
+  "bjJxuWuQSRNfSopwa7xWNi",
+  "AnCVGW6Hh73zBfwPga29Lj",
+  "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
+  "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade",
+  "https://www.rockpapershotgun.com/screamer-2026-is-an-unlikely-revamp-and-an-unexpectedly-captivating-arcade-racer",
+  "https://www.rockpapershotgun.com/cyberpunk-2077-modders-jam-edgerunners-2s-capri-into-vs-busy-brain-in-case-you-fancy-another-misbehaving-construct-with-its-own-quests-and-quirks",
+  "https://www.pushsquare.com/#article-209913",
+  "https://www.nintendolife.com/#article-209906",
+  "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date"
  ],
  "titles": [
-  "Планы выросли вместе с поколением",
   "Железная дисциплина в виртуальном мире",
   "Две стороны одного преступления",
   "Волка ноги кормят, а наука — воскрешает",
@@ -2765,7 +2774,8 @@
   "Призрак западного релиза",
   "Новый полет откладывается",
   "Парный размах вместо тройного",
-  "Защита от взлома не дремлет"
+  "Защита от взлома не дремлет",
+  "Ушли от Xbox к зомби-хиту"
  ],
  "queue": [
   {
@@ -2779,15 +2789,16 @@
    "image": "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-12-03T11:15:48.606116+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Ушли от Xbox к зомби-хиту</b>\n\nСтудия Undead Labs рассталась с Microsoft и нашла нового издателя в лице Secret Mode. Теперь долгострой State of Decay 3 планируют выпустить в ранний доступ Steam 2 марта 2027 года.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-12-03T12:45:44.942909+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-03T12:31:08.647729+00:00",
  "published": [
-  {
-   "ts": "2026-11-25T12:31:10.996753+00:00",
-   "title": "Работаем на почки",
-   "body": "Создатель головоломки BOKURA студия Tokoronyori анонсировала необычный проект renal spring: Focus as a Kidney. Это настольная игра для ПК, которая сочетает элементы симулятора продуктивности и заботы о здоровье организма"
-  },
   {
    "ts": "2026-11-25T14:01:09.959045+00:00",
    "title": "Плавнее, чем у конкурента",
