@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-11 12:00",
   "2026-11-11 19:00",
   "вручную 2026-11-11 21:44",
   "вручную 2026-11-11 21:53",
@@ -59,7 +58,8 @@
   "2026-12-01 12:00",
   "2026-12-01 19:00",
   "2026-12-02 12:00",
-  "2026-12-02 19:00"
+  "2026-12-02 19:00",
+  "2026-12-03 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -144,15 +144,10 @@
   "https://www.pushsquare.com/#article-209827",
   "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6",
   "d665e1d3-7fc2-4693-8053-7acb2e95799c",
-  "rEqf5joAbep7MqiFmCbSLQ"
+  "rEqf5joAbep7MqiFmCbSLQ",
+  "cdee3e94-66d6-4bf7-9656-df5effc22938"
  ],
  "topics": [
-  {
-   "ts": "2026-11-17T09:01:42.171720+00:00",
-   "game": "Pokémon GO",
-   "title": "Сова из Дуолинго захватывает Покемон Го!",
-   "src": "There Really Is No Escape From The Duolingo Owl, Who Will Soon Join Pokémon Go"
-  },
   {
    "ts": "2026-11-17T16:01:49.455000+00:00",
    "game": "Grand Theft Auto VI",
@@ -386,6 +381,12 @@
    "game": "State of Decay 3",
    "title": "State of Decay 3 выходит в ранний доступ!",
    "src": "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date"
+  },
+  {
+   "ts": "2026-12-03T09:01:42.653005+00:00",
+   "game": "Tekken 8",
+   "title": "103-летняя бабушка играет в Теккен 8!",
+   "src": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens"
   }
  ]
 }
