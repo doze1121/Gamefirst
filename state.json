@@ -2734,10 +2734,18 @@
   "https://www.gematsu.com/?p=1090025",
   "GZnQ7R7gD9DfuvBRFy9eW9",
   "https://www.gematsu.com/?p=1090373",
-  "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists"
+  "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+  "https://www.eurogamer.net/rayman-legends-retold-review",
+  "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+  "https://www.rockpapershotgun.com/despite-seemingly-healthy-margins-crusader-kings-pub-paradox-are-trying-out-quiet-layoffs-by-offering-swedish-staff-a-voluntary-severance-program",
+  "https://www.gematsu.com/?p=1090235",
+  "https://www.gematsu.com/?p=1090022",
+  "https://www.gematsu.com/?p=1087165",
+  "https://www.pushsquare.com/#article-209850",
+  "https://www.nintendolife.com/#article-209552",
+  "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00"
  ],
  "titles": [
-  "Новое путешествие розового шарика",
   "Планы выросли вместе с поколением",
   "Железная дисциплина в виртуальном мире",
   "Две стороны одного преступления",
@@ -2756,7 +2764,8 @@
   "Питомцы на экранах смартфонов",
   "Призрак западного релиза",
   "Новый полет откладывается",
-  "Парный размах вместо тройного"
+  "Парный размах вместо тройного",
+  "Защита от взлома не дремлет"
  ],
  "queue": [
   {
@@ -2769,6 +2778,12 @@
    "post": "<b>Парный размах вместо тройного</b>\n\nИзначально GTA 6 должна была продолжить формулу GTA 5 с тремя главными героями. Однако в процессе разработки в Rockstar случился тот самый переломный момент, который подарил нам историю любви Джейсона и Люсии.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-12-03T09:45:42.679463+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Защита от взлома не дремлет</b>\n\nSony выпустила очередное системное обновление для PS5 весом более гигабайта. Традиционно в описании прописаны лишь стандартные улучшения производительности и стабильности, но за ними кроется очередная попытка закрыть уязвимости для джейлбрейка.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-12-03T11:15:48.606116+00:00",
    "tries": 0
   }
  ],
