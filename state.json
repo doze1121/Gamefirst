@@ -2791,10 +2791,18 @@
   "https://www.pushsquare.com/#article-209946",
   "https://www.nintendolife.com/#article-209925",
   "https://www.nintendolife.com/#article-209921",
-  "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
+  "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
+  "nktDSPpdCVVaEjs9vpg76j",
+  "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
+  "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
+  "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
+  "https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries",
+  "https://www.pushsquare.com/#article-209947",
+  "https://news.xbox.com/en-us/?p=228540",
+  "QTyeRLipDUBQfztxppWUXV",
+  "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
  ],
  "titles": [
-  "Прыжок на вершину стриминга",
   "Тройная порция романтического тира",
   "Танцующий гость в прямом эфире",
   "Одиночный побег без лишних нервов",
@@ -2813,7 +2821,8 @@
   "Ушли от Xbox к зомби-хиту",
   "Охота на блогеров отменяется",
   "Охота на ведьм срывается в судах",
-  "Ведьмак возвращается на сцену"
+  "Ведьмак возвращается на сцену",
+  "Halo уходит к Activision"
  ],
  "queue": [
   {
@@ -2827,15 +2836,16 @@
    "image": "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "ts": "2026-12-03T17:15:46.318358+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Halo уходит к Activision</b>\n\nMicrosoft устроила масштабную перестройку внутри Xbox: серия Halo передана Activision, а прежняя команда фактически распущена. Разрабатывать следующую часть франшизы теперь будет новосозданная студия из ветеранов индустрии.\n\n#индустрия #Xbox\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "ts": "2026-12-03T18:45:43.820851+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-03T18:30:57.768125+00:00",
  "published": [
-  {
-   "ts": "2026-11-25T18:31:12.185423+00:00",
-   "title": "Дефицит по заказу Вайс-Сити",
-   "body": "Релиз GTA 6 спровоцировал настоящий ажиотаж в США, из-за чего купить консоль перед Черной пятницей стало почти невыполнимой задачей. Запасы PS5 в крупнейших магазинах и на PS Direct моментально испарились, и Sony с трудо"
-  },
   {
    "ts": "2026-11-25T20:01:08.715326+00:00",
    "title": "Веселье отменяется",
