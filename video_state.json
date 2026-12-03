@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-11 19:00",
   "вручную 2026-11-11 21:44",
   "вручную 2026-11-11 21:53",
   "2026-11-12 12:00",
@@ -59,7 +58,8 @@
   "2026-12-01 19:00",
   "2026-12-02 12:00",
   "2026-12-02 19:00",
-  "2026-12-03 12:00"
+  "2026-12-03 12:00",
+  "2026-12-03 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -145,15 +145,10 @@
   "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6",
   "d665e1d3-7fc2-4693-8053-7acb2e95799c",
   "rEqf5joAbep7MqiFmCbSLQ",
-  "cdee3e94-66d6-4bf7-9656-df5effc22938"
+  "cdee3e94-66d6-4bf7-9656-df5effc22938",
+  "https://www.pushsquare.com/#article-210008"
  ],
  "topics": [
-  {
-   "ts": "2026-11-17T16:01:49.455000+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Школы готовятся к релизу GTA 6!",
-   "src": "Warnings, Encouragement, and Gift Cards: How Schools Are Preparing for Mass Absences on GTA 6 Launch Day"
-  },
   {
    "ts": "2026-11-17T16:20:58.035771+00:00",
    "game": "",
@@ -387,6 +382,12 @@
    "game": "Tekken 8",
    "title": "103-летняя бабушка играет в Теккен 8!",
    "src": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens"
+  },
+  {
+   "ts": "2026-12-03T16:01:57.654934+00:00",
+   "game": "The Witcher 4",
+   "title": "Ведьмак четыре на The Game Awards!",
+   "src": "The Witcher 4 Teased for The Game Awards Next Week"
   }
  ]
 }
