@@ -266,14 +266,17 @@ def send_telegram(text, image):
 # Если VK_TOKEN и VK_GROUP_ID не заданы, публикация в ВК просто пропускается.
 VK_TOKEN = os.getenv("VK_TOKEN")
 VK_GROUP_ID = (os.getenv("VK_GROUP_ID") or "").strip().lstrip("-")  # число, без минуса
+# Токен сообщества не умеет загружать фото на стену (ошибка 27), для картинок нужен
+# токен администратора группы (права photos, wall, offline). Он необязателен.
+VK_USER_TOKEN = os.getenv("VK_USER_TOKEN")
 VK_API = "https://api.vk.com/method/"
 VK_VERSION = "5.199"
 
 
-def vk(method, **params):
+def vk(method, _token=None, **params):
     r = requests.post(
         VK_API + method,
-        data={**params, "access_token": VK_TOKEN, "v": VK_VERSION},
+        data={**params, "access_token": _token or VK_TOKEN, "v": VK_VERSION},
         timeout=30,
     )
     data = r.json()
@@ -309,12 +312,13 @@ def vk_upload_photo(image_url):
     im.save(buf, "JPEG", quality=90)
     buf.seek(0)
 
-    server = vk("photos.getWallUploadServer", group_id=VK_GROUP_ID)
+    server = vk("photos.getWallUploadServer", _token=VK_USER_TOKEN, group_id=VK_GROUP_ID)
     up = requests.post(
         server["upload_url"], files={"photo": ("photo.jpg", buf, "image/jpeg")}, timeout=60
     ).json()
     saved = vk(
         "photos.saveWallPhoto",
+        _token=VK_USER_TOKEN,
         group_id=VK_GROUP_ID,
         photo=up["photo"],
         server=up["server"],
@@ -334,7 +338,7 @@ def send_vk(text, image):
             "from_group": 1,
             "message": html_to_vk_text(text),
         }
-        if image:
+        if image and VK_USER_TOKEN:
             try:
                 params["attachments"] = vk_upload_photo(image)
             except Exception as ex:
