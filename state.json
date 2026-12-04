@@ -2841,10 +2841,17 @@
   "https://www.pushsquare.com/#article-210001",
   "https://www.nintendolife.com/#article-210006",
   "https://www.nintendolife.com/#article-210004",
-  "https://www.eurogamer.net/dressmaker-review"
+  "https://www.eurogamer.net/dressmaker-review",
+  "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+  "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
+  "https://www.pushsquare.com/#article-209997",
+  "https://www.pushsquare.com/#article-210008",
+  "https://www.pushsquare.com/#article-209996",
+  "https://www.nintendolife.com/#article-210011",
+  "https://news.xbox.com/en-us/?p=228715",
+  "https://www.pushsquare.com/#article-210079"
  ],
  "titles": [
-  "Пустая коробочка за полную цену",
   "Чума возвращается в раннем доступе",
   "Питомцы на экранах смартфонов",
   "Призрак западного релиза",
@@ -2863,7 +2870,8 @@
   "Прыжки с УПМ и гиганты",
   "Тихий час для разработчиков Resident Evil Requiem",
   "В",
-  "Ностальгия по нулевым в новом симуляторе"
+  "Ностальгия по нулевым в новом симуляторе",
+  "Новый рекорд скорости для культовой серии"
  ],
  "queue": [
   {
@@ -2879,15 +2887,17 @@
    "link": "https://www.eurogamer.net/dressmaker-review",
    "ts": "2026-12-04T14:15:57.750118+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Новый рекорд скорости для культовой серии</b>\n\nСоздатель серии Кадзунори Ямаути уверен, что Gran Turismo 7 стала самой продаваемой частью во всей истории франшизы. Гоночный симулятор для PlayStation смог обойти даже золотую эпоху прошлых поколений консоли.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/7cd10b9fac28b/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator",
+   "ts": "2026-12-04T15:45:44.645714+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-04T15:30:56.622454+00:00",
  "published": [
-  {
-   "ts": "2026-11-26T15:30:56.661753+00:00",
-   "title": "Лавочку прикрыли",
-   "body": "Blizzard экстренно изменила правила на одном из популярных полей боя в World of Warcraft: Forever. Разработчики решили прикрыть лавочку игрокам, которые устроили масштабный фарм репутации и наград."
-  },
   {
    "ts": "2026-11-26T17:01:08.545748+00:00",
    "title": "Чисто ручная",
