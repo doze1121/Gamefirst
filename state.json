@@ -2849,10 +2849,24 @@
   "https://www.pushsquare.com/#article-209996",
   "https://www.nintendolife.com/#article-210011",
   "https://news.xbox.com/en-us/?p=228715",
-  "https://www.pushsquare.com/#article-210079"
+  "https://www.pushsquare.com/#article-210079",
+  "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
+  "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
+  "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+  "https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-anniversary-edition-about-a-year-after-being-barred-from-steam-and-the-epic-store",
+  "https://www.pushsquare.com/#article-210019",
+  "https://www.pushsquare.com/#article-210025",
+  "https://www.pushsquare.com/#article-210003",
+  "https://www.pushsquare.com/#article-210009",
+  "https://www.nintendolife.com/#article-210023",
+  "https://www.nintendolife.com/#article-210024",
+  "https://www.nintendolife.com/#article-209966",
+  "https://www.nintendolife.com/#article-210014",
+  "https://news.xbox.com/en-us/?p=228672",
+  "https://news.xbox.com/en-us/?p=228770",
+  "UMHW2NtNCP3pFz9subxDzb"
  ],
  "titles": [
-  "Чума возвращается в раннем доступе",
   "Питомцы на экранах смартфонов",
   "Призрак западного релиза",
   "Новый полет откладывается",
@@ -2871,7 +2885,8 @@
   "Тихий час для разработчиков Resident Evil Requiem",
   "В",
   "Ностальгия по нулевым в новом симуляторе",
-  "Новый рекорд скорости для культовой серии"
+  "Новый рекорд скорости для культовой серии",
+  "Марс в стиле Windows 98"
  ],
  "queue": [
   {
@@ -2886,6 +2901,13 @@
    "image": "https://images.pushsquare.com/7cd10b9fac28b/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator",
    "ts": "2026-12-04T15:45:44.645714+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Марс в стиле Windows 98</b>\n\nНовый инди-симулятор предлагает заняться терраформированием Красной планеты прямо в интерфейсе классической операционной системы из конца девяностых. Медитативный игровой процесс построен на кликах и затягивает лучше любых современных блокбастеров.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/kcwM52e9JopSLLyZqNffw6-2560-80.jpg",
+   "link": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+   "ts": "2026-12-04T17:30:59.135329+00:00",
    "tries": 0
   }
  ],
