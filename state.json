@@ -2875,13 +2875,6 @@
  ],
  "queue": [
   {
-   "post": "<b>В\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/JhduTjq5c4BdXhQFz9BFfZ-1920-80.jpg",
-   "link": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
-   "ts": "2026-12-04T12:45:41.577305+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Ностальгия по нулевым в новом симуляторе</b>\n\nСимулятор моды Dressmaker возвращает игрокам те самые эмоции от браузерных переодевалок из нулевых. Игра мастерски передает творческое напряжение и радость от создания идеальных нарядов.\n\n#релиз\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/dressmaker-header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/dressmaker-review",
@@ -2896,13 +2889,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-04T15:30:56.622454+00:00",
+ "last_post": "2026-12-04T17:15:46.076209+00:00",
  "published": [
-  {
-   "ts": "2026-11-26T17:01:08.545748+00:00",
-   "title": "Чисто ручная",
-   "body": ""
-  },
   {
    "ts": "2026-11-26T18:30:54.414105+00:00",
    "title": "Взлом по картам",
@@ -3332,6 +3320,11 @@
    "ts": "2026-12-04T15:30:56.622454+00:00",
    "title": "Тихий час для разработчиков Resident Evil Requiem",
    "body": "Кажется, фанатам ужастиков пока не о чем беспокоиться. Продюсер серии заверил, что создание таинственного DLC для Resident Evil Requiem идет по плану и без заминок."
+  },
+  {
+   "ts": "2026-12-04T17:15:46.076209+00:00",
+   "title": "В",
+   "body": ""
   }
  ],
  "last_digest": "2026-W48"
