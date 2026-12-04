@@ -247,7 +247,7 @@ def tg(method, **data):
     )
 
 
-def send_post(text, image):
+def send_telegram(text, image):
     if image and len(text) <= 1024:
         r = tg("sendPhoto", photo=image, caption=text, parse_mode="HTML")
         if r.ok:
@@ -260,6 +260,99 @@ def send_post(text, image):
     if not r.ok:
         print("Telegram error:", r.status_code, r.text)
     return r.ok
+
+
+# ====== ПУБЛИКАЦИЯ В ВК ======
+# Если VK_TOKEN и VK_GROUP_ID не заданы, публикация в ВК просто пропускается.
+VK_TOKEN = os.getenv("VK_TOKEN")
+VK_GROUP_ID = (os.getenv("VK_GROUP_ID") or "").strip().lstrip("-")  # число, без минуса
+VK_API = "https://api.vk.com/method/"
+VK_VERSION = "5.199"
+
+
+def vk(method, **params):
+    r = requests.post(
+        VK_API + method,
+        data={**params, "access_token": VK_TOKEN, "v": VK_VERSION},
+        timeout=30,
+    )
+    data = r.json()
+    if "error" in data:
+        err = data["error"]
+        raise RuntimeError(f"VK {method}: {err.get('error_code')} {err.get('error_msg')}")
+    return data["response"]
+
+
+def html_to_vk_text(text):
+    """ВК не понимает HTML: убираем теги, ссылки оставляем в виде «Текст: адрес»."""
+    text = re.sub(
+        r'<a\s+href="([^"]+)"[^>]*>(.*?)</a>',
+        lambda m: f"{html.unescape(m.group(2))}: {html.unescape(m.group(1))}",
+        text,
+        flags=re.S,
+    )
+    text = re.sub(r"<[^>]+>", "", text)
+    return html.unescape(text).strip()
+
+
+def vk_upload_photo(image_url):
+    """Скачивает картинку, переводит в JPEG и загружает на стену группы. Возвращает attachment."""
+    from io import BytesIO
+
+    from PIL import Image
+
+    raw = requests.get(image_url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+    raw.raise_for_status()
+    im = Image.open(BytesIO(raw.content)).convert("RGB")
+    im.thumbnail((2560, 2560))
+    buf = BytesIO()
+    im.save(buf, "JPEG", quality=90)
+    buf.seek(0)
+
+    server = vk("photos.getWallUploadServer", group_id=VK_GROUP_ID)
+    up = requests.post(
+        server["upload_url"], files={"photo": ("photo.jpg", buf, "image/jpeg")}, timeout=60
+    ).json()
+    saved = vk(
+        "photos.saveWallPhoto",
+        group_id=VK_GROUP_ID,
+        photo=up["photo"],
+        server=up["server"],
+        hash=up["hash"],
+    )
+    p = saved[0]
+    return f"photo{p['owner_id']}_{p['id']}"
+
+
+def send_vk(text, image):
+    """Публикует пост на стене группы ВК. Любая ошибка только пишется в лог."""
+    if not (VK_TOKEN and VK_GROUP_ID):
+        return False
+    try:
+        params = {
+            "owner_id": -int(VK_GROUP_ID),
+            "from_group": 1,
+            "message": html_to_vk_text(text),
+        }
+        if image:
+            try:
+                params["attachments"] = vk_upload_photo(image)
+            except Exception as ex:
+                print("VK: не удалось загрузить картинку, публикую без неё:", ex)
+        vk("wall.post", **params)
+        print("VK: пост опубликован")
+        return True
+    except Exception as ex:
+        print("VK error:", ex)
+        return False
+
+
+def send_post(text, image):
+    """Публикует пост в Telegram, а при успехе дублирует его в группу ВК."""
+    ok = send_telegram(text, image)
+    if ok:
+        send_vk(text, image)  # сбой ВК не должен повторять отправку в Telegram
+    return ok
 
 
 # ====== ОЧЕРЕДЬ ======
