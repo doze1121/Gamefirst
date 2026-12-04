@@ -328,7 +328,7 @@ def vk_upload_photo(image_url):
     return f"photo{p['owner_id']}_{p['id']}"
 
 
-def send_vk(text, image):
+def send_vk(text, image, link=None):
     """Публикует пост на стене группы ВК. Любая ошибка только пишется в лог."""
     if not (VK_TOKEN and VK_GROUP_ID):
         return False
@@ -342,8 +342,17 @@ def send_vk(text, image):
             try:
                 params["attachments"] = vk_upload_photo(image)
             except Exception as ex:
-                print("VK: не удалось загрузить картинку, публикую без неё:", ex)
-        vk("wall.post", **params)
+                print("VK: не удалось загрузить картинку:", ex)
+        if "attachments" not in params and link:
+            params["attachments"] = link  # ВК сам сделает карточку-превью с картинкой
+        try:
+            vk("wall.post", **params)
+        except Exception as ex:
+            if "attachments" not in params:
+                raise
+            print("VK: не вышло с вложением, публикую только текст:", ex)
+            params.pop("attachments")
+            vk("wall.post", **params)
         print("VK: пост опубликован")
         return True
     except Exception as ex:
@@ -351,11 +360,11 @@ def send_vk(text, image):
         return False
 
 
-def send_post(text, image):
+def send_post(text, image, link=None):
     """Публикует пост в Telegram, а при успехе дублирует его в группу ВК."""
     ok = send_telegram(text, image)
     if ok:
-        send_vk(text, image)  # сбой ВК не должен повторять отправку в Telegram
+        send_vk(text, image, link)  # сбой ВК не должен повторять отправку в Telegram
     return ok
 
 
@@ -409,7 +418,7 @@ def fill_queue(state, now):
             post += f'\n\n<a href="{html.escape(link, quote=True)}">Смотреть трейлер</a>'
         post += f"\n\n{SIGNATURE}"
         image = None if video else find_image(e, link)
-        state["queue"].append({"post": post, "image": image, "ts": now.isoformat(), "tries": 0})
+        state["queue"].append({"post": post, "image": image, "link": link, "ts": now.isoformat(), "tries": 0})
         state["titles"].append(re.sub(r"<[^>]+>", "", post.split("\n")[0]))
 
 
@@ -472,7 +481,7 @@ def publish_due(state, now):
         print("Ещё рано публиковать, в очереди:", len(state["queue"]))
         return
     item = state["queue"][0]
-    if send_post(item["post"], item["image"]):
+    if send_post(item["post"], item["image"], item.get("link")):
         state["queue"].pop(0)
         state["last_post"] = now.isoformat()
         if not item.get("digest"):
@@ -518,7 +527,7 @@ def publish_due(state, now):
         print("Ещё рано публиковать, в очереди:", len(state["queue"]))
         return
     item = state["queue"][0]
-    if send_post(item["post"], item["image"]):
+    if send_post(item["post"], item["image"], item.get("link")):
         state["queue"].pop(0)
         state["last_post"] = now.isoformat()
         if not item.get("digest"):
