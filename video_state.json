@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-11 21:44",
   "вручную 2026-11-11 21:53",
   "2026-11-12 12:00",
   "2026-11-12 19:00",
@@ -59,7 +58,8 @@
   "2026-12-02 12:00",
   "2026-12-02 19:00",
   "2026-12-03 12:00",
-  "2026-12-03 19:00"
+  "2026-12-03 19:00",
+  "2026-12-04 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -146,15 +146,10 @@
   "d665e1d3-7fc2-4693-8053-7acb2e95799c",
   "rEqf5joAbep7MqiFmCbSLQ",
   "cdee3e94-66d6-4bf7-9656-df5effc22938",
-  "https://www.pushsquare.com/#article-210008"
+  "https://www.pushsquare.com/#article-210008",
+  "eXYiFrFJau6idUCCmtnH8Q"
  ],
  "topics": [
-  {
-   "ts": "2026-11-17T16:20:58.035771+00:00",
-   "game": "",
-   "title": "Switch 2 важнее PS5 для разработчиков?",
-   "src": "GDC Survey Suggests Devs Want To Make Games For Switch 2 More Than PS5 Or Xbox"
-  },
   {
    "ts": "2026-11-17T16:25:06.175772+00:00",
    "game": "Grand Theft Auto VI",
@@ -388,6 +383,12 @@
    "game": "The Witcher 4",
    "title": "Ведьмак четыре на The Game Awards!",
    "src": "The Witcher 4 Teased for The Game Awards Next Week"
+  },
+  {
+   "ts": "2026-12-04T09:01:19.784083+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "Take-Two проговорилась о ГТА 6 на ПК",
+   "src": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC"
   }
  ]
 }
