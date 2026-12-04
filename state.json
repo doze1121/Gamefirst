@@ -2866,10 +2866,13 @@
   "https://news.xbox.com/en-us/?p=228770",
   "UMHW2NtNCP3pFz9subxDzb",
   "https://www.nintendolife.com/#article-210031",
-  "gKvwic9j2Pk8VB8DBBnBwm"
+  "gKvwic9j2Pk8VB8DBBnBwm",
+  "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day-one-patch-that-makes-painting-your-fidgety-units-easier-appeals-to-the-ultrawide-mointor-crowd-and-fixes-some-bugs",
+  "https://www.rockpapershotgun.com/german-ubisoft-employees-pen-scathing-open-letter-over-the-studios-rto-mandate-claiming-staff-were-discouraged-from-taking-legal-action-against-the-company",
+  "https://www.pushsquare.com/#article-210033",
+  "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
  ],
  "titles": [
-  "Призрак западного релиза",
   "Новый полет откладывается",
   "Парный размах вместо тройного",
   "Защита от взлома не дремлет",
@@ -2888,7 +2891,8 @@
   "Ностальгия по нулевым в новом симуляторе",
   "Новый рекорд скорости для культовой серии",
   "Марс в стиле Windows 98",
-  "Готический скейтерский мороз"
+  "Готический скейтерский мороз",
+  "Искусство подвело стратегию"
  ],
  "queue": [
   {
@@ -2903,6 +2907,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/G5YGr9GNXFufSAngkHiC3i-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
    "ts": "2026-12-04T19:01:11.228253+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Искусство подвело стратегию</b>\n\nСвежее обновление Silk and Silver для Crusader Kings 3 подпортило репутацию игры из-за сгенерированных нейросетью сценок. Геймдиректор Александр Олтнер признал ошибку, взял вину на себя и пообещал вырезать сомнительный контент, а заодно усилить контроль за будущими апдейтами.\n\n#индустрия #новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+   "ts": "2026-12-04T20:31:06.470462+00:00",
    "tries": 0
   }
  ],
