@@ -2864,10 +2864,11 @@
   "https://www.nintendolife.com/#article-210014",
   "https://news.xbox.com/en-us/?p=228672",
   "https://news.xbox.com/en-us/?p=228770",
-  "UMHW2NtNCP3pFz9subxDzb"
+  "UMHW2NtNCP3pFz9subxDzb",
+  "https://www.nintendolife.com/#article-210031",
+  "gKvwic9j2Pk8VB8DBBnBwm"
  ],
  "titles": [
-  "Питомцы на экранах смартфонов",
   "Призрак западного релиза",
   "Новый полет откладывается",
   "Парный размах вместо тройного",
@@ -2886,7 +2887,8 @@
   "В",
   "Ностальгия по нулевым в новом симуляторе",
   "Новый рекорд скорости для культовой серии",
-  "Марс в стиле Windows 98"
+  "Марс в стиле Windows 98",
+  "Готический скейтерский мороз"
  ],
  "queue": [
   {
@@ -2901,6 +2903,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/kcwM52e9JopSLLyZqNffw6-2560-80.jpg",
    "link": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
    "ts": "2026-12-04T17:30:59.135329+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Готический скейтерский мороз</b>\n\nНа презентации Devolver Direct 2026 анонсировали North Shore — необычную игру про исследование мира на скейтборде. Проект объединяет детские воспоминания и мрачную эстетику канадской зимы XIX века с мистическими опасностями.\n\n#анонс #трейлер\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/G5YGr9GNXFufSAngkHiC3i-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+   "ts": "2026-12-04T19:01:11.228253+00:00",
    "tries": 0
   }
  ],
