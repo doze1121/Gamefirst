@@ -2810,10 +2810,19 @@
   "https://www.gematsu.com/?p=1090325",
   "https://news.xbox.com/en-us/?p=228655",
   "https://news.xbox.com/en-us/?p=228699",
-  "6zGM2ciWEE9XugBh5eJkDN"
+  "6zGM2ciWEE9XugBh5eJkDN",
+  "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+  "https://www.pushsquare.com/#article-209970",
+  "https://www.pushsquare.com/#article-209967",
+  "https://www.pushsquare.com/#article-209963",
+  "https://www.nintendolife.com/#article-209972",
+  "https://www.nintendolife.com/#article-209707",
+  "https://www.nintendolife.com/#article-209971",
+  "https://www.nintendolife.com/#article-209969",
+  "s39FPmDfuXcBnPCWe3cRER",
+  "NGoQ8e3NrCBWmuox5bHryR"
  ],
  "titles": [
-  "Танцующий гость в прямом эфире",
   "Одиночный побег без лишних нервов",
   "Аналоговый ответ Logitech",
   "Замена для Steam Next Fest",
@@ -2832,7 +2841,8 @@
   "Охота на ведьм срывается в судах",
   "Ведьмак возвращается на сцену",
   "Halo уходит к Activision",
-  "Трактирщик вместо дракона"
+  "Трактирщик вместо дракона",
+  "Паломничество за редким костюмом в GTA 6"
  ],
  "queue": [
   {
@@ -2845,6 +2855,12 @@
    "post": "<b>Трактирщик вместо дракона</b>\n\nВ анонсированном симуляторе Dungeons & Dragons: Long Rest Tavern игрокам предлагают отдохнуть от героических подвигов и заняться управлением таверной для приключенцев. Здесь придется смешивать необычные коктейли вроде змеиного зелья и выслушивать байки уставших странников.\n\n#анонс\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/R7RvcfvkEc45CP6ZLuTJo3-2200-80.png",
    "ts": "2026-12-03T20:15:40.048316+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Паломничество за редким костюмом в GTA 6</b>\n\nНовая часть криминальной саги отправит игроков на поиски уникального наряда Ascot Paragon. Ради стильной вещицы придется заглянуть в зловещие владения культа Chateau Cellerica.\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-2000-80.jpg",
+   "ts": "2026-12-04T05:15:54.096947+00:00",
    "tries": 0
   }
  ],
