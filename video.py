@@ -583,8 +583,143 @@ def render(bg, fg, subs, audio, total, out):
     ])
 
 
+# ====== ОБЛОЖКА ======
+# Пары цветов (верх, низ) для главного слова заголовка
+PALETTES = [
+    ((255, 240, 80), (255, 150, 0)),    # жёлтый -> оранжевый
+    ((255, 110, 90), (210, 15, 35)),    # красный
+    ((255, 130, 235), (175, 45, 255)),  # розовый -> фиолетовый
+    ((170, 255, 100), (30, 190, 90)),   # зелёный
+    ((100, 245, 255), (40, 125, 255)),  # голубой
+]
+DARK = (10, 10, 30)
+
+
+def cover_text(data):
+    """Просит ИИ придумать короткий текст для обложки: верхняя строка, главное слово, плашка."""
+    prompt = f"""Нужен текст для яркой обложки YouTube Shorts про игры.
+Тема: {data.get('screen_title', '')}
+Сценарий ролика: {str(data.get('script', ''))[:700]}
+
+Ответь ТОЛЬКО JSON: {{"top": "...", "hl": "...", "badge": "..."}}
+top: 1-3 слова, верхняя строка (например «НАКОНЕЦ-ТО», «РОCKSTAR СКОПИРОВАЛА»).
+hl: 1-2 слова, главная цепляющая фраза, можно с ?! или ! (например «БЕСПЛАТНОЙ!», «НОВЫЙ РЕКОРД!»). Не длиннее 14 символов в слове.
+badge: короткая плашка до 14 символов: дата, число или процент, которые ЕСТЬ в сценарии (например «11 ДЕКАБРЯ», «-42%»). Если такого нет, пустая строка.
+Русский язык, не выдумывай факты, названия игр можно латиницей. Буквы пиши заглавными."""
+    out = bot.ask_llm(prompt)
+    m = re.search(r"\{.*\}", out, re.S)
+    d = json.loads(m.group(0))
+    return {k: str(d.get(k, "")).strip().upper() for k in ("top", "hl", "badge")}
+
+
+def fit_width(draw, text, max_w, max_lines, start, minimum):
+    """Подбирает размер шрифта так, чтобы и число строк, и ширина каждой строки влезали."""
+    size = start
+    while size >= minimum:
+        fnt = font(size)
+        lines = wrap(draw, text, fnt, max_w)
+        if len(lines) <= max_lines and all(draw.textlength(l, font=fnt) <= max_w for l in lines):
+            return fnt, lines
+        size -= 4
+    fnt = font(minimum)
+    return fnt, wrap(draw, text, fnt, max_w)[:max_lines]
+
+
+def _text_layer(lines, fnt, lh, width, fill1, fill2, stroke):
+    """Слой с крупным текстом: градиентная заливка, тёмная обводка, тень."""
+    pad = stroke + 16
+    h = lh * len(lines) + pad * 2 + 14
+    mask = Image.new("L", (width, h), 0)
+    outline = Image.new("L", (width, h), 0)
+    md, od = ImageDraw.Draw(mask), ImageDraw.Draw(outline)
+    y = pad
+    for line in lines:
+        md.text((width // 2, y), line, font=fnt, fill=255, anchor="mt")
+        od.text((width // 2, y), line, font=fnt, fill=255, anchor="mt", stroke_width=stroke)
+        y += lh
+    grad = Image.new("RGB", (1, h))
+    for yy in range(h):
+        t = yy / max(h - 1, 1)
+        grad.putpixel((0, yy), tuple(int(fill1[i] + (fill2[i] - fill1[i]) * t) for i in range(3)))
+    grad = grad.resize((width, h))
+    layer = Image.new("RGBA", (width, h), (0, 0, 0, 0))
+    layer.paste((0, 0, 0, 150), (0, 12), outline)       # тень
+    layer.paste(DARK + (255,), (0, 0), outline)         # обводка
+    layer.paste(grad, (0, 0), mask)                     # заливка
+    return layer
+
+
+def make_cover(img, title, channel_handle, path, ct=None):
+    """Обложка 1080x1920 в стиле ярких Shorts: сочная картинка, крупный заголовок, плашка."""
+    from PIL import ImageEnhance
+
+    base = cover(img, W, H)
+    base = ImageEnhance.Color(base).enhance(1.35)
+    base = ImageEnhance.Contrast(base).enhance(1.12)
+    # затемнение: чуть сверху (под плашку) и снизу (под заголовок)
+    mask = Image.new("L", (1, H))
+    for y in range(H):
+        low = max(0.0, (y - H * 0.45) / (H * 0.55)) ** 1.2 * 0.88
+        top = max(0.0, 1 - y / (H * 0.14)) * 0.5
+        mask.putpixel((0, y), int(255 * max(low, top)))
+    mask = mask.resize((W, H))
+    base = Image.composite(Image.new("RGB", (W, H), (12, 12, 36)), base, mask).convert("RGBA")
+    d = ImageDraw.Draw(base)
+
+    # шапка: логотип + плашка канала
+    x = 40
+    if os.path.exists(LOGO_FILE):
+        logo = Image.open(LOGO_FILE).convert("RGBA").resize((110, 110))
+        base.paste(logo, (40, 100), rounded_mask((110, 110), 55))
+        x = 170
+    f = font(46)
+    label = CHANNEL_NAME.upper()
+    tw = d.textlength(label, font=f)
+    d.rounded_rectangle((x, 118, x + tw + 56, 192), 37, fill=ACCENT)
+    d.text((x + 28, 155), label, font=f, fill=BG, anchor="lm")
+
+    # текст: верхняя строка + главное слово (если ИИ не помог, весь заголовок идёт как главный)
+    top = (ct or {}).get("top", "")
+    hl = (ct or {}).get("hl", "") or title.upper()
+    badge = (ct or {}).get("badge", "")
+    c1, c2 = PALETTES[sum(ord(c) for c in hl) % len(PALETTES)]
+    maxw = 900
+
+    hl_font, hl_lines = fit_width(d, hl, maxw, 2, 190, 60)
+    hl_layer = _text_layer(hl_lines, hl_font, int(hl_font.size * 1.1), 1000, c1, c2, 12)
+    hl_layer = hl_layer.rotate(4, resample=Image.BICUBIC, expand=True)
+
+    badge_h = 120 if badge else 0
+    bottom = H - 330 - (badge_h + 30 if badge else 0)
+    hl_y = bottom - hl_layer.height
+    base.alpha_composite(hl_layer, ((W - hl_layer.width) // 2, hl_y))
+
+    if top:
+        t_font, t_lines = fit_width(d, top, maxw, 2, 104, 48)
+        t_layer = _text_layer(t_lines, t_font, int(t_font.size * 1.1), 1000, (255, 255, 255), (225, 228, 255), 9)
+        t_layer = t_layer.rotate(4, resample=Image.BICUBIC, expand=True)
+        base.alpha_composite(t_layer, ((W - t_layer.width) // 2, hl_y - t_layer.height + 80))
+
+    # плашка с датой или цифрой
+    d = ImageDraw.Draw(base)
+    if badge:
+        bf = font(70)
+        bw = d.textlength(badge, font=bf) + 110
+        by = H - 330 - badge_h
+        d.rounded_rectangle(((W - bw) / 2, by, (W + bw) / 2, by + badge_h), 30,
+                            fill=(225, 30, 55), outline=(255, 255, 255), width=6)
+        d.text((W / 2, by + badge_h / 2), badge, font=bf, fill=(255, 255, 255), anchor="mm")
+
+    # подвал
+    d.text((W // 2, H - 220), "Больше новостей — в Telegram", font=font(38, False),
+           fill=(225, 228, 255), anchor="mm", stroke_width=2, stroke_fill=DARK)
+    d.text((W // 2, H - 160), channel_handle or CHANNEL_NAME, font=font(56), fill=ACCENT,
+           anchor="mm", stroke_width=3, stroke_fill=DARK)
+    base.convert("RGB").save(path, quality=92)
+
+
 # ====== ОТПРАВКА ======
-def send_to_owner(video, data):
+def send_to_owner(video, data, cover_path=None):
     if not OWNER_ID:
         print("Не задан TELEGRAM_OWNER_ID, ролик некому отправить")
         return False
@@ -598,6 +733,16 @@ def send_to_owner(video, data):
     if not r.ok:
         print("Telegram error:", r.status_code, r.text)
         return False
+    if cover_path and os.path.exists(cover_path):
+        try:
+            with open(cover_path, "rb") as f:  # документом, чтобы Telegram не сжимал картинку
+                rc = requests.post(f"{base}/sendDocument", timeout=60, data={
+                    "chat_id": OWNER_ID, "caption": "🖼 Обложка для ролика (1080x1920)",
+                }, files={"document": ("cover.jpg", f, "image/jpeg")})
+            if not rc.ok:
+                print("Telegram error (обложка):", rc.status_code, rc.text)
+        except Exception as ex:
+            print("Не удалось отправить обложку:", ex)
     desc = data.get("description", "").strip()
     link = "https://t.me/" + str(bot.TG_CHAT).lstrip("@")
     text = (
@@ -654,7 +799,18 @@ def main():
         out = os.path.join(work, "short.mp4")
         render(bg, fg, subs, audio, total, out)
         print(f"Ролик собран: {total:.1f} с, {os.path.getsize(out) / 1e6:.1f} МБ")
-        sent = send_to_owner(out, data)
+        cover_path = os.path.join(work, "cover.jpg")
+        try:
+            try:
+                ct = cover_text(data)
+            except Exception as ex:
+                print("Текст обложки от ИИ не получен, беру заголовок:", ex)
+                ct = None
+            make_cover(img, data["screen_title"], channel, cover_path, ct)
+        except Exception as ex:
+            print("Обложка не создана:", ex)
+            cover_path = None
+        sent = send_to_owner(out, data, cover_path)
 
     state["used"].append(item["id"])
     save_state(state)
@@ -916,7 +1072,18 @@ def main():
             print("Фон: картинка новости")
             render(bg, fg, subs, audio, total, out)
         print(f"Ролик собран: {total:.1f} с, {os.path.getsize(out) / 1e6:.1f} МБ")
-        sent = send_to_owner(out, data)
+        cover_path = os.path.join(work, "cover.jpg")
+        try:
+            try:
+                ct = cover_text(data)
+            except Exception as ex:
+                print("Текст обложки от ИИ не получен, беру заголовок:", ex)
+                ct = None
+            make_cover(img, data["screen_title"], channel, cover_path, ct)
+        except Exception as ex:
+            print("Обложка не создана:", ex)
+            cover_path = None
+        sent = send_to_owner(out, data, cover_path)
 
     state["used"].append(item["id"])
     save_state(state)
