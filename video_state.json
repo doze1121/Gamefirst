@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-12 12:00",
   "2026-11-12 19:00",
   "вручную 2026-11-12 21:46",
   "2026-11-13 12:00",
@@ -59,7 +58,8 @@
   "2026-12-03 12:00",
   "2026-12-03 19:00",
   "2026-12-04 12:00",
-  "вручную 2026-12-04 14:29"
+  "вручную 2026-12-04 14:29",
+  "2026-12-04 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -148,15 +148,10 @@
   "cdee3e94-66d6-4bf7-9656-df5effc22938",
   "https://www.pushsquare.com/#article-210008",
   "eXYiFrFJau6idUCCmtnH8Q",
-  "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear"
+  "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+  "https://www.pushsquare.com/#article-210082"
  ],
  "topics": [
-  {
-   "ts": "2026-11-17T16:28:11.674101+00:00",
-   "game": "",
-   "title": "Sony выиграла суд на £2 миллиарда!",
-   "src": "PlayStation defeats £2 billion UK lawsuit that alleged Sony forced consumers into \"excessive and unfair prices\""
-  },
   {
    "ts": "2026-11-17T16:31:12.559886+00:00",
    "game": "The Legend of Zelda: Ocarina of Time",
@@ -390,6 +385,12 @@
    "game": "Divinity",
    "title": "DIVINITY ОТ СОЗДАТЕЛЕЙ BG3!",
    "src": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison"
+  },
+  {
+   "ts": "2026-12-04T16:02:28.133589+00:00",
+   "game": "Professor Layton and the New World of Steam",
+   "title": "Лейтон запрещает спойлеры!",
+   "src": "Level-5 Says You Can't Post Professor Layton Puzzle Solutions Online"
   }
  ]
 }
