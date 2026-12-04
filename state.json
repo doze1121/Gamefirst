@@ -2867,13 +2867,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Тихий час для разработчиков Resident Evil Requiem</b>\n\nКажется, фанатам ужастиков пока не о чем беспокоиться. Продюсер серии заверил, что создание таинственного DLC для Resident Evil Requiem идет по плану и без заминок.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg",
-   "link": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
-   "ts": "2026-12-04T11:15:40.446420+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>В\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/JhduTjq5c4BdXhQFz9BFfZ-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
@@ -2888,7 +2881,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-04T14:01:09.067974+00:00",
+ "last_post": "2026-12-04T15:30:56.622454+00:00",
  "published": [
   {
    "ts": "2026-11-26T15:30:56.661753+00:00",
@@ -3324,6 +3317,11 @@
    "ts": "2026-12-04T14:01:09.067974+00:00",
    "title": "Прыжки с УПМ и гиганты",
    "body": "IGN оценил Attack on Titan 3. Критикам понравилась акробатическая боевая система и опасный мир, хотя сама экспедиция получилась довольно ухабистой."
+  },
+  {
+   "ts": "2026-12-04T15:30:56.622454+00:00",
+   "title": "Тихий час для разработчиков Resident Evil Requiem",
+   "body": "Кажется, фанатам ужастиков пока не о чем беспокоиться. Продюсер серии заверил, что создание таинственного DLC для Resident Evil Requiem идет по плану и без заминок."
   }
  ],
  "last_digest": "2026-W48"
