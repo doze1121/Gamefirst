@@ -2823,10 +2823,12 @@
   "NGoQ8e3NrCBWmuox5bHryR",
   "https://www.gematsu.com/?p=1090915",
   "https://www.nintendolife.com/#article-210042",
-  "2cd809b7-918f-48f2-bf4f-14c58c372a97"
+  "2cd809b7-918f-48f2-bf4f-14c58c372a97",
+  "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse",
+  "https://www.nintendolife.com/#article-209980",
+  "KSDtDLKdJQQ4HLxRLRidhG"
  ],
  "titles": [
-  "Прогрев кремниевых моторов",
   "Ранний доступ для зомби-апокалипсиса",
   "Ценник за чужие очереди",
   "Пустая коробочка за полную цену",
@@ -2845,7 +2847,8 @@
   "Паломничество за редким костюмом в GTA 6",
   "Роголик по мотивам комикса",
   "Мгновенный дефицит коллекционки",
-  "Прыжки с УПМ и гиганты"
+  "Прыжки с УПМ и гиганты",
+  "Тихий час для разработчиков Resident Evil Requiem"
  ],
  "queue": [
   {
@@ -2858,6 +2861,13 @@
    "post": "<b>Прыжки с УПМ и гиганты</b>\n\nIGN оценил Attack on Titan 3. Критикам понравилась акробатическая боевая система и опасный мир, хотя сама экспедиция получилась довольно ухабистой.\n\n#новости\n\n🎮 Первый игровой",
    "image": "https://assets-prd.ignimgs.com/2026/12/04/attackontitan3-review-blogroll-1796345929598.jpg?width=1280&format=jpg&auto=webp&quality=80",
    "ts": "2026-12-04T09:45:37.973907+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Тихий час для разработчиков Resident Evil Requiem</b>\n\nКажется, фанатам ужастиков пока не о чем беспокоиться. Продюсер серии заверил, что создание таинственного DLC для Resident Evil Requiem идет по плану и без заминок.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+   "ts": "2026-12-04T11:15:40.446420+00:00",
    "tries": 0
   }
  ],
