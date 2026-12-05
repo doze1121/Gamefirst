@@ -2974,13 +2974,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Странный грешок директора Crusader Kings 3</b>\n\nГеймдиректор Paradox признался, что использовал нейросети при создании текстов для нового DLC. Главной проблемой он назвал даже не сам факт применения ИИ, а то, что он забыл отправить получившийся результат на вычитку редакторам. В итоге часть событий в игре оказалась заметно ниже привычных стандартов качества студии.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1578-80.jpg",
-   "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-   "ts": "2026-12-05T12:45:39.855070+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Легендарный мод остался за бортом ремастера</b>\n\nNightdive Studios планировала встроить лучший фанатский мод в обновленный Thief, но столкнулась с неожиданным препятствием. Авторам ремастера пришлось отказаться от этой идеи из-за проблем с использованием оригинальных звуковых эффектов из Silent Hill.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
@@ -2995,7 +2988,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-05T15:30:55.606444+00:00",
+ "last_post": "2026-12-05T17:01:08.572703+00:00",
  "published": [
   {
    "ts": "2026-11-27T17:01:14.498594+00:00",
@@ -3431,6 +3424,11 @@
    "ts": "2026-12-05T15:30:55.606444+00:00",
    "title": "Выходные под стук колес и с картриджем с подвохом",
    "body": "Неделя у фанатов Nintendo выдалась бурной: сначала нас порадовали датой релиза Kirby and the World Beyond и стильными Joy-Con, а потом огорчили новостью про Game-Key Card. Делитесь в комментариях, во что будете играть эт"
+  },
+  {
+   "ts": "2026-12-05T17:01:08.572703+00:00",
+   "title": "Странный грешок директора Crusader Kings 3",
+   "body": "Геймдиректор Paradox признался, что использовал нейросети при создании текстов для нового DLC. Главной проблемой он назвал даже не сам факт применения ИИ, а то, что он забыл отправить получившийся результат на вычитку ре"
   }
  ],
  "last_digest": "2026-W48"
