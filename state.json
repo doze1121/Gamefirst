@@ -2915,10 +2915,11 @@
   "YU3s9Bs8S52mAmdM4XRgAk",
   "https://www.gematsu.com/?p=1090898",
   "https://www.nintendolife.com/#article-210099",
-  "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24"
+  "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+  "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
+  "https://www.pushsquare.com/#article-210068"
  ],
  "titles": [
-  "Ушли от Xbox к зомби-хиту",
   "Охота на блогеров отменяется",
   "Охота на ведьм срывается в судах",
   "Ведьмак возвращается на сцену",
@@ -2937,7 +2938,8 @@
   "Искусство подвело стратегию",
   "Улучшенный путь по Элизию",
   "Конец эпохи рейнджеров",
-  "Абсурдный экшен в духе серий вроде 24"
+  "Абсурдный экшен в духе серий вроде 24",
+  "Залипание в Вайс-Сити продолжается"
  ],
  "queue": [
   {
@@ -2952,6 +2954,13 @@
    "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
    "ts": "2026-12-05T08:15:41.201942+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Залипание в Вайс-Сити продолжается</b>\n\nПрошло уже пару недель с релиза GTA 6, а игроки всё еще исследуют криминальный мир и пытаются сколотить состояние. Редакция Push Square зависает на четвертой главе сюжета, но интересно узнать, во что на выходных рубитесь вы.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/397624be7d5eb/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
+   "ts": "2026-12-05T09:45:45.900022+00:00",
    "tries": 0
   }
  ],
