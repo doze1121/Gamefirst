@@ -2933,10 +2933,16 @@
   "https://www.eurogamer.net/uk-government-loot-boxes-report",
   "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
   "https://www.nintendolife.com/#article-210060",
-  "JdVngaZrjTLK956LteWUBC"
+  "JdVngaZrjTLK956LteWUBC",
+  "VPjYtfwWm49TAtc7AdP48E",
+  "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+  "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+  "https://www.gematsu.com/?p=1090851",
+  "https://www.pushsquare.com/#article-210064",
+  "https://www.nintendolife.com/#article-209944",
+  "S2Gvyr4sGLgCyTed3D4Bm8"
  ],
  "titles": [
-  "Ведьмак возвращается на сцену",
   "Halo уходит к Activision",
   "Трактирщик вместо дракона",
   "Паломничество за редким костюмом в GTA 6",
@@ -2955,7 +2961,8 @@
   "Абсурдный экшен в духе серий вроде 24",
   "Залипание в Вайс-Сити продолжается",
   "Выходные под стук колес и с картриджем с подвохом",
-  "Странный грешок директора Crusader Kings 3"
+  "Странный грешок директора Crusader Kings 3",
+  "Легендарный мод остался за бортом ремастера"
  ],
  "queue": [
   {
@@ -2971,15 +2978,17 @@
    "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
    "ts": "2026-12-05T12:45:39.855070+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Легендарный мод остался за бортом ремастера</b>\n\nNightdive Studios планировала встроить лучший фанатский мод в обновленный Thief, но столкнулась с неожиданным препятствием. Авторам ремастера пришлось отказаться от этой идеи из-за проблем с использованием оригинальных звуковых эффектов из Silent Hill.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+   "ts": "2026-12-05T14:15:39.209361+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-05T14:01:03.347492+00:00",
  "published": [
-  {
-   "ts": "2026-11-27T14:01:11.053870+00:00",
-   "title": "Черная пятница для тренеров",
-   "body": "Amazon и TCGplayer выкатили лучшие скидки на коллекционные карточки Pokémon в рамках Черной пятницы. Фанатам предлагают"
-  },
   {
    "ts": "2026-11-27T15:30:54.662446+00:00",
    "title": "Успеть до праздников",
