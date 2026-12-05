@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-12 21:46",
   "2026-11-13 12:00",
   "2026-11-13 19:00",
   "2026-11-14 12:00",
@@ -59,7 +58,8 @@
   "2026-12-04 12:00",
   "вручную 2026-12-04 14:29",
   "2026-12-04 19:00",
-  "2026-12-05 12:00"
+  "2026-12-05 12:00",
+  "2026-12-05 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -150,15 +150,10 @@
   "eXYiFrFJau6idUCCmtnH8Q",
   "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
   "https://www.pushsquare.com/#article-210082",
-  "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
+  "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+  "e5ee586f-06b2-4db4-8f4e-84c152df79ff"
  ],
  "topics": [
-  {
-   "ts": "2026-11-18T09:01:30.832794+00:00",
-   "game": "The Finals",
-   "title": "ИИ вместо людей: Скандал в The Finals!",
-   "src": "'It's Been a Sh*tshow' — Esports Casters Call for Change After Embark Studios Replaces Talent for The Finals' Grand Major Qualifier Highlight Reel With Game's AI Commentators"
-  },
   {
    "ts": "2026-11-18T16:13:38.574153+00:00",
    "game": "Grand Theft Auto VI",
@@ -392,6 +387,12 @@
    "game": "Crusader Kings III",
    "title": "Скандал в Crusader Kings 3",
    "src": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\""
+  },
+  {
+   "ts": "2026-12-05T16:01:23.847164+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "15 000 реплик для GTA 6!",
+   "src": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6"
   }
  ]
 }
