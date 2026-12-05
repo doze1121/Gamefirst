@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-12 19:00",
   "вручную 2026-11-12 21:46",
   "2026-11-13 12:00",
   "2026-11-13 19:00",
@@ -59,7 +58,8 @@
   "2026-12-03 19:00",
   "2026-12-04 12:00",
   "вручную 2026-12-04 14:29",
-  "2026-12-04 19:00"
+  "2026-12-04 19:00",
+  "2026-12-05 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -149,15 +149,10 @@
   "https://www.pushsquare.com/#article-210008",
   "eXYiFrFJau6idUCCmtnH8Q",
   "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
-  "https://www.pushsquare.com/#article-210082"
+  "https://www.pushsquare.com/#article-210082",
+  "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
  ],
  "topics": [
-  {
-   "ts": "2026-11-17T16:31:12.559886+00:00",
-   "game": "The Legend of Zelda: Ocarina of Time",
-   "title": "Ocarina of Time бьет рекорды на Свитч два!",
-   "src": "The Legend of Zelda: Ocarina of Time on Switch 2 is the US' best-selling physical game so far this year"
-  },
   {
    "ts": "2026-11-18T09:01:30.832794+00:00",
    "game": "The Finals",
@@ -391,6 +386,12 @@
    "game": "Professor Layton and the New World of Steam",
    "title": "Лейтон запрещает спойлеры!",
    "src": "Level-5 Says You Can't Post Professor Layton Puzzle Solutions Online"
+  },
+  {
+   "ts": "2026-12-05T09:01:25.770702+00:00",
+   "game": "Crusader Kings III",
+   "title": "Скандал в Crusader Kings 3",
+   "src": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\""
   }
  ]
 }
