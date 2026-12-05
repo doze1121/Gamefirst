@@ -2927,10 +2927,15 @@
   "https://www.pushsquare.com/#article-210046",
   "https://www.nintendolife.com/#article-210056",
   "https://www.nintendolife.com/#article-210050",
-  "https://www.nintendolife.com/#article-210058"
+  "https://www.nintendolife.com/#article-210058",
+  "8yG8dvXp9MyzPLX7ZERiPa",
+  "XPwX9t2Ro9Dm4RDKkqd86d",
+  "https://www.eurogamer.net/uk-government-loot-boxes-report",
+  "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
+  "https://www.nintendolife.com/#article-210060",
+  "JdVngaZrjTLK956LteWUBC"
  ],
  "titles": [
-  "Охота на ведьм срывается в судах",
   "Ведьмак возвращается на сцену",
   "Halo уходит к Activision",
   "Трактирщик вместо дракона",
@@ -2949,7 +2954,8 @@
   "Конец эпохи рейнджеров",
   "Абсурдный экшен в духе серий вроде 24",
   "Залипание в Вайс-Сити продолжается",
-  "Выходные под стук колес и с картриджем с подвохом"
+  "Выходные под стук колес и с картриджем с подвохом",
+  "Странный грешок директора Crusader Kings 3"
  ],
  "queue": [
   {
@@ -2965,15 +2971,17 @@
    "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
    "ts": "2026-12-05T11:15:39.462732+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Странный грешок директора Crusader Kings 3</b>\n\nГеймдиректор Paradox признался, что использовал нейросети при создании текстов для нового DLC. Главной проблемой он назвал даже не сам факт применения ИИ, а то, что он забыл отправить получившийся результат на вычитку редакторам. В итоге часть событий в игре оказалась заметно ниже привычных стандартов качества студии.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1578-80.jpg",
+   "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+   "ts": "2026-12-05T12:45:39.855070+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-05T12:30:56.602553+00:00",
  "published": [
-  {
-   "ts": "2026-11-27T12:30:57.563863+00:00",
-   "title": "Коллаборация века или просто шутка?",
-   "body": "Авторы Dave The Diver намекнули на необычный кроссовер с грядущей GTA 6. Поводом для забавных теорий стало общее у игр достоинство — в обоих проектах можно заниматься подводным плаванием."
-  },
   {
    "ts": "2026-11-27T14:01:11.053870+00:00",
    "title": "Черная пятница для тренеров",
