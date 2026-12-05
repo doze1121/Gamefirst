@@ -2988,13 +2988,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Легендарный мод остался за бортом ремастера</b>\n\nNightdive Studios планировала встроить лучший фанатский мод в обновленный Thief, но столкнулась с неожиданным препятствием. Авторам ремастера пришлось отказаться от этой идеи из-за проблем с использованием оригинальных звуковых эффектов из Silent Hill.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg",
-   "link": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
-   "ts": "2026-12-05T14:15:39.209361+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Конец эпохи рейнджеров</b>\n\nФайтинг Power Rangers: Battle for the Grid исчезнет из продажи в Steam, а уже в конце месяца разработчики отключат сетевые серверы. При этом владельцы игры по-прежнему смогут запускать оффлайн-режимы.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1280-80.jpg",
    "link": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
@@ -3009,7 +3002,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-05T17:01:08.572703+00:00",
+ "last_post": "2026-12-05T18:30:55.131903+00:00",
  "published": [
   {
    "ts": "2026-11-27T18:30:56.769059+00:00",
@@ -3445,6 +3438,11 @@
    "ts": "2026-12-05T17:01:08.572703+00:00",
    "title": "Странный грешок директора Crusader Kings 3",
    "body": "Геймдиректор Paradox признался, что использовал нейросети при создании текстов для нового DLC. Главной проблемой он назвал даже не сам факт применения ИИ, а то, что он забыл отправить получившийся результат на вычитку ре"
+  },
+  {
+   "ts": "2026-12-05T18:30:55.131903+00:00",
+   "title": "Легендарный мод остался за бортом ремастера",
+   "body": "Nightdive Studios планировала встроить лучший фанатский мод в обновленный Thief, но столкнулась с неожиданным препятствием. Авторам ремастера пришлось отказаться от этой идеи из-за проблем с использованием оригинальных з"
   }
  ],
  "last_digest": "2026-W48"
