@@ -2914,10 +2914,10 @@
   "https://www.nintendolife.com/#article-210095",
   "YU3s9Bs8S52mAmdM4XRgAk",
   "https://www.gematsu.com/?p=1090898",
-  "https://www.nintendolife.com/#article-210099"
+  "https://www.nintendolife.com/#article-210099",
+  "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24"
  ],
  "titles": [
-  "Защита от взлома не дремлет",
   "Ушли от Xbox к зомби-хиту",
   "Охота на блогеров отменяется",
   "Охота на ведьм срывается в судах",
@@ -2936,7 +2936,8 @@
   "Готический скейтерский мороз",
   "Искусство подвело стратегию",
   "Улучшенный путь по Элизию",
-  "Конец эпохи рейнджеров"
+  "Конец эпохи рейнджеров",
+  "Абсурдный экшен в духе серий вроде 24"
  ],
  "queue": [
   {
@@ -2952,15 +2953,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
    "ts": "2026-12-05T06:45:39.281490+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Абсурдный экшен в духе серий вроде 24</b>\n\nРедакция Eurogamer делится своими игровыми буднями. Бэрти продолжает восхищаться масштабными и безумными сценами из GTA 6, а Дом считает, что серия Monster Hunter была и останется идеальным развлечением для портативных консолей.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+   "ts": "2026-12-05T08:15:41.201942+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-05T08:01:08.660564+00:00",
  "published": [
-  {
-   "ts": "2026-11-27T08:01:10.343434+00:00",
-   "title": "Моды дошли до консолей",
-   "body": "CD Projekt RED выпустили крупный патч для The Witcher 3, который исправил критические баги и проблемы с освещением. Главным нововведением стали сразу 40 кроссплатформенных модов, доступных теперь не только на ПК, но и на"
-  },
   {
    "ts": "2026-11-27T09:30:56.045259+00:00",
    "title": "Миллион японских кроссвордов",
