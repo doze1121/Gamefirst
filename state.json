@@ -2992,13 +2992,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Конец эпохи рейнджеров</b>\n\nФайтинг Power Rangers: Battle for the Grid исчезнет из продажи в Steam, а уже в конце месяца разработчики отключат сетевые серверы. При этом владельцы игры по-прежнему смогут запускать оффлайн-режимы.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1280-80.jpg",
-   "link": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
-   "ts": "2026-12-05T15:45:39.444727+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Призрачный отель для ёкаев</b>\n\nИздатель No More Robots и студия Teenage Astronauts анонсировали Mononoke Inn. В этом симуляторе игрокам предстоит управлять уютным трактиром в японском стиле, где отдыхают самые разные мифические существа.\n\n#анонс\n\n🎮 Первый игровой",
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mononoke-Inn_2026_12-05-26_006.jpg",
    "link": "https://www.gematsu.com/2026/12/yokai-inn-restoration-game-mononoke-inn-announced-for-pc",
@@ -3013,7 +3006,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-05T18:30:55.131903+00:00",
+ "last_post": "2026-12-05T20:01:07.367128+00:00",
  "published": [
   {
    "ts": "2026-11-27T20:01:09.371385+00:00",
@@ -3449,6 +3442,11 @@
    "ts": "2026-12-05T18:30:55.131903+00:00",
    "title": "Легендарный мод остался за бортом ремастера",
    "body": "Nightdive Studios планировала встроить лучший фанатский мод в обновленный Thief, но столкнулась с неожиданным препятствием. Авторам ремастера пришлось отказаться от этой идеи из-за проблем с использованием оригинальных з"
+  },
+  {
+   "ts": "2026-12-05T20:01:07.367128+00:00",
+   "title": "Конец эпохи рейнджеров",
+   "body": "Файтинг Power Rangers: Battle for the Grid исчезнет из продажи в Steam, а уже в конце месяца разработчики отключат сетевые серверы. При этом владельцы игры по-прежнему смогут запускать оффлайн-режимы."
   }
  ],
  "last_digest": "2026-W48"
