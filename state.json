@@ -2917,10 +2917,19 @@
   "https://www.nintendolife.com/#article-210099",
   "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
   "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
-  "https://www.pushsquare.com/#article-210068"
+  "https://www.pushsquare.com/#article-210068",
+  "j4mJw5ezfGJv66mneZZXGZ",
+  "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+  "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
+  "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
+  "https://www.pushsquare.com/#article-210051",
+  "https://www.pushsquare.com/#article-210043",
+  "https://www.pushsquare.com/#article-210046",
+  "https://www.nintendolife.com/#article-210056",
+  "https://www.nintendolife.com/#article-210050",
+  "https://www.nintendolife.com/#article-210058"
  ],
  "titles": [
-  "Охота на блогеров отменяется",
   "Охота на ведьм срывается в судах",
   "Ведьмак возвращается на сцену",
   "Halo уходит к Activision",
@@ -2939,7 +2948,8 @@
   "Улучшенный путь по Элизию",
   "Конец эпохи рейнджеров",
   "Абсурдный экшен в духе серий вроде 24",
-  "Залипание в Вайс-Сити продолжается"
+  "Залипание в Вайс-Сити продолжается",
+  "Выходные под стук колес и с картриджем с подвохом"
  ],
  "queue": [
   {
@@ -2955,15 +2965,17 @@
    "link": "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
    "ts": "2026-12-05T09:45:45.900022+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Выходные под стук колес и с картриджем с подвохом</b>\n\nНеделя у фанатов Nintendo выдалась бурной: сначала нас порадовали датой релиза Kirby and the World Beyond и стильными Joy-Con, а потом огорчили новостью про Game-Key Card. Делитесь в комментариях, во что будете играть эти пару дней.\n\n#Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/c05864c773e5e/1280x720.jpg",
+   "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
+   "ts": "2026-12-05T11:15:39.462732+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-05T11:01:03.559166+00:00",
  "published": [
-  {
-   "ts": "2026-11-27T11:01:08.666446+00:00",
-   "title": "Собираем карманный гардероб",
-   "body": "Уже 2 декабря в Pokémon Champions стартует масштабное обновление с балансными правками и Мега-эволюциями. Вдобавок разработчики готовят совместный кроссовер с Pokémon GO, который позволит раздобыть уникальный тематически"
-  },
   {
    "ts": "2026-11-27T12:30:57.563863+00:00",
    "title": "Коллаборация века или просто шутка?",
