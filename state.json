@@ -2911,10 +2911,12 @@
   "https://www.nintendolife.com/#article-210040",
   "https://www.nintendolife.com/#article-210039",
   "https://www.nintendolife.com/#article-210036",
-  "https://www.nintendolife.com/#article-210095"
+  "https://www.nintendolife.com/#article-210095",
+  "YU3s9Bs8S52mAmdM4XRgAk",
+  "https://www.gematsu.com/?p=1090898",
+  "https://www.nintendolife.com/#article-210099"
  ],
  "titles": [
-  "Парный размах вместо тройного",
   "Защита от взлома не дремлет",
   "Ушли от Xbox к зомби-хиту",
   "Охота на блогеров отменяется",
@@ -2933,7 +2935,8 @@
   "Марс в стиле Windows 98",
   "Готический скейтерский мороз",
   "Искусство подвело стратегию",
-  "Улучшенный путь по Элизию"
+  "Улучшенный путь по Элизию",
+  "Конец эпохи рейнджеров"
  ],
  "queue": [
   {
@@ -2949,15 +2952,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
    "ts": "2026-12-05T05:15:36.311440+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Конец эпохи рейнджеров</b>\n\nФайтинг Power Rangers: Battle for the Grid сегодня исчезнет из цифровых магазинов, включая Nintendo eShop, а весь его DLC-контент будет удален. Студия nWay также объявила, что полноценное отключение серверов игры с прекращением поддержки матчмейкинга и кроссплея состоится в конце декабря 2026 года.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/9de88e194254e/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+   "ts": "2026-12-05T06:45:39.281490+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-05T06:30:52.946541+00:00",
  "published": [
-  {
-   "ts": "2026-11-27T06:30:56.418430+00:00",
-   "title": "Опять прятаться от Team Cherry не будут",
-   "body": "Год назад разработчики из Aeternum Game Studios перенесли релиз своей игры, чтобы случайно не пересечься с Silksong. Теперь они уверяют, что больше не станут подстраиваться под любые возможные анонсы Team Cherry."
-  },
   {
    "ts": "2026-11-27T08:01:10.343434+00:00",
    "title": "Моды дошли до консолей",
