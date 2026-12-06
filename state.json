@@ -1,13 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/phantom-blade-zero-review-1",
-  "https://www.eurogamer.net/save-mass-effect-petition",
-  "https://www.eurogamer.net/call-of-duty-movie-cost-of-war",
-  "https://www.eurogamer.net/elden-ring-movie-a24-budget-200-million",
-  "https://www.eurogamer.net/knightmare-game-free-pc-original-cast",
-  "https://www.eurogamer.net/cyberpunk-edgerunners-season-2-major-theme",
-  "https://www.eurogamer.net/stalker-2-update-2-1-zone-lookout-playstation-asia-leak",
-  "https://www.eurogamer.net/fbi-investigates-psa-graded-card-theft-pokemon",
   "https://www.eurogamer.net/mass-effect-universe-details-dantics-claims",
   "https://www.rockpapershotgun.com/the-gamemaker-engine-series-behind-undertale-hotline-miami-and-spelunky-is-going-free-for-commercial-use-on-pc",
   "https://www.rockpapershotgun.com/with-xbox-cuts-not-done-microsoft-offer-voluntary-buyouts-to-around-60000-workers-across-the-company-in-latest-attempt-to-get-rid-of-staff",
@@ -2999,10 +2991,17 @@
   "https://www.pushsquare.com/#article-210092",
   "https://www.pushsquare.com/#article-210091",
   "https://www.nintendolife.com/#article-209807",
-  "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written"
+  "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+  "Erbwv2wDVZGrH9Cx3vui6d",
+  "SGdk8mw5w9TxuNFLkQB5KJ",
+  "3JsmoiMWb7mhUXbAe7oEsg",
+  "https://www.gematsu.com/?p=1091102",
+  "https://www.gematsu.com/?p=1090984",
+  "https://www.gematsu.com/?p=1091000",
+  "https://www.gematsu.com/?p=1091097",
+  "hQ3hYLLp6uVXr2cuqcC4wE"
  ],
  "titles": [
-  "Искусство подвело стратегию",
   "Улучшенный путь по Элизию",
   "Конец эпохи рейнджеров",
   "Абсурдный экшен в духе серий вроде 24",
@@ -3021,7 +3020,8 @@
   "Битва обложек: девять дверей, девять человек",
   "Диагноз для Америки от Rockstar",
   "Бесплатная сказка на вечер",
-  "Искусственный грех директора Crusader Kings 3"
+  "Искусственный грех директора Crusader Kings 3",
+  "Любопытство сильнее кода"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
    "ts": "2026-12-06T17:15:48.302559+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Любопытство сильнее кода</b>\n\nЭнтузиасту удалось пробраться в скрытую зомби-мини-игру из утекших билдов GTA 6 и погулять по Вайс-Сити за Джейсона и Люсию. Оказалось, что даже в черновых сборках мир проработан с безумной детализацией.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/dwxifSrgRWzUwvmTbTdSRV-2530-80.jpg",
+   "link": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+   "ts": "2026-12-06T18:45:39.785291+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-06T18:30:53.909454+00:00",
  "published": [
-  {
-   "ts": "2026-11-28T18:30:55.369523+00:00",
-   "title": "Роботы не заменят самураев",
-   "body": "Team Ninja призналась, что использует искусственный интеллект для ускорения рутинных задач при создании игр. При этом студия настаивает, что за творчество, атмосферу и поиск фана по-прежнему отвечают исключительно люди."
-  },
   {
    "ts": "2026-11-28T19:59:45.992640+00:00",
    "title": "Драконы уходят в отрыв",
