@@ -1,14 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/ghost-of-yotei-sucker-punch-lays-off-developers",
-  "https://www.eurogamer.net/13-scariest-spookiest-video-games-this-halloween",
-  "https://www.eurogamer.net/control-resonant-the-board-dialogue-crafted-gibberish",
-  "https://www.eurogamer.net/arkane-lyon-consultation-period-extended-december",
-  "https://www.eurogamer.net/steam-personal-calendar-full-release",
-  "https://www.eurogamer.net/onimusha-way-of-the-sword-enemy-difficulty-capcom",
-  "https://www.eurogamer.net/shenmue-3-enhanced-edition-delayed",
-  "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-petition",
-  "https://www.eurogamer.net/canadian-politician-bioware-employees-buy-studio-federal-support",
   "https://www.eurogamer.net/phantom-blade-zero-review-1",
   "https://www.eurogamer.net/save-mass-effect-petition",
   "https://www.eurogamer.net/call-of-duty-movie-cost-of-war",
@@ -2999,10 +2990,18 @@
   "https://www.pushsquare.com/#article-210067",
   "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
   "0260a006-df9d-4a70-bd61-fb0b0086fef2",
-  "https://www.pushsquare.com/#article-210107"
+  "https://www.pushsquare.com/#article-210107",
+  "0cee8a42-8701-4a5f-a4d8-a165887fd53f",
+  "ba41b69d-7916-489c-9bf5-d6eedf18b8cf",
+  "zGPjhWBVBCRzS3n3BDhwn9",
+  "5qh8qWyavEBvSUBSWxvfac",
+  "https://www.gematsu.com/?p=1091086",
+  "https://www.pushsquare.com/#article-210092",
+  "https://www.pushsquare.com/#article-210091",
+  "https://www.nintendolife.com/#article-209807",
+  "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written"
  ],
  "titles": [
-  "Готический скейтерский мороз",
   "Искусство подвело стратегию",
   "Улучшенный путь по Элизию",
   "Конец эпохи рейнджеров",
@@ -3021,7 +3020,8 @@
   "Джей Джилленхол возвращается без рубашки",
   "Битва обложек: девять дверей, девять человек",
   "Диагноз для Америки от Rockstar",
-  "Бесплатная сказка на вечер"
+  "Бесплатная сказка на вечер",
+  "Искусственный грех директора Crusader Kings 3"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession",
    "ts": "2026-12-06T14:15:38.189077+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Искусственный грех директора Crusader Kings 3</b>\n\nДиректор Crusader Kings 3 признался, что для недавнего DLC Silk & Silver тексты частично генерировала нейросеть. Игроки сразу разнесли дополнение в Steam, но разработчик считает главной проблемой не использование ИИ, а банально слабое качество итогового материала.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+   "ts": "2026-12-06T17:15:48.302559+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-06T17:01:01.138332+00:00",
  "published": [
-  {
-   "ts": "2026-11-28T17:01:10.041507+00:00",
-   "title": "Спрингфилд остался без ремастера",
-   "body": "Легендарная The Simpsons: Hit & Run могла получить современную версию, но проект тихо прикрыли. Один из разработчиков проговорился, что игра пал жертвой масштабной волны отмен в студии. Фанатам культовой GTA про желтую с"
-  },
   {
    "ts": "2026-11-28T18:30:55.369523+00:00",
    "title": "Роботы не заменят самураев",
