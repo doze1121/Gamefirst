@@ -1,6 +1,5 @@
 {
  "ids": [
-  "3x8WYLk9c5iZwFRtC2NhzZ",
   "RuELA3b9ugEsRfFrDzdM2P",
   "oWkz86GpQiJHBfdBWMmn2J",
   "92GTbYP8tp6fF64iQzhZ7e",
@@ -2999,10 +2998,10 @@
   "vSa8jiRqLHwMMbQoGbyBJ6",
   "https://www.nintendolife.com/#article-210109",
   "https://www.nintendolife.com/#article-210108",
-  "86626714-661c-4a8b-b8a3-7fdaf985e78e"
+  "86626714-661c-4a8b-b8a3-7fdaf985e78e",
+  "4d33c130-4680-46a4-ab3a-c5b7e539fa6a"
  ],
  "titles": [
-  "В",
   "Ностальгия по нулевым в новом симуляторе",
   "Новый рекорд скорости для культовой серии",
   "Марс в стиле Windows 98",
@@ -3021,7 +3020,8 @@
   "Вид из глаз в Fortnite",
   "Корпоративный путь к успеху",
   "Монстры зовут в дорогу",
-  "Никаких перезапусков для Mortal Kombat"
+  "Никаких перезапусков для Mortal Kombat",
+  "Джей Джилленхол возвращается без рубашки"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
    "ts": "2026-12-06T08:15:40.996421+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Джей Джилленхол возвращается без рубашки</b>\n\nAmazon поделилась постером сиквела Road House с раздетым по пояс\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/12/06/road-house-2-release-date-1796516510589.png?width=1280&format=jpg&auto=webp&quality=80",
+   "link": "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
+   "ts": "2026-12-06T09:45:43.337273+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-06T09:30:51.901713+00:00",
  "published": [
-  {
-   "ts": "2026-11-28T09:30:56.051707+00:00",
-   "title": "Mii-драйв подвезли в наушники",
-   "body": "В приложении Nintendo Music появился объёмный саундтрек из Tomodachi Life. Фанаты симулятора жизни могут зависнуть под 141 трек общей продолжительностью почти в четыре часа."
-  },
   {
    "ts": "2026-11-28T11:01:05.706787+00:00",
    "title": "Деньги возвращаются в кошелек",
