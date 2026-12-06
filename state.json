@@ -2996,10 +2996,11 @@
   "https://www.nintendolife.com/#article-210090",
   "https://news.xbox.com/en-us/?p=228837",
   "https://news.xbox.com/en-us/?p=228682",
-  "vSa8jiRqLHwMMbQoGbyBJ6"
+  "vSa8jiRqLHwMMbQoGbyBJ6",
+  "https://www.nintendolife.com/#article-210109",
+  "https://www.nintendolife.com/#article-210108"
  ],
  "titles": [
-  "Прыжки с УПМ и гиганты",
   "Тихий час для разработчиков Resident Evil Requiem",
   "В",
   "Ностальгия по нулевым в новом симуляторе",
@@ -3018,7 +3019,8 @@
   "Призрачный отель для ёкаев",
   "Билет на Рокфорт-Айленд",
   "Вид из глаз в Fortnite",
-  "Корпоративный путь к успеху"
+  "Корпоративный путь к успеху",
+  "Монстры зовут в дорогу"
  ],
  "queue": [
   {
@@ -3034,15 +3036,17 @@
    "link": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
    "ts": "2026-12-06T05:15:37.974051+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Монстры зовут в дорогу</b>\n\nSquare Enix отметилась декабрьским релизом Dragon Quest Monsters: The Dark Prince. Профильная пресса уже успела оценить новинку, вынеся свой вердикт новому путешествию по миру монстров. Критики делятся впечатлениями, а игроки отправляются исследовать свежие приключения.\n\n#релиз #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/2991eb0c5ab9c/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
+   "ts": "2026-12-06T06:45:50.843021+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-06T06:30:50.479907+00:00",
  "published": [
-  {
-   "ts": "2026-11-28T06:30:59.448403+00:00",
-   "title": "Не дождались в Спрингфилде",
-   "body": "Культовая The Simpsons: Hit & Run вряд ли получит долгожданное переиздание. Один из разработчиков проговорился, что их амбициозный проект свернули, хотя фанаты годами молили о камбэке игры."
-  },
   {
    "ts": "2026-11-28T08:01:03.156974+00:00",
    "title": "Warframe потянет на сиквел",
