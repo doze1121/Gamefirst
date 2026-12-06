@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/mass-effect-fans-save-rpg-times-square",
-  "https://www.eurogamer.net/xbox-ai-microsoft-voluntary-exit-offer-60000",
   "https://www.eurogamer.net/ghost-of-yotei-sucker-punch-lays-off-developers",
   "https://www.eurogamer.net/13-scariest-spookiest-video-games-this-halloween",
   "https://www.eurogamer.net/control-resonant-the-board-dialogue-crafted-gibberish",
@@ -2999,10 +2997,11 @@
   "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
   "https://www.gematsu.com/?p=1091019",
   "https://www.pushsquare.com/#article-210067",
-  "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america"
+  "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+  "0260a006-df9d-4a70-bd61-fb0b0086fef2",
+  "https://www.pushsquare.com/#article-210107"
  ],
  "titles": [
-  "Марс в стиле Windows 98",
   "Готический скейтерский мороз",
   "Искусство подвело стратегию",
   "Улучшенный путь по Элизию",
@@ -3021,7 +3020,8 @@
   "Никаких перезапусков для Mortal Kombat",
   "Джей Джилленхол возвращается без рубашки",
   "Битва обложек: девять дверей, девять человек",
-  "Диагноз для Америки от Rockstar"
+  "Диагноз для Америки от Rockstar",
+  "Бесплатная сказка на вечер"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
    "ts": "2026-12-06T12:45:42.175423+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Бесплатная сказка на вечер</b>\n\nНовый бесплатный экшен-RPG Silver Palace завершит год мощным релизом 14 декабря. Проект привлекает внимание сказочной атмосферой, хотя критики отмечают вторичность его идей на фоне других игр жанра.\n\n#релиз #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/cd38db7ddb77c/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession",
+   "ts": "2026-12-06T14:15:38.189077+00:00",
    "tries": 0
   }
  ],
