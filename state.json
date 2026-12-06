@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Никаких перезапусков для Mortal Kombat</b>\n\nСоавтор серии Эд Бун развеял слухи о том, что следующая часть файтинга станет очередным мягким перезапуском франшизы. Разработчики готовят для фанатов что-то совсем другое.\n\n#новости #индустрия\n\n🎮 Первый игровой",
-   "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png?width=1280&format=jpg&auto=webp&quality=80",
-   "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
-   "ts": "2026-12-06T08:15:40.996421+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Джей Джилленхол возвращается без рубашки</b>\n\nAmazon поделилась постером сиквела Road House с раздетым по пояс\n\n🎮 Первый игровой",
    "image": "https://assets-prd.ignimgs.com/2026/12/06/road-house-2-release-date-1796516510589.png?width=1280&format=jpg&auto=webp&quality=80",
    "link": "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-06T11:01:10.583377+00:00",
+ "last_post": "2026-12-06T12:30:52.598603+00:00",
  "published": [
   {
    "ts": "2026-11-28T12:30:55.354110+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-06T11:01:10.583377+00:00",
    "title": "Монстры зовут в дорогу",
    "body": "Square Enix отметилась декабрьским релизом Dragon Quest Monsters: The Dark Prince. Профильная пресса уже успела оценить новинку, вынеся свой вердикт новому путешествию по миру монстров. Критики делятся впечатлениями, а и"
+  },
+  {
+   "ts": "2026-12-06T12:30:52.598603+00:00",
+   "title": "Никаких перезапусков для Mortal Kombat",
+   "body": "Соавтор серии Эд Бун развеял слухи о том, что следующая часть файтинга станет очередным мягким перезапуском франшизы. Разработчики готовят для фанатов что-то совсем другое."
   }
  ],
  "last_digest": "2026-W48"
