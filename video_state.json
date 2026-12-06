@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-14 12:00",
   "2026-11-14 19:00",
   "2026-11-15 12:00",
   "вручную 2026-11-15 12:10",
@@ -59,7 +58,8 @@
   "2026-12-05 12:00",
   "2026-12-05 19:00",
   "2026-12-06 12:00",
-  "вручную 2026-12-06 12:18"
+  "вручную 2026-12-06 12:18",
+  "2026-12-06 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -153,15 +153,10 @@
   "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
   "e5ee586f-06b2-4db4-8f4e-84c152df79ff",
   "https://www.pushsquare.com/#article-210106",
-  "https://www.nintendolife.com/#article-210109"
+  "https://www.nintendolife.com/#article-210109",
+  "86626714-661c-4a8b-b8a3-7fdaf985e78e"
  ],
  "topics": [
-  {
-   "ts": "2026-11-18T18:20:07.691599+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "PS5 Pro не тянет GTA 6 в 60 FPS?",
-   "src": "Even the PS5 Pro is \"not powerful enough\" to run GTA 6 at 60FPS or 40FPS, Rockstar says"
-  },
   {
    "ts": "2026-11-19T06:53:50.217879+00:00",
    "game": "Grand Theft Auto VI",
@@ -395,6 +390,12 @@
    "game": "Resident Evil Code: Veronica X",
    "title": "Resident Evil Veronica на The Game Awards!",
    "src": "Resident Evil Veronica Teased For The Game Awards"
+  },
+  {
+   "ts": "2026-12-06T16:01:16.881442+00:00",
+   "game": "Mortal Kombat",
+   "title": "Mortal Kombat без ребута!",
+   "src": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors"
   }
  ]
 }
