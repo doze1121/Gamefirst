@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-13 12:00",
   "2026-11-13 19:00",
   "2026-11-14 12:00",
   "2026-11-14 19:00",
@@ -59,7 +58,8 @@
   "вручную 2026-12-04 14:29",
   "2026-12-04 19:00",
   "2026-12-05 12:00",
-  "2026-12-05 19:00"
+  "2026-12-05 19:00",
+  "2026-12-06 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -151,15 +151,10 @@
   "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
   "https://www.pushsquare.com/#article-210082",
   "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-  "e5ee586f-06b2-4db4-8f4e-84c152df79ff"
+  "e5ee586f-06b2-4db4-8f4e-84c152df79ff",
+  "https://www.pushsquare.com/#article-210106"
  ],
  "topics": [
-  {
-   "ts": "2026-11-18T16:13:38.574153+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "GTA 6 без реиграбельности миссий?",
-   "src": "You cannot replay missions in GTA 6, but you can use multiple save files, as Rockstar explains how it made missions \"harder to fail\""
-  },
   {
    "ts": "2026-11-18T17:22:02.005361+00:00",
    "game": "Grand Theft Auto VI",
@@ -393,6 +388,12 @@
    "game": "Grand Theft Auto VI",
    "title": "15 000 реплик для GTA 6!",
    "src": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6"
+  },
+  {
+   "ts": "2026-12-06T09:01:31.222835+00:00",
+   "game": "Fortnite",
+   "title": "Fortnite вводит вид от первого лица!",
+   "src": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season"
   }
  ]
 }
