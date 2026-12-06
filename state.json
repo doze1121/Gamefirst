@@ -2998,10 +2998,10 @@
   "https://news.xbox.com/en-us/?p=228682",
   "vSa8jiRqLHwMMbQoGbyBJ6",
   "https://www.nintendolife.com/#article-210109",
-  "https://www.nintendolife.com/#article-210108"
+  "https://www.nintendolife.com/#article-210108",
+  "86626714-661c-4a8b-b8a3-7fdaf985e78e"
  ],
  "titles": [
-  "Тихий час для разработчиков Resident Evil Requiem",
   "В",
   "Ностальгия по нулевым в новом симуляторе",
   "Новый рекорд скорости для культовой серии",
@@ -3020,7 +3020,8 @@
   "Билет на Рокфорт-Айленд",
   "Вид из глаз в Fortnite",
   "Корпоративный путь к успеху",
-  "Монстры зовут в дорогу"
+  "Монстры зовут в дорогу",
+  "Никаких перезапусков для Mortal Kombat"
  ],
  "queue": [
   {
@@ -3035,6 +3036,13 @@
    "image": "https://images.nintendolife.com/2991eb0c5ab9c/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
    "ts": "2026-12-06T06:45:50.843021+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Никаких перезапусков для Mortal Kombat</b>\n\nСоавтор серии Эд Бун развеял слухи о том, что следующая часть файтинга станет очередным мягким перезапуском франшизы. Разработчики готовят для фанатов что-то совсем другое.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png?width=1280&format=jpg&auto=webp&quality=80",
+   "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+   "ts": "2026-12-06T08:15:40.996421+00:00",
    "tries": 0
   }
  ],
