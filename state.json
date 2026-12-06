@@ -1,10 +1,5 @@
 {
  "ids": [
-  "92GTbYP8tp6fF64iQzhZ7e",
-  "eaJkExPmRZk7Cvq7f9WewA",
-  "8yNEvmpuMFRQHLQheDzuCA",
-  "6wKiTybQ4it36f9x33GGTB",
-  "LkVctyrpEb9tCkpsg9a7ti",
   "https://www.eurogamer.net/mass-effect-fans-save-rpg-times-square",
   "https://www.eurogamer.net/xbox-ai-microsoft-voluntary-exit-offer-60000",
   "https://www.eurogamer.net/ghost-of-yotei-sucker-punch-lays-off-developers",
@@ -2999,10 +2994,14 @@
   "86626714-661c-4a8b-b8a3-7fdaf985e78e",
   "4d33c130-4680-46a4-ab3a-c5b7e539fa6a",
   "https://www.rockpapershotgun.com/the-sunday-papers-839",
-  "https://www.nintendolife.com/#article-210048"
+  "https://www.nintendolife.com/#article-210048",
+  "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+  "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
+  "https://www.gematsu.com/?p=1091019",
+  "https://www.pushsquare.com/#article-210067",
+  "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america"
  ],
  "titles": [
-  "Новый рекорд скорости для культовой серии",
   "Марс в стиле Windows 98",
   "Готический скейтерский мороз",
   "Искусство подвело стратегию",
@@ -3021,7 +3020,8 @@
   "Монстры зовут в дорогу",
   "Никаких перезапусков для Mortal Kombat",
   "Джей Джилленхол возвращается без рубашки",
-  "Битва обложек: девять дверей, девять человек"
+  "Битва обложек: девять дверей, девять человек",
+  "Диагноз для Америки от Rockstar"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
    "ts": "2026-12-06T11:15:40.903722+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Диагноз для Америки от Rockstar</b>\n\nНовый анализ истории студии помогает понять, почему сатира в GTA 6 бьет точнее и злее, чем когда-либо раньше. Разработчики десятилетиями изучали изнанку американской культуры, и в новой части их высказывание станет предельно откровенным.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+   "ts": "2026-12-06T12:45:42.175423+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-06T12:30:52.598603+00:00",
  "published": [
-  {
-   "ts": "2026-11-28T12:30:55.354110+00:00",
-   "title": "Косые взгляды и шарлатаны",
-   "body": "Редакция Eurogamer снова делится тем, во что залипла на этой неделе. Пока Берти исследует живописную сельскую Англию XVII века, Коннор отыгрывает полного мерзавца за решеткой, а Дом вновь собирает косые взгляды прохожих."
-  },
   {
    "ts": "2026-11-28T14:01:06.707543+00:00",
    "title": "Мягкий старт нового поколения",
