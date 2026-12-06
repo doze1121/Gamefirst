@@ -1,7 +1,5 @@
 {
  "ids": [
-  "RuELA3b9ugEsRfFrDzdM2P",
-  "oWkz86GpQiJHBfdBWMmn2J",
   "92GTbYP8tp6fF64iQzhZ7e",
   "eaJkExPmRZk7Cvq7f9WewA",
   "8yNEvmpuMFRQHLQheDzuCA",
@@ -2999,10 +2997,11 @@
   "https://www.nintendolife.com/#article-210109",
   "https://www.nintendolife.com/#article-210108",
   "86626714-661c-4a8b-b8a3-7fdaf985e78e",
-  "4d33c130-4680-46a4-ab3a-c5b7e539fa6a"
+  "4d33c130-4680-46a4-ab3a-c5b7e539fa6a",
+  "https://www.rockpapershotgun.com/the-sunday-papers-839",
+  "https://www.nintendolife.com/#article-210048"
  ],
  "titles": [
-  "Ностальгия по нулевым в новом симуляторе",
   "Новый рекорд скорости для культовой серии",
   "Марс в стиле Windows 98",
   "Готический скейтерский мороз",
@@ -3021,7 +3020,8 @@
   "Корпоративный путь к успеху",
   "Монстры зовут в дорогу",
   "Никаких перезапусков для Mortal Kombat",
-  "Джей Джилленхол возвращается без рубашки"
+  "Джей Джилленхол возвращается без рубашки",
+  "Битва обложек: девять дверей, девять человек"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/06/road-house-2-release-date-1796516510589.png?width=1280&format=jpg&auto=webp&quality=80",
    "link": "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
    "ts": "2026-12-06T09:45:43.337273+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Битва обложек: девять дверей, девять человек</b>\n\nРедакция Nintendo Life запустила очередное голосование в рубрике Box Art Brawl, где фанаты выбирают лучшее оформление для культовой DS-игры 999: Nine Hours, Nine Persons, Nine Doors. На этот раз геймерам предстоит сравнить региональные варианты обложек этого мрачного визуального романа.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/8cbc6da5de7bd/1280x720.jpg",
+   "link": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
+   "ts": "2026-12-06T11:15:40.903722+00:00",
    "tries": 0
   }
  ],
