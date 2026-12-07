@@ -1,7 +1,5 @@
 {
  "ids": [
-  "UgSKeX8mthQEuvhPiHpBWd",
-  "https://www.gematsu.com/?p=1086208",
   "https://www.gematsu.com/?p=1086291",
   "2707f8fe-1b1a-4701-b4ab-a8afc8296b26",
   "3fhm8GZ9tXMaa98iZeCMgU",
@@ -2999,10 +2997,11 @@
   "wXdmpxkXwdC9uQiYNdDsqN",
   "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
   "https://www.gematsu.com/?p=1091118",
-  "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit"
+  "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
+  "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+  "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio"
  ],
  "titles": [
-  "Корпоративный путь к успеху",
   "Монстры зовут в дорогу",
   "Никаких перезапусков для Mortal Kombat",
   "Джей Джилленхол возвращается без рубашки",
@@ -3021,7 +3020,8 @@
   "Возвращение дракона откладывается",
   "Машина времени в мире RPG",
   "Слухи о Persona 6 звучат всё громче",
-  "Захват вашего рабочего стола"
+  "Захват вашего рабочего стола",
+  "Отец Мастера Чифа готов вернуться к Halo"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/PC-accessory-creep-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
    "ts": "2026-12-07T18:45:42.244621+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Отец Мастера Чифа готов вернуться к Halo</b>\n\nОдин из создателей оригинальной трилогии и дизайнер культового шлема Маркус Лейто заявил, что не против обсудить сотрудничество с новой командой Microsoft, занимающейся серией. Сам разработчик сейчас свободен и открыт к интересным предложениям после закрытия своей студии.\n\n#индустрия #Xbox\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/digitalfoundry-2021-halo-combat-evolved-season-7-master-chief-collection-1622735120728.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
+   "ts": "2026-12-07T20:15:37.770814+00:00",
    "tries": 0
   }
  ],
