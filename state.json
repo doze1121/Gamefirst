@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/steams-ai-disclosures-are-akin-to-forcing-developers-to-list-their-voting-history-says-man-who-must-hate-seeing-eggs-virtue-signal-that-theyre-free-range",
-  "https://www.rockpapershotgun.com/220000-signatory-petition-to-save-mass-effect-doesnt-mention-bioware-suggests-giving-mass-effect-5-to-somebody-else",
-  "https://www.rockpapershotgun.com/it-flips-up-fallout-new-vegas-modders-yell-after-releasing-a-funky-pip-boy-based-on-cancelled-entry-van-burens-design-docs",
-  "https://www.rockpapershotgun.com/clean-a-whole-planet-with-a-toothbrush-in-moon-sweepers-the-powerwash-genres-latest-crime-against-perfectionists",
-  "https://www.rockpapershotgun.com/this-week-in-pc-games-run-a-shady-cyberpunk-boutique-in-probably-stolen-autobattle-viking-towns-in-northgard-battlegrounds-and-trash-homophobic-robots-in-virtue-and-a-sledgehammer",
-  "https://www.rockpapershotgun.com/32-year-old-ellipsoid-horror-game-ecstatica-gets-a-pc-re-release-today-showing-us-an-alternative-timeline-in-which-polygonal-3d-never-became-dominant",
-  "https://www.rockpapershotgun.com/mass-effect-5-was-named-universe-partly-because-it-let-players-generate-alternate-timelines-based-on-their-choices-in-previous-entries-technical-director-says",
   "https://www.rockpapershotgun.com/the-sunday-papers-833",
   "https://www.rockpapershotgun.com/abelina-is-a-strange-platforming-romp-through-a-natural-afterlife-from-a-former-league-of-legends-animator-and-the-composer-of-zach-creggers-resident-evil",
   "https://www.rockpapershotgun.com/system-shock-and-deus-ex-they-were-rpgs-people-called-them-rpgs-gloomwoods-publisher-isnt-too-keen-on-using-the-term-immersive-sim-despite-it-being-one",
@@ -2999,10 +2992,16 @@
   "hQ3hYLLp6uVXr2cuqcC4wE",
   "f2558423-ed22-43b8-a5dd-61b6c84ac9f8",
   "https://www.pushsquare.com/#article-210103",
-  "BfFyFNk5xk8uRLDbeSUAtU"
+  "BfFyFNk5xk8uRLDbeSUAtU",
+  "4496458e-5231-4096-b3cc-0c1741094009",
+  "25dac054-3958-42d3-bd61-bffc83e957bc",
+  "0788a52d-db8e-46dc-a318-2d7eef91dff5",
+  "BPDszWzLBt336XGVgFWgJZ",
+  "S4LFtrtra99bXKFok3SWfg",
+  "XBCTT7TbEu7CeDcEFarWZg",
+  "https://www.nintendolife.com/#article-210116"
  ],
  "titles": [
-  "Конец эпохи рейнджеров",
   "Абсурдный экшен в духе серий вроде 24",
   "Залипание в Вайс-Сити продолжается",
   "Выходные под стук колес и с картриджем с подвохом",
@@ -3021,7 +3020,8 @@
   "Бесплатная сказка на вечер",
   "Искусственный грех директора Crusader Kings 3",
   "Любопытство сильнее кода",
-  "Тень GTA 6 и цифровая засуха"
+  "Тень GTA 6 и цифровая засуха",
+  "Новая нить судьбы для тактиков"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
    "ts": "2026-12-06T20:15:49.261414+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Новая нить судьбы для тактиков</b>\n\nNintendo готовит масштабное обновление до версии 1.2.0 и второй набор DLC для тактической RPG Fire Emblem: Fortune's Weave на Switch 2. Долгожданные новинки поступят в продажу уже на следующей неделе, добавив в игру немало свежего контента.\n\n#релиз #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/29ad6590a5050/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week",
+   "ts": "2026-12-07T05:15:37.078019+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-07T05:01:05.078721+00:00",
  "published": [
-  {
-   "ts": "2026-11-29T05:01:12.751245+00:00",
-   "title": "Четыре часа на один заход",
-   "body": "Автор PC Gamer провел четыре часа в подземелье Blackrock Depths из WoW и всерьез усомнился, нужны ли современной игровой индустрии такие марафоны. Раньше подобные эпические рейды были нормой, но сегодня редкий игрок гото"
-  },
   {
    "ts": "2026-11-29T06:30:53.215339+00:00",
    "title": "Легкие деньги до патча",
