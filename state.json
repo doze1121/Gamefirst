@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1085995",
-  "https://www.gematsu.com/?p=1085950",
-  "https://www.gematsu.com/?p=1085901",
-  "https://www.gematsu.com/?p=1085944",
-  "https://www.gematsu.com/?p=1085915",
   "UgSKeX8mthQEuvhPiHpBWd",
   "https://www.gematsu.com/?p=1086208",
   "https://www.gematsu.com/?p=1086291",
@@ -2999,10 +2994,14 @@
   "5825ef44-c269-4fbf-93a7-70dc350e4020",
   "HegrXezmsxJf9rbUJniJg",
   "t7MgNPKvuyPBNy8Y7QkF3Y",
-  "https://www.pushsquare.com/#article-210162"
+  "https://www.pushsquare.com/#article-210162",
+  "4fee525a-1788-4e02-949b-947c9d6f6821",
+  "wXdmpxkXwdC9uQiYNdDsqN",
+  "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+  "https://www.gematsu.com/?p=1091118",
+  "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit"
  ],
  "titles": [
-  "Вид из глаз в Fortnite",
   "Корпоративный путь к успеху",
   "Монстры зовут в дорогу",
   "Никаких перезапусков для Mortal Kombat",
@@ -3021,7 +3020,8 @@
   "Кассетные монстры переезжают в Лондон",
   "Возвращение дракона откладывается",
   "Машина времени в мире RPG",
-  "Слухи о Persona 6 звучат всё громче"
+  "Слухи о Persona 6 звучат всё громче",
+  "Захват вашего рабочего стола"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/62206a27b3d7c/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/persona-6-reveal-rumour-gains-momentum-as-special-music-show-is-confirmed-for-the-game-awards",
    "ts": "2026-12-07T17:15:54.119765+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Захват вашего рабочего стола</b>\n\nПроизводители железа всё сильнее захламляют наши столы странными и бесполезными аксессуарами для ПК. Горы ненужных проводов и сомнительных девайсов растут с каждым годом, превращая игровое пространство в склад излишеств.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/PC-accessory-creep-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
+   "ts": "2026-12-07T18:45:42.244621+00:00",
    "tries": 0
   }
  ],
