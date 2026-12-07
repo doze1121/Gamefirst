@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/ive-got-egg-on-my-face-because-steams-personal-calendar-feature-has-apparently-been-a-test-this-whole-time-and-is-only-now-actually-a-fully-fledged-component",
-  "https://www.gematsu.com/?p=1086173",
-  "https://www.gematsu.com/?p=1086164",
   "https://www.gematsu.com/?p=1086168",
   "https://www.gematsu.com/?p=1086159",
   "https://www.gematsu.com/?p=1086141",
@@ -2999,10 +2996,12 @@
   "https://www.gematsu.com/?p=1091128",
   "https://www.nintendolife.com/#article-210118",
   "https://www.gematsu.com/?p=1091115",
-  "https://www.nintendolife.com/#article-210119"
+  "https://www.nintendolife.com/#article-210119",
+  "cuZMVUkUN3E4jQSycPs7fc",
+  "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+  "https://www.nintendolife.com/#article-210123"
  ],
  "titles": [
-  "Легендарный мод остался за бортом ремастера",
   "Конец эпохи рейнджеров",
   "Призрачный отель для ёкаев",
   "Билет на Рокфорт-Айленд",
@@ -3021,7 +3020,8 @@
   "Старые шрамы Halo",
   "Гоити Суда возвращается к корням",
   "Дикие места вместо тихой рыбалки",
-  "Чуть не отменили ради Switch 2"
+  "Чуть не отменили ради Switch 2",
+  "Кассетные монстры переезжают в Лондон"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2",
    "ts": "2026-12-07T11:15:41.448278+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Кассетные монстры переезжают в Лондон</b>\n\nСиквел пиксельной RPG Cassette Beasts с подзаголовком 2002 заглянет на Switch 2 уже 4 марта 2027 года. Полноценное продолжение сменит тропический Нью-Виррал на мрачный британский Ноднол, добавит свежих\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/a0997e3f4d7b7/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release",
+   "ts": "2026-12-07T12:45:44.234788+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-07T12:30:55.134071+00:00",
  "published": [
-  {
-   "ts": "2026-11-29T12:30:56.309191+00:00",
-   "title": "Тень доберется до нового железа",
-   "body": "Аниме-экшен The Eminence In Shadow: Phantom Echoes заглянет на Switch 2 и другие платформы в мае 2027 года. Команда Team Caravan и издатели выкатили свежий трейлер и открыли предзаказы на этот рогалик по популярной франш"
-  },
   {
    "ts": "2026-11-29T14:01:05.508376+00:00",
    "title": "Утонуло в дне оке",
