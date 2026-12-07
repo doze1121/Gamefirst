@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086168",
-  "https://www.gematsu.com/?p=1086159",
-  "https://www.gematsu.com/?p=1086141",
   "https://www.gematsu.com/?p=1086036",
   "https://www.gematsu.com/?p=1086052",
   "https://www.gematsu.com/?p=1086041",
@@ -2999,10 +2996,12 @@
   "https://www.nintendolife.com/#article-210119",
   "cuZMVUkUN3E4jQSycPs7fc",
   "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
-  "https://www.nintendolife.com/#article-210123"
+  "https://www.nintendolife.com/#article-210123",
+  "ofeoJXt2jYYmWEaenBUgHE",
+  "https://www.nintendolife.com/#article-209079",
+  "https://www.pushsquare.com/#article-210143"
  ],
  "titles": [
-  "Конец эпохи рейнджеров",
   "Призрачный отель для ёкаев",
   "Билет на Рокфорт-Айленд",
   "Вид из глаз в Fortnite",
@@ -3021,7 +3020,8 @@
   "Гоити Суда возвращается к корням",
   "Дикие места вместо тихой рыбалки",
   "Чуть не отменили ради Switch 2",
-  "Кассетные монстры переезжают в Лондон"
+  "Кассетные монстры переезжают в Лондон",
+  "Возвращение дракона откладывается"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/a0997e3f4d7b7/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release",
    "ts": "2026-12-07T12:45:44.234788+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Возвращение дракона откладывается</b>\n\nПо данным надежного инсайдера Billbil-Kun, долгожданный анонс Spyro: A Realm Beyond состоится уже на этой неделе на The Game Awards. Сразу после шоу откроются предзаказы, а полноценный релиз игры запланирован лишь на март 2027 года.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/d9e6d1afef4fd/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/rumour-spyros-at-the-game-awards-with-release-in-early-2027",
+   "ts": "2026-12-07T14:15:53.406733+00:00",
    "tries": 0
   }
  ],
