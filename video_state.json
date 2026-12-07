@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-14 19:00",
   "2026-11-15 12:00",
   "вручную 2026-11-15 12:10",
   "2026-11-15 19:00",
@@ -59,7 +58,8 @@
   "2026-12-05 19:00",
   "2026-12-06 12:00",
   "вручную 2026-12-06 12:18",
-  "2026-12-06 19:00"
+  "2026-12-06 19:00",
+  "2026-12-07 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -154,15 +154,10 @@
   "e5ee586f-06b2-4db4-8f4e-84c152df79ff",
   "https://www.pushsquare.com/#article-210106",
   "https://www.nintendolife.com/#article-210109",
-  "86626714-661c-4a8b-b8a3-7fdaf985e78e"
+  "86626714-661c-4a8b-b8a3-7fdaf985e78e",
+  "1070d58f-f751-4173-862b-f177442c9dff"
  ],
  "topics": [
-  {
-   "ts": "2026-11-19T06:53:50.217879+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Отслужил ради GTA 6!",
-   "src": "43 Army Members Reenlisted in Exchange for Paid Time Off to Play GTA 6"
-  },
   {
    "ts": "2026-11-19T09:01:43.324545+00:00",
    "game": "Grand Theft Auto VI",
@@ -396,6 +391,12 @@
    "game": "Mortal Kombat",
    "title": "Mortal Kombat без ребута!",
    "src": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors"
+  },
+  {
+   "ts": "2026-12-07T09:01:33.710630+00:00",
+   "game": "The Elder Scrolls VI",
+   "title": "TES 6: Bethesda исполнила мечту фаната",
+   "src": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch"
   }
  ]
 }
