@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-15 12:00",
   "вручную 2026-11-15 12:10",
   "2026-11-15 19:00",
   "вручную 2026-11-15 19:14",
@@ -59,7 +58,8 @@
   "2026-12-06 12:00",
   "вручную 2026-12-06 12:18",
   "2026-12-06 19:00",
-  "2026-12-07 12:00"
+  "2026-12-07 12:00",
+  "2026-12-07 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -155,15 +155,10 @@
   "https://www.pushsquare.com/#article-210106",
   "https://www.nintendolife.com/#article-210109",
   "86626714-661c-4a8b-b8a3-7fdaf985e78e",
-  "1070d58f-f751-4173-862b-f177442c9dff"
+  "1070d58f-f751-4173-862b-f177442c9dff",
+  "https://www.pushsquare.com/#article-210131"
  ],
  "topics": [
-  {
-   "ts": "2026-11-19T09:01:43.324545+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "В GTA 6 нет проституток?",
-   "src": "GTA 6 Doesn't Let Players Pick Up Prostitutes, but Rockstar Has a Logical Reason for It"
-  },
   {
    "ts": "2026-11-19T16:04:18.890292+00:00",
    "game": "Grand Theft Auto VI",
@@ -397,6 +392,12 @@
    "game": "The Elder Scrolls VI",
    "title": "TES 6: Bethesda исполнила мечту фаната",
    "src": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch"
+  },
+  {
+   "ts": "2026-12-07T16:02:47.890187+00:00",
+   "game": "Persona",
+   "title": "Persona 1 и 2 получат ремейки?",
+   "src": "'We Are Reviewing It Internally': Persona 1 and 2 Remakes Officially Being Weighed Up by Atlus"
   }
  ]
 }
