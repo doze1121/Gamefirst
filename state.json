@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086036",
-  "https://www.gematsu.com/?p=1086052",
-  "https://www.gematsu.com/?p=1086041",
-  "https://www.gematsu.com/?p=1086026",
   "https://www.gematsu.com/?p=1086028",
   "https://www.gematsu.com/?p=1086015",
   "https://www.gematsu.com/?p=1086012",
@@ -2999,10 +2995,13 @@
   "https://www.nintendolife.com/#article-210123",
   "ofeoJXt2jYYmWEaenBUgHE",
   "https://www.nintendolife.com/#article-209079",
-  "https://www.pushsquare.com/#article-210143"
+  "https://www.pushsquare.com/#article-210143",
+  "cbNjdjCnc4LqXjEszj5beG",
+  "jQGmDHqpWWfe2r8Eb35Xak",
+  "https://www.pushsquare.com/#article-210110",
+  "https://www.pushsquare.com/#article-210093"
  ],
  "titles": [
-  "Призрачный отель для ёкаев",
   "Билет на Рокфорт-Айленд",
   "Вид из глаз в Fortnite",
   "Корпоративный путь к успеху",
@@ -3021,7 +3020,8 @@
   "Дикие места вместо тихой рыбалки",
   "Чуть не отменили ради Switch 2",
   "Кассетные монстры переезжают в Лондон",
-  "Возвращение дракона откладывается"
+  "Возвращение дракона откладывается",
+  "Машина времени в мире RPG"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/d9e6d1afef4fd/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/rumour-spyros-at-the-game-awards-with-release-in-early-2027",
    "ts": "2026-12-07T14:15:53.406733+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Машина времени в мире RPG</b>\n\nАвторы масштабного free-to-play экшена Where Winds Meet удивили игроков неожиданным кроссовером с интерактивным кино Detroit: Become Human. Такая коллаборация спустя столько лет после релиза творения Quantic Dream вызглавленую волну удивления в сети. Сама игра тем временем готовится к масштабному обновлению с новой восточной локацией на Рождество.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/f461adb18707f/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human",
+   "ts": "2026-12-07T15:45:42.058003+00:00",
    "tries": 0
   }
  ],
