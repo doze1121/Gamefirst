@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/helena-cloud-district-is-a-megastructure-photography-game-laser-targeted-at-my-interests-and-its-out-next-week",
-  "https://www.rockpapershotgun.com/paralives-first-major-update-slips-to-next-year-but-when-it-comes-you-can-expect-some-pretty-meaty-improvements-for-all-of-its-main-features",
   "https://www.rockpapershotgun.com/ive-got-egg-on-my-face-because-steams-personal-calendar-feature-has-apparently-been-a-test-this-whole-time-and-is-only-now-actually-a-fully-fledged-component",
   "https://www.gematsu.com/?p=1086173",
   "https://www.gematsu.com/?p=1086164",
@@ -2999,10 +2997,11 @@
   "https://www.nintendolife.com/#article-210116",
   "4b236bb8-d7cf-48c2-af07-f74484f71c8d",
   "https://www.gematsu.com/?p=1091128",
-  "https://www.nintendolife.com/#article-210118"
+  "https://www.nintendolife.com/#article-210118",
+  "https://www.gematsu.com/?p=1091115",
+  "https://www.nintendolife.com/#article-210119"
  ],
  "titles": [
-  "Странный грешок директора Crusader Kings 3",
   "Легендарный мод остался за бортом ремастера",
   "Конец эпохи рейнджеров",
   "Призрачный отель для ёкаев",
@@ -3021,7 +3020,8 @@
   "Новая нить судьбы для тактиков",
   "Старые шрамы Halo",
   "Гоити Суда возвращается к корням",
-  "Дикие места вместо тихой рыбалки"
+  "Дикие места вместо тихой рыбалки",
+  "Чуть не отменили ради Switch 2"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027",
    "ts": "2026-12-07T09:45:49.700505+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Чуть не отменили ради Switch 2</b>\n\nПортирование ремейка Persona 4 на консоль от Nintendo едва не зашло в тупик. Разработчики из Atlus признались, что из-за технических трудностей они серьезно подумывали вообще отказаться от этой затеи, поэтому игра задерживается.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/3531bb4b323e2/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2",
+   "ts": "2026-12-07T11:15:41.448278+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-07T11:01:09.897446+00:00",
  "published": [
-  {
-   "ts": "2026-11-29T11:01:14.245458+00:00",
-   "title": "Королевская пошлина всего в десять баксов",
-   "body": "В американских Walmart заметили отличную бюджетную футболку по мотивам The Legend of Zelda, которая уже покорила фанатов. Стильный принт с отсылкой к культовой серии обойдется всего в десятку."
-  },
   {
    "ts": "2026-11-29T12:30:56.309191+00:00",
    "title": "Тень доберется до нового железа",
