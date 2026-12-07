@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/abelina-is-a-strange-platforming-romp-through-a-natural-afterlife-from-a-former-league-of-legends-animator-and-the-composer-of-zach-creggers-resident-evil",
   "https://www.rockpapershotgun.com/system-shock-and-deus-ex-they-were-rpgs-people-called-them-rpgs-gloomwoods-publisher-isnt-too-keen-on-using-the-term-immersive-sim-despite-it-being-one",
   "https://www.rockpapershotgun.com/helena-cloud-district-is-a-megastructure-photography-game-laser-targeted-at-my-interests-and-its-out-next-week",
   "https://www.rockpapershotgun.com/paralives-first-major-update-slips-to-next-year-but-when-it-comes-you-can-expect-some-pretty-meaty-improvements-for-all-of-its-main-features",
@@ -2999,10 +2998,10 @@
   "S4LFtrtra99bXKFok3SWfg",
   "XBCTT7TbEu7CeDcEFarWZg",
   "https://www.nintendolife.com/#article-210116",
-  "4b236bb8-d7cf-48c2-af07-f74484f71c8d"
+  "4b236bb8-d7cf-48c2-af07-f74484f71c8d",
+  "https://www.gematsu.com/?p=1091128"
  ],
  "titles": [
-  "Залипание в Вайс-Сити продолжается",
   "Выходные под стук колес и с картриджем с подвохом",
   "Странный грешок директора Crusader Kings 3",
   "Легендарный мод остался за бортом ремастера",
@@ -3021,7 +3020,8 @@
   "Любопытство сильнее кода",
   "Тень GTA 6 и цифровая засуха",
   "Новая нить судьбы для тактиков",
-  "Старые шрамы Halo"
+  "Старые шрамы Halo",
+  "Гоити Суда возвращается к корням"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png?width=1280&format=jpg&auto=webp&quality=80",
    "link": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
    "ts": "2026-12-07T06:45:40.155641+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Гоити Суда возвращается к корням</b>\n\nСтудия Grasshopper Manufacture зарегистрировала в Японии торговую марку Remote Control Dandy. Оригинальный экшен про гигантских роботов выходил еще на PS2, так что фанатов Гоити Суды ждет что-то необычное.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/RCD-Trademark_12-06-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/grasshopper-manufacture-trademarks-remote-control-dandy-in-japan",
+   "ts": "2026-12-07T08:15:39.859424+00:00",
    "tries": 0
   }
  ],
