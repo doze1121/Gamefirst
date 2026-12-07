@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086028",
-  "https://www.gematsu.com/?p=1086015",
-  "https://www.gematsu.com/?p=1086012",
-  "https://www.gematsu.com/?p=1086007",
   "https://www.gematsu.com/?p=1085995",
   "https://www.gematsu.com/?p=1085950",
   "https://www.gematsu.com/?p=1085901",
@@ -2999,10 +2995,13 @@
   "cbNjdjCnc4LqXjEszj5beG",
   "jQGmDHqpWWfe2r8Eb35Xak",
   "https://www.pushsquare.com/#article-210110",
-  "https://www.pushsquare.com/#article-210093"
+  "https://www.pushsquare.com/#article-210093",
+  "5825ef44-c269-4fbf-93a7-70dc350e4020",
+  "HegrXezmsxJf9rbUJniJg",
+  "t7MgNPKvuyPBNy8Y7QkF3Y",
+  "https://www.pushsquare.com/#article-210162"
  ],
  "titles": [
-  "Билет на Рокфорт-Айленд",
   "Вид из глаз в Fortnite",
   "Корпоративный путь к успеху",
   "Монстры зовут в дорогу",
@@ -3021,7 +3020,8 @@
   "Чуть не отменили ради Switch 2",
   "Кассетные монстры переезжают в Лондон",
   "Возвращение дракона откладывается",
-  "Машина времени в мире RPG"
+  "Машина времени в мире RPG",
+  "Слухи о Persona 6 звучат всё громче"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/f461adb18707f/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human",
    "ts": "2026-12-07T15:45:42.058003+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Слухи о Persona 6 звучат всё громче</b>\n\nВероятность анонса Persona 6 на грядущей церемонии The Game Awards стремительно растет\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/62206a27b3d7c/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/persona-6-reveal-rumour-gains-momentum-as-special-music-show-is-confirmed-for-the-game-awards",
+   "ts": "2026-12-07T17:15:54.119765+00:00",
    "tries": 0
   }
  ],
