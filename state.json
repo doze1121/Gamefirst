@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086291",
-  "2707f8fe-1b1a-4701-b4ab-a8afc8296b26",
-  "3fhm8GZ9tXMaa98iZeCMgU",
-  "df019f74-135d-4187-a79f-5cc19513bfcd",
-  "77c6c31d-cf64-4595-a8eb-9d32bd6df572",
-  "9f8f45c7-785a-434c-9214-52a55d02a99b",
-  "https://www.rockpapershotgun.com/monarchs-at-play-is-a-4x-strategy-city-builder-about-chaining-hexagonal-tiles-that-only-takes-an-hour-out-of-your-day",
   "240be25d-27c3-4f5b-94af-79ea307da81a",
   "5b6c7416-0863-4335-93f2-c2a4eb7942b0",
   "3ep6pc4A7KETrt8UrkmKfX",
@@ -2999,10 +2992,16 @@
   "https://www.gematsu.com/?p=1091118",
   "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
   "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
-  "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio"
+  "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
+  "pCVSxQ3fHQkAyH3qbcjBU4",
+  "XQvWUXAAKtqTVCWCui8Y8e",
+  "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
+  "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+  "https://www.gematsu.com/?p=1091124",
+  "https://www.pushsquare.com/#article-210114",
+  "https://www.nintendolife.com/#article-210188"
  ],
  "titles": [
-  "Монстры зовут в дорогу",
   "Никаких перезапусков для Mortal Kombat",
   "Джей Джилленхол возвращается без рубашки",
   "Битва обложек: девять дверей, девять человек",
@@ -3021,7 +3020,8 @@
   "Машина времени в мире RPG",
   "Слухи о Persona 6 звучат всё громче",
   "Захват вашего рабочего стола",
-  "Отец Мастера Чифа готов вернуться к Halo"
+  "Отец Мастера Чифа готов вернуться к Halo",
+  "Сек"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
    "ts": "2026-12-07T20:15:37.770814+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Сек\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/bb701466a404e/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/sega-explains-the-biggest-factors-when-selecting-character-collabs-for-sonic-racing-crossworlds",
+   "ts": "2026-12-08T05:15:45.101974+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-08T05:01:02.510659+00:00",
  "published": [
-  {
-   "ts": "2026-11-30T05:01:08.734170+00:00",
-   "title": "Война с «мусором» в квестах",
-   "body": "Главный дизайнер Kingdom Come: Deliverance 2 Прокоп Йирса признался, что на дух не переносит искусственное затягивание прохождения. По его мнению, современные игры и так достаточно длинные, поэтому Warhorse старается изб"
-  },
   {
    "ts": "2026-11-30T06:30:57.230339+00:00",
    "title": "Десятилетний спор вокруг принца",
