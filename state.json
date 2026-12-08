@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/phantom-blade-zero-300gb-pre-load-space",
-  "https://www.rockpapershotgun.com/stalker-2s-latest-update-expands-its-a-life-npc-simulation-bubble-seemingly-without-a-scary-performance-tax",
-  "https://www.rockpapershotgun.com/life-is-strange-makers-dont-nod-face-layoffs-and-possible-insolvency-french-workers-union-stjv-state",
-  "Tn2vQwuh6mhQPg2XZhmUmB",
-  "DkoNdywozHU53FEpgmc8Jn",
-  "xchSzjxDSQMVi3CrwHPQGe",
   "https://www.eurogamer.net/call-of-duty-modern-warfare-4-shipment-map-date",
   "https://www.gematsu.com/?p=1086183",
   "vXYLWGSPp9vctN7ZLcvzMR",
@@ -2999,10 +2993,15 @@
   "https://www.nintendolife.com/#article-210153",
   "https://www.nintendolife.com/#article-210163",
   "https://news.xbox.com/en-us/?p=228788",
-  "8ZJw5iWDcMTzJXpKsbDgzU"
+  "8ZJw5iWDcMTzJXpKsbDgzU",
+  "p38f6URkJXYqbmwytZBpKH",
+  "qhh788U4RfdNE4tNtUbvsZ",
+  "https://www.pushsquare.com/#article-210173",
+  "https://www.pushsquare.com/#article-210175",
+  "https://www.nintendolife.com/#article-210122",
+  "https://news.xbox.com/en-us/?p=228938"
  ],
  "titles": [
-  "Старые шрамы Halo",
   "Гоити Суда возвращается к корням",
   "Дикие места вместо тихой рыбалки",
   "Чуть не отменили ради Switch 2",
@@ -3021,7 +3020,8 @@
   "Знакомые лица на утечке",
   "Грандиозный финал — это только начало",
   "При",
-  "Зомби-возвращение по расписанию"
+  "Зомби-возвращение по расписанию",
+  "Капитальный ремонт на Edgefield Road"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
    "ts": "2026-12-08T18:45:43.824891+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Капитальный ремонт на Edgefield Road</b>\n\nДля Phasmophobia вышло крупное обновление, полностью переработавшее культовую карту 42 Edgefield Road. Авторы из Kinetic Games также добавили новые возможности кастомизации и исправили множество багов для комфортной охоты на призраков.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/16x9-KG_Phas_Winters_Jest_2026_Screenshots-7-0fd133197a5e5c2d5df1-1024x576.jpg",
+   "link": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
+   "ts": "2026-12-08T20:15:44.010326+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-08T20:01:03.918846+00:00",
  "published": [
-  {
-   "ts": "2026-11-30T20:01:05.735711+00:00",
-   "title": "Тень доберется до PS5",
-   "body": "Популярная франшиза The Eminence in Shadow готовится покорить новые платформы. Уже 13 мая на PlayStation 5 состоится релиз экшен-рогалика Phantom Echoes от Team Caravan и NIS America. Игроков ждут забеги с прокачкой уник"
-  },
   {
    "ts": "2026-12-01T05:01:12.969184+00:00",
    "title": "Консольное наследство Deus Ex",
