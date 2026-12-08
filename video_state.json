@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-15 19:00",
   "вручную 2026-11-15 19:14",
   "2026-11-16 12:00",
   "2026-11-16 19:00",
@@ -59,7 +58,8 @@
   "2026-12-06 19:00",
   "2026-12-07 12:00",
   "2026-12-07 19:00",
-  "2026-12-08 12:00"
+  "2026-12-08 12:00",
+  "2026-12-08 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -157,15 +157,10 @@
   "86626714-661c-4a8b-b8a3-7fdaf985e78e",
   "1070d58f-f751-4173-862b-f177442c9dff",
   "https://www.pushsquare.com/#article-210131",
-  "https://www.gematsu.com/?p=1091361"
+  "https://www.gematsu.com/?p=1091361",
+  "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities"
  ],
  "topics": [
-  {
-   "ts": "2026-11-20T09:01:19.276855+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "GTA+ для сюжетки GTA 6?",
-   "src": "GTA+ for GTA 6 singleplayer is like subscription-based horse armor"
-  },
   {
    "ts": "2026-11-20T16:04:16.942811+00:00",
    "game": "Grand Theft Auto VI",
@@ -399,6 +394,12 @@
    "game": "Back 4 Blood 2",
    "title": "Back 4 Blood 2 готовится к выходу?",
    "src": "Back 4 Blood 2 Closed Beta Test appears on SteamDB"
+  },
+  {
+   "ts": "2026-12-08T16:01:25.336710+00:00",
+   "game": "Helldivers 2",
+   "title": "Helldivers 2: Автоматоны атакуют!",
+   "src": "Helldivers 2's Wings of Annihilation major update launches an Automaton armada assault with new missions, enemies and embiggened megacities"
   }
  ]
 }
