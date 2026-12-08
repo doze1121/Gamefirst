@@ -1,6 +1,5 @@
 {
  "ids": [
-  "5b6c7416-0863-4335-93f2-c2a4eb7942b0",
   "3ep6pc4A7KETrt8UrkmKfX",
   "f4d7ebfa-5a6a-475e-8ea0-5b73c45ae555",
   "XzeiJFfY85Wmjr3Mx94w9k",
@@ -2999,10 +2998,10 @@
   "https://www.gematsu.com/?p=1091124",
   "https://www.pushsquare.com/#article-210114",
   "https://www.nintendolife.com/#article-210188",
-  "https://www.nintendolife.com/#article-210189"
+  "https://www.nintendolife.com/#article-210189",
+  "https://www.gematsu.com/?p=1091361"
  ],
  "titles": [
-  "Джей Джилленхол возвращается без рубашки",
   "Битва обложек: девять дверей, девять человек",
   "Диагноз для Америки от Rockstar",
   "Бесплатная сказка на вечер",
@@ -3021,7 +3020,8 @@
   "Захват вашего рабочего стола",
   "Отец Мастера Чифа готов вернуться к Halo",
   "Сек",
-  "Охота за бонусами открыта"
+  "Охота за бонусами открыта",
+  "Зомби-шутер возвращается?"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/4c966f1c3766b/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed",
    "ts": "2026-12-08T06:45:42.785518+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Зомби-шутер возвращается?</b>\n\nВ базе данных SteamDB обнаружили страницу, посвященную закрытому бета-тестированию Back 4 Blood 2. Официального анонса продолжения кооперативного зомби-экшена от Turtle Rock Studios пока не было, но утечка намекает, что разработка уже идет полным ходом.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/B4B2-CBT-Listing_12-08-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+   "ts": "2026-12-08T08:11:32.134926+00:00",
    "tries": 0
   }
  ],
