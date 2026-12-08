@@ -1,12 +1,5 @@
 {
  "ids": [
-  "cb4fea73-92d0-4d47-a092-167826ed5d9c",
-  "cdd4b084-9535-44f3-ade9-535c158bee35",
-  "d913dd39-42e3-43ef-a5c6-fa63ec6ef09c",
-  "2e53b008-06f6-4303-8a96-6975e71bab89",
-  "37e52fdd-a340-4245-aa53-579fea2bf1fa",
-  "6SVJUTPbZHxtKv3DRjiupY",
-  "a9df1b1b-1b42-4f2c-98c6-fc52354f8f94",
   "ebd48837-e259-478e-ada2-48279b3d6701",
   "fb693957-ecd9-4a5b-bd20-4c770976f903",
   "https://www.rockpapershotgun.com/uk-based-rockstar-devs-will-be-putting-their-union-recognition-to-a-vote-during-gta-6s-launch-next-month",
@@ -2999,10 +2992,16 @@
   "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
   "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
   "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
-  "https://www.pushsquare.com/#article-210195"
+  "https://www.pushsquare.com/#article-210195",
+  "cps4iR3afTsEVdUanNqPsa",
+  "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+  "https://www.rockpapershotgun.com/tearing-down-virtue-and-a-sledgehammers-dystopia-is-neither-big-nor-clever-but-it-sure-makes-me-feel-better",
+  "https://www.gematsu.com/?p=1091164",
+  "https://www.pushsquare.com/#article-210126",
+  "https://www.nintendolife.com/#article-210121",
+  "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now"
  ],
  "titles": [
-  "Бесплатная сказка на вечер",
   "Искусственный грех директора Crusader Kings 3",
   "Любопытство сильнее кода",
   "Тень GTA 6 и цифровая засуха",
@@ -3021,7 +3020,8 @@
   "Охота за бонусами открыта",
   "Зомби-шутер возвращается?",
   "Домашний контроль для портативки",
-  "Новая порция зомби-апокалипсиса уже на подходе"
+  "Новая порция зомби-апокалипсиса уже на подходе",
+  "Дыра в старом движке"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-seemingly-real-beta-test-for-pc-spotted",
    "ts": "2026-12-08T11:30:56.499459+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Дыра в старом движке</b>\n\nValve экстренно отключила кооперативный режим в Portal 2 и затронула другие мультиплеерные игры на Source 1. Причиной стал опасный баг удаленного выполнения кода, через который злоумышленники могли заражать ПК игроков. Полноценного патча еще нет, поэтому компания решила перестраховаться.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Portal-2-Co-op.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+   "ts": "2026-12-08T12:45:46.901898+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-08T12:30:57.703874+00:00",
  "published": [
-  {
-   "ts": "2026-11-30T12:30:58.612384+00:00",
-   "title": "Свобода творчества по-взрослому",
-   "body": "В Bethesda успокоили фанатов и разработчиков на фоне масштабного увлечения франшизой Fallout. Руководство студии заявило, что никто не заставляет сотрудников пилить игры из-под палки — все заняты только тем, к чему лежит"
-  },
   {
    "ts": "2026-11-30T14:01:06.623627+00:00",
    "title": "В ожидании чужоего триумфа",
