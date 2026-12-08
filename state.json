@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/discord-know-they-replaced-forums-so-theyre-making-your-messages-in-discoverable-servers-searchable-which-immediately-raises-one-question-what-about-ai",
-  "bff35ab0-a318-4e4f-b20b-9e20b8e7a4ff",
-  "KrWDSvZfXDJ2iX3zaswoiW",
-  "4bc9d35b-5a79-438a-9adc-4533ce36f65b",
   "cb4fea73-92d0-4d47-a092-167826ed5d9c",
   "cdd4b084-9535-44f3-ade9-535c158bee35",
   "d913dd39-42e3-43ef-a5c6-fa63ec6ef09c",
@@ -2999,10 +2995,13 @@
   "https://www.pushsquare.com/#article-210190",
   "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
   "https://www.gematsu.com/?p=1091152",
-  "https://www.pushsquare.com/#article-210115"
+  "https://www.pushsquare.com/#article-210115",
+  "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+  "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+  "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
+  "https://www.pushsquare.com/#article-210195"
  ],
  "titles": [
-  "Диагноз для Америки от Rockstar",
   "Бесплатная сказка на вечер",
   "Искусственный грех директора Crusader Kings 3",
   "Любопытство сильнее кода",
@@ -3021,7 +3020,8 @@
   "Сек",
   "Охота за бонусами открыта",
   "Зомби-шутер возвращается?",
-  "Домашний контроль для портативки"
+  "Домашний контроль для портативки",
+  "Новая порция зомби-апокалипсиса уже на подходе"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/6c646912d4166/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/new-ps-portal-update-out-now-adds-a-range-of-family-settings",
    "ts": "2026-12-08T09:45:44.333560+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Новая порция зомби-апокалипсиса уже на подходе</b>\n\nTurtle Rock Studios, похоже, вовсю готовится к анонсу Back 4 Blood 2. В базе данных SteamDB заметили закрытый бета-тест сиквела с полноценным ключевым артом, так что утечка выглядит максимально правдоподобно. Полноценный показ вполне могут устроить уже на грядущей церемонии The Game Awards.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/b096ee811bef2/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-seemingly-real-beta-test-for-pc-spotted",
+   "ts": "2026-12-08T11:30:56.499459+00:00",
    "tries": 0
   }
  ],
