@@ -1,20 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/every-piece-is-unified-dark-messiah-of-might-and-magic-returns-with-co-op-an-adventure-mode-a-level-generator-and-new-game-in-the-64-bit-community-edition",
-  "https://www.eurogamer.net/ecstatica-now-playing",
-  "vaeEvBj9jK9C4v2Q4JfXiF",
-  "https://www.eurogamer.net/roblox-counter-strike-playstation-homepage-super-hot-simpsons-hit-and-run",
-  "CZFVY3qpdJpyFXjseycx9d",
-  "https://www.gematsu.com/?p=1086248",
-  "NhfVXzyrUop7XuvyF76gAV",
-  "2bhjcwMSXKGJk8BGzvQBMM",
-  "https://www.eurogamer.net/nintendo-new-indie-world-showcase-october-28",
-  "https://www.gematsu.com/?p=1086234",
-  "WkNddDgYEeu4vyS4JYy4bn",
-  "https://www.gematsu.com/?p=1086229",
-  "Y3hgoNURdMuM5VmGyAJhs5",
-  "Udx8qEtuyKCvJvfPhKkZqm",
-  "https://www.gematsu.com/?p=1086216",
   "https://www.eurogamer.net/phantom-blade-zero-300gb-pre-load-space",
   "https://www.rockpapershotgun.com/stalker-2s-latest-update-expands-its-a-life-npc-simulation-bubble-seemingly-without-a-scary-performance-tax",
   "https://www.rockpapershotgun.com/life-is-strange-makers-dont-nod-face-layoffs-and-possible-insolvency-french-workers-union-stjv-state",
@@ -2999,10 +2984,24 @@
   "https://www.nintendolife.com/#article-209791",
   "https://www.nintendolife.com/#article-210159",
   "https://news.xbox.com/en-us/?p=228850",
-  "https://www.gematsu.com/?p=1091489"
+  "https://www.gematsu.com/?p=1091489",
+  "da2k8p3Q6oAU4eL9VSmUS7",
+  "LpVUG4A54YhEfLDkCMXV2E",
+  "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+  "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+  "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
+  "https://www.gematsu.com/?p=1091216",
+  "https://www.gematsu.com/?p=1091213",
+  "https://www.gematsu.com/?p=1091205",
+  "https://www.gematsu.com/?p=1089863",
+  "https://www.pushsquare.com/#article-210164",
+  "https://www.pushsquare.com/#article-210169",
+  "https://www.nintendolife.com/#article-210153",
+  "https://www.nintendolife.com/#article-210163",
+  "https://news.xbox.com/en-us/?p=228788",
+  "8ZJw5iWDcMTzJXpKsbDgzU"
  ],
  "titles": [
-  "Новая нить судьбы для тактиков",
   "Старые шрамы Halo",
   "Гоити Суда возвращается к корням",
   "Дикие места вместо тихой рыбалки",
@@ -3021,7 +3020,8 @@
   "Дыра в старом движке",
   "Знакомые лица на утечке",
   "Грандиозный финал — это только начало",
-  "При"
+  "При",
+  "Зомби-возвращение по расписанию"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/ghost-of-tsushima-legends-anime-first-look-trailer",
    "ts": "2026-12-08T17:15:43.287078+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Зомби-возвращение по расписанию</b>\n\nВ SteamDB заметили тестовые списки игры Back 4 Blood 2. Идеальный сюрприз всплыл всего за пару дней до старта The Game Awards, где вполне могут показать официальный анонс.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/FwMPPQxsYc9HfXWamPPJZP-668-80.jpg",
+   "link": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+   "ts": "2026-12-08T18:45:43.824891+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-08T18:30:59.626027+00:00",
  "published": [
-  {
-   "ts": "2026-11-30T18:31:01.539414+00:00",
-   "title": "Парк снова ждет гостей",
-   "body": "Студия Frontier Developments анонсировала масштабное дополнение Sanctuary Expansion для экономического симулятора Jurassic World Evolution 3. Игроков жмут новые биомы, улучшенные механики ухода за доисторическими рептили"
-  },
   {
    "ts": "2026-11-30T20:01:05.735711+00:00",
    "title": "Тень доберется до PS5",
