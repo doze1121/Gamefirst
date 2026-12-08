@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Слухи о Persona 6 звучат всё громче</b>\n\nВероятность анонса Persona 6 на грядущей церемонии The Game Awards стремительно растет\n\n🎮 Первый игровой",
-   "image": "https://images.pushsquare.com/62206a27b3d7c/1280x720.jpg",
-   "link": "https://www.pushsquare.com/news/2026/12/persona-6-reveal-rumour-gains-momentum-as-special-music-show-is-confirmed-for-the-game-awards",
-   "ts": "2026-12-07T17:15:54.119765+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Захват вашего рабочего стола</b>\n\nПроизводители железа всё сильнее захламляют наши столы странными и бесполезными аксессуарами для ПК. Горы ненужных проводов и сомнительных девайсов растут с каждым годом, превращая игровое пространство в склад излишеств.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/PC-accessory-creep-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-07T20:01:04.984603+00:00",
+ "last_post": "2026-12-08T05:01:02.510659+00:00",
  "published": [
   {
    "ts": "2026-11-30T05:01:08.734170+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-07T20:01:04.984603+00:00",
    "title": "Машина времени в мире RPG",
    "body": "Авторы масштабного free-to-play экшена Where Winds Meet удивили игроков неожиданным кроссовером с интерактивным кино Detroit: Become Human. Такая коллаборация спустя столько лет после релиза творения Quantic Dream вызгла"
+  },
+  {
+   "ts": "2026-12-08T05:01:02.510659+00:00",
+   "title": "Слухи о Persona 6 звучат всё громче",
+   "body": "Вероятность анонса Persona 6 на грядущей церемонии The Game Awards стремительно растет"
   }
  ],
  "last_digest": "2026-W49"
