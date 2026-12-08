@@ -1,12 +1,5 @@
 {
  "ids": [
-  "jMnJDp85NxiFsuNXLTZazD",
-  "https://www.gematsu.com/?p=1086253",
-  "https://www.rockpapershotgun.com/street-fighter-v-temporarily-delisted-and-online-functions-turned-off-due-to-issues-caused-by-last-weeks-php-security-flaw",
-  "wZDyh6mbQScKpdTYkLehDM",
-  "https://www.gematsu.com/?p=1086252",
-  "LetNHxh9YyzRpbV2nyMpwV",
-  "https://www.rockpapershotgun.com/virtue-and-a-sledgehammer-review",
   "https://www.rockpapershotgun.com/every-piece-is-unified-dark-messiah-of-might-and-magic-returns-with-co-op-an-adventure-mode-a-level-generator-and-new-game-in-the-64-bit-community-edition",
   "https://www.eurogamer.net/ecstatica-now-playing",
   "vaeEvBj9jK9C4v2Q4JfXiF",
@@ -2999,10 +2992,16 @@
   "https://www.pushsquare.com/#article-210145",
   "https://www.nintendolife.com/#article-210155",
   "https://www.nintendolife.com/#article-210151",
-  "https://www.pushsquare.com/#article-210222"
+  "https://www.pushsquare.com/#article-210222",
+  "odEKNZZY2smCErEsnJckm",
+  "WqDLYW6dry57MgyYPLJmFM",
+  "https://www.pushsquare.com/#article-210157",
+  "https://www.nintendolife.com/#article-209791",
+  "https://www.nintendolife.com/#article-210159",
+  "https://news.xbox.com/en-us/?p=228850",
+  "https://www.gematsu.com/?p=1091489"
  ],
  "titles": [
-  "Тень GTA 6 и цифровая засуха",
   "Новая нить судьбы для тактиков",
   "Старые шрамы Halo",
   "Гоити Суда возвращается к корням",
@@ -3021,7 +3020,8 @@
   "Новая порция зомби-апокалипсиса уже на подходе",
   "Дыра в старом движке",
   "Знакомые лица на утечке",
-  "Грандиозный финал — это только начало"
+  "Грандиозный финал — это только начало",
+  "При"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/news/2026/12/our-journey-is-far-from-over-genshin-impact-teases-an-even-wider-world-as-6-year-story-comes-to-a-conclusion",
    "ts": "2026-12-08T15:45:41.443421+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>При\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Ghost-Tsushima-Anime_12-08-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/ghost-of-tsushima-legends-anime-first-look-trailer",
+   "ts": "2026-12-08T17:15:43.287078+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-08T17:01:08.643050+00:00",
  "published": [
-  {
-   "ts": "2026-11-30T17:01:12.506262+00:00",
-   "title": "Dawn of War 4, ремастер Thief и возвращение Rayman",
-   "body": "Первая неделя декабря принесла сразу несколько громких поводов для обсуждения. На подходе долгожданные продолжения и ремастеры культовых серий, а также свежие фанатские проекты, способные удивить ветеранов индустрии."
-  },
   {
    "ts": "2026-11-30T18:31:01.539414+00:00",
    "title": "Парк снова ждет гостей",
