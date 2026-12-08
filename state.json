@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Сек\n\n🎮 Первый игровой",
-   "image": "https://images.nintendolife.com/bb701466a404e/1280x720.jpg",
-   "link": "https://www.nintendolife.com/news/2026/12/sega-explains-the-biggest-factors-when-selecting-character-collabs-for-sonic-racing-crossworlds",
-   "ts": "2026-12-08T05:15:45.101974+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Охота за бонусами открыта</b>\n\nФранцузские фанаты Metroid Ravenous перед релизом игры на Switch 2 смогут заполучить эксклюзивный набор коллекционных карточек и стильный значок. Такие приятные мелочи от локальных ритейлеров подогревают интерес к грядущей новинке.\n\n#анонс #Nintendo\n\n🎮 Первый игровой",
    "image": "https://images.nintendolife.com/4c966f1c3766b/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-08T08:01:10.486452+00:00",
+ "last_post": "2026-12-08T09:30:55.086238+00:00",
  "published": [
   {
    "ts": "2026-11-30T09:30:56.352654+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-08T08:01:10.486452+00:00",
    "title": "Отец Мастера Чифа готов вернуться к Halo",
    "body": "Один из создателей оригинальной трилогии и дизайнер культового шлема Маркус Лейто заявил, что не против обсудить сотрудничество с новой командой Microsoft, занимающейся серией. Сам разработчик сейчас свободен и открыт к "
+  },
+  {
+   "ts": "2026-12-08T09:30:55.086238+00:00",
+   "title": "Сек",
+   "body": ""
   }
  ],
  "last_digest": "2026-W49"
