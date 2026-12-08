@@ -1,11 +1,5 @@
 {
  "ids": [
-  "Wc2YnT2oqeKgB67SzodCCY",
-  "https://www.rockpapershotgun.com/demanding-300gb-to-install-despite-its-actual-size-of-145gb-phantom-blade-zero-makes-me-question-what-a-gigabyte-is-worth",
-  "https://www.gematsu.com/?p=1086267",
-  "https://www.rockpapershotgun.com/this-is-a-serious-incident-kingdom-come-deliverance-2-devs-warhorse-hit-by-cyberattack-targeting-their-systems-and-data",
-  "https://www.eurogamer.net/warhorse-cyberattack-kingdom-come-deliverance",
-  "https://www.gematsu.com/?p=1086260",
   "jMnJDp85NxiFsuNXLTZazD",
   "https://www.gematsu.com/?p=1086253",
   "https://www.rockpapershotgun.com/street-fighter-v-temporarily-delisted-and-online-functions-turned-off-due-to-issues-caused-by-last-weeks-php-security-flaw",
@@ -2999,10 +2993,15 @@
   "https://www.pushsquare.com/#article-210131",
   "https://www.nintendolife.com/#article-209569",
   "https://www.nintendolife.com/#article-210138",
-  "tMpa87TwE4KnuYinPqGPME"
+  "tMpa87TwE4KnuYinPqGPME",
+  "2AsAFAD8qYnTHAM2Ptg79N",
+  "https://www.pushsquare.com/#article-210152",
+  "https://www.pushsquare.com/#article-210145",
+  "https://www.nintendolife.com/#article-210155",
+  "https://www.nintendolife.com/#article-210151",
+  "https://www.pushsquare.com/#article-210222"
  ],
  "titles": [
-  "Любопытство сильнее кода",
   "Тень GTA 6 и цифровая засуха",
   "Новая нить судьбы для тактиков",
   "Старые шрамы Halo",
@@ -3021,7 +3020,8 @@
   "Домашний контроль для портативки",
   "Новая порция зомби-апокалипсиса уже на подходе",
   "Дыра в старом движке",
-  "Знакомые лица на утечке"
+  "Знакомые лица на утечке",
+  "Грандиозный финал — это только начало"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
    "ts": "2026-12-08T14:15:42.287041+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Грандиозный финал — это только начало</b>\n\nТекущая сюжетная арка Genshin Impact в Снежной завершает шестилетнюю историю, но HoYoverse вовсе не собираются сворачивать проект. Авторы уже тизерят расширение игрового мира и намекают на масштабное будущее хита после грандиозного финала.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/3504b58f29e30/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/our-journey-is-far-from-over-genshin-impact-teases-an-even-wider-world-as-6-year-story-comes-to-a-conclusion",
+   "ts": "2026-12-08T15:45:41.443421+00:00",
    "tries": 0
   }
  ],
