@@ -1,12 +1,5 @@
 {
  "ids": [
-  "ebd48837-e259-478e-ada2-48279b3d6701",
-  "fb693957-ecd9-4a5b-bd20-4c770976f903",
-  "https://www.rockpapershotgun.com/uk-based-rockstar-devs-will-be-putting-their-union-recognition-to-a-vote-during-gta-6s-launch-next-month",
-  "N9n5scmjz8rPkSEYEBSThB",
-  "https://www.rockpapershotgun.com/a-leaked-trailer-for-transformers-reactivate-shows-off-the-only-lick-of-gameplay-well-likely-ever-see-of-the-cancelled-co-op-action-game",
-  "https://www.rockpapershotgun.com/assassins-creed-black-flag-resynced-is-wrapping-things-up-with-one-last-big-update-that-adds-in-new-game-plus-and-a-throwback-to-the-original-game",
-  "JYF6WSENCswjGmK8SePH88",
   "Wc2YnT2oqeKgB67SzodCCY",
   "https://www.rockpapershotgun.com/demanding-300gb-to-install-despite-its-actual-size-of-145gb-phantom-blade-zero-makes-me-question-what-a-gigabyte-is-worth",
   "https://www.gematsu.com/?p=1086267",
@@ -2999,10 +2992,16 @@
   "https://www.gematsu.com/?p=1091164",
   "https://www.pushsquare.com/#article-210126",
   "https://www.nintendolife.com/#article-210121",
-  "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now"
+  "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+  "sDLT7cKi7yMh3ewKKKqrs5",
+  "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
+  "https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton",
+  "https://www.pushsquare.com/#article-210131",
+  "https://www.nintendolife.com/#article-209569",
+  "https://www.nintendolife.com/#article-210138",
+  "tMpa87TwE4KnuYinPqGPME"
  ],
  "titles": [
-  "Искусственный грех директора Crusader Kings 3",
   "Любопытство сильнее кода",
   "Тень GTA 6 и цифровая засуха",
   "Новая нить судьбы для тактиков",
@@ -3021,7 +3020,8 @@
   "Зомби-шутер возвращается?",
   "Домашний контроль для портативки",
   "Новая порция зомби-апокалипсиса уже на подходе",
-  "Дыра в старом движке"
+  "Дыра в старом движке",
+  "Знакомые лица на утечке"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/Portal-2-Co-op.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
    "ts": "2026-12-08T12:45:46.901898+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Знакомые лица на утечке</b>\n\nВ сети появились якобы скриншоты многострадального ремейка KOTOR от студии Aspyr. Судя по утечке, фанатов ждет аккуратное возвращение к истокам: на кадрах уже заметили культовых Бастилу и дроида HK-47.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+   "ts": "2026-12-08T14:15:42.287041+00:00",
    "tries": 0
   }
  ],
