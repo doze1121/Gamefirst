@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-15 12:10",
   "2026-11-15 19:00",
   "вручную 2026-11-15 19:14",
   "2026-11-16 12:00",
@@ -59,7 +58,8 @@
   "вручную 2026-12-06 12:18",
   "2026-12-06 19:00",
   "2026-12-07 12:00",
-  "2026-12-07 19:00"
+  "2026-12-07 19:00",
+  "2026-12-08 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -156,15 +156,10 @@
   "https://www.nintendolife.com/#article-210109",
   "86626714-661c-4a8b-b8a3-7fdaf985e78e",
   "1070d58f-f751-4173-862b-f177442c9dff",
-  "https://www.pushsquare.com/#article-210131"
+  "https://www.pushsquare.com/#article-210131",
+  "https://www.gematsu.com/?p=1091361"
  ],
  "topics": [
-  {
-   "ts": "2026-11-19T16:04:18.890292+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Трюк с Новой Зеландией в GTA 6",
-   "src": "Over 2 million Xbox players in the UK and US reportedly used the 'New Zealand trick' to play GTA 6 early - that's more than a third of the country's population"
-  },
   {
    "ts": "2026-11-20T09:01:19.276855+00:00",
    "game": "Grand Theft Auto VI",
@@ -398,6 +393,12 @@
    "game": "Persona",
    "title": "Persona 1 и 2 получат ремейки?",
    "src": "'We Are Reviewing It Internally': Persona 1 and 2 Remakes Officially Being Weighed Up by Atlus"
+  },
+  {
+   "ts": "2026-12-08T09:02:03.244525+00:00",
+   "game": "Back 4 Blood 2",
+   "title": "Back 4 Blood 2 готовится к выходу?",
+   "src": "Back 4 Blood 2 Closed Beta Test appears on SteamDB"
   }
  ]
 }
