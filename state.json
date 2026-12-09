@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208174",
-  "https://news.xbox.com/en-us/?p=227619",
-  "https://www.nintendolife.com/#article-208214",
-  "https://www.pushsquare.com/#article-208182",
-  "https://www.nintendolife.com/#article-208204",
-  "https://www.rockpapershotgun.com/company-of-heroes-3s-operation-torch-dlc-ships-off-to-north-africa-in-november-for-new-missions-based-around-the-allied-landings",
-  "https://www.pushsquare.com/#article-208224",
   "https://www.pushsquare.com/#article-208215",
   "https://www.pushsquare.com/#article-208205",
   "CKxkMjr6gRu2bSazw95kx9",
@@ -2999,10 +2992,16 @@
   "https://www.pushsquare.com/#article-210241",
   "https://www.pushsquare.com/#article-210239",
   "https://www.pushsquare.com/#article-210221",
-  "https://www.gematsu.com/?p=1091514"
+  "https://www.gematsu.com/?p=1091514",
+  "iEyMhdJxW9L3YnMTrqk8Y5",
+  "https://www.rockpapershotgun.com/i-dont-think-telltale-management-believed-how-the-wolf-among-us-survived-false-starts-sceptical-execs-and-workplace-madness",
+  "https://www.rockpapershotgun.com/runescape-dragonwilds-first-big-update-lets-you-live-out-your-elven-roleplay-dreams-with-some-new-cosmetics-and-a-snazzy-lyre",
+  "https://www.pushsquare.com/#article-210247",
+  "https://www.pushsquare.com/#article-210224",
+  "https://news.xbox.com/en-us/?p=228949",
+  "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026"
  ],
  "titles": [
-  "Сек",
   "Охота за бонусами открыта",
   "Зомби-шутер возвращается?",
   "Домашний контроль для портативки",
@@ -3021,7 +3020,8 @@
   "Суд против Steam наконец-то начнется",
   "Строим парки по-новому",
   "Гринд в Warhammer Survivors официально продолжается",
-  "Кооперативный кошмар с удочками"
+  "Кооперативный кошмар с удочками",
+  "Птицы, ретро по Twin Peaks и авторы Monument Valley"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/CHUMS_2026_12-09-26_009.jpg",
    "link": "https://www.gematsu.com/2026/12/co-op-fishing-nightmare-chums-announced-for-pc",
    "ts": "2026-12-09T17:15:45.077409+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Птицы, ретро по Twin Peaks и авторы Monument Valley</b>\n\nПеред церемонией The Game Awards прошло шоу Day of the Devs, где показали россыпь перспективных инди-проектов на ближайший год. Зрителей ждет немало пернатых героев, неожиданная игра по мотивам сериала Twin Peaks и атмосферное приключение от студии Ustwo.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/day-of-the-devs-dec-2026-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+   "ts": "2026-12-09T18:45:43.417933+00:00",
    "tries": 0
   }
  ],
