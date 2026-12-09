@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Роман с ветряной мельницей отменяется</b>\n\nНеобычный симулятор свиданий Building Relationships, где домики ищут свою любовь, снова перенесли. Теперь релиз намечен только на 2027 год вместо ранее планировавшегося 2026-го. Разработчик признался, что просто недооценил масштабы работы над столь специфической игрой.\n\n#новости\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/building-relationships-delayed-again-2027-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again",
-   "ts": "2026-12-09T11:15:44.847350+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Суд против Steam наконец-то начнется</b>\n\nАнтимонопольный иск против Valve, который студия Wolfire Games инициировала еще в 2021 году, дошел до реальных судебных разбирательств. Спустя годы разбирательств и превращения дела в коллективный иск, масштабный процесс по обвинению Steam в монополии назначен на следующий год.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-09T14:01:09.901897+00:00",
+ "last_post": "2026-12-09T15:30:56.805617+00:00",
  "published": [
   {
    "ts": "2026-12-01T15:31:00.596363+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-09T14:01:09.901897+00:00",
    "title": "Эпоха дисков для PlayStation подходит к концу?",
    "body": "По слухам, Sony установила дедлайн для издателей: заказать физические копии новых игр для PlayStation можно будет лишь до 1 декабря 2027 года. После этой даты релизы станут исключительно цифровыми."
+  },
+  {
+   "ts": "2026-12-09T15:30:56.805617+00:00",
+   "title": "Роман с ветряной мельницей отменяется",
+   "body": "Необычный симулятор свиданий Building Relationships, где домики ищут свою любовь, снова перенесли. Теперь релиз намечен только на 2027 год вместо ранее планировавшегося 2026-го. Разработчик признался, что просто недооцен"
   }
  ],
  "last_digest": "2026-W49"
