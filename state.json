@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208152",
   "https://www.pushsquare.com/#article-208126",
   "https://www.pushsquare.com/#article-208150",
   "https://www.pushsquare.com/#article-208153",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210185",
   "https://www.nintendolife.com/#article-210183",
   "https://news.xbox.com/en-us/?p=228921",
-  "https://www.nintendolife.com/#article-210259"
+  "https://www.nintendolife.com/#article-210259",
+  "https://www.gematsu.com/?p=1089865"
  ],
  "titles": [
-  "Дикие места вместо тихой рыбалки",
   "Чуть не отменили ради Switch 2",
   "Кассетные монстры переезжают в Лондон",
   "Возвращение дракона откладывается",
@@ -3021,7 +3020,8 @@
   "При",
   "Зомби-возвращение по расписанию",
   "Капитальный ремонт на Edgefield Road",
-  "Секрет фирменного апскейла Switch 2"
+  "Секрет фирменного апскейла Switch 2",
+  "Игры на ПК — это скучно. Пора играть на рабочем столе"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/afd301ead0237/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
    "ts": "2026-12-09T05:15:44.523501+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Игры на ПК — это скучно. Пора играть на рабочем столе</b>\n\nИздательство Axyos Games и студия BeXide анонсировали Memory of Memorie: A Chill Story. Этот необычный проект представляет собой приключение, завязанное на продуктивности и управлении задачами прямо с экрана вашего компьютера. Релиз медитативной новинки для PlayStation 5 и PlayStation 4 намечен аж на март 2027 года.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Memory-of-Memoire_11-29-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/memory-of-memorie-a-chill-story-coming-to-ps5-ps4-in-march-2027",
+   "ts": "2026-12-09T06:45:48.659170+00:00",
    "tries": 0
   }
  ],
