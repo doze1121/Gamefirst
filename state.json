@@ -1,14 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208234",
-  "https://www.nintendolife.com/#article-208230",
-  "https://www.nintendolife.com/#article-208233",
-  "https://www.nintendolife.com/#article-207856",
-  "https://www.pushsquare.com/#article-208133",
-  "https://www.eurogamer.net/gta-6-ps5-download-size",
-  "https://www.pushsquare.com/#article-208172",
-  "https://www.rockpapershotgun.com/leaked-mass-effect-5-trailer-is-being-re-scored-by-one-of-the-original-trilogys-composers-so-folks-can-get-a-taste-of-his-musical-vision-for-the-game",
-  "https://www.pushsquare.com/#article-208186",
   "https://www.pushsquare.com/#article-208185",
   "https://www.nintendolife.com/#article-144934",
   "https://www.nintendolife.com/#article-208184",
@@ -2999,10 +2990,18 @@
   "https://www.pushsquare.com/#article-210218",
   "https://www.nintendolife.com/#article-210201",
   "https://news.xbox.com/en-us/?p=228747",
-  "https://www.gematsu.com/?p=1091737"
+  "https://www.gematsu.com/?p=1091737",
+  "UrXn7zQ9b2m44JroMyHC3Z",
+  "oySidwJkr4zwU4nawDrEcT",
+  "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
+  "https://www.pushsquare.com/#article-210220",
+  "https://www.pushsquare.com/#article-210178",
+  "https://www.nintendolife.com/#article-210223",
+  "https://www.nintendolife.com/#article-210128",
+  "https://www.nintendolife.com/#article-210225",
+  "https://www.pushsquare.com/#article-210298"
  ],
  "titles": [
-  "Захват вашего рабочего стола",
   "Отец Мастера Чифа готов вернуться к Halo",
   "Сек",
   "Охота за бонусами открыта",
@@ -3021,7 +3020,8 @@
   "Эпоха дисков для PlayStation подходит к концу?",
   "Роман с ветряной мельницей отменяется",
   "Суд против Steam наконец-то начнется",
-  "Строим парки по-новому"
+  "Строим парки по-новому",
+  "Гринд в Warhammer Survivors официально продолжается"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/rollercoaster-tycoon-wonderworks-launches-in-early-access-on-january-21-2027",
    "ts": "2026-12-09T14:15:44.180731+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Гринд в Warhammer Survivors официально продолжается</b>\n\nРазработчики из Auroch Digital выпустили первое крупное обновление для игры на PS5. Патч добавил сразу четыре новых персонажа и десять видов смертоносного оружия для бесконечных сражений.\n\n#релиз #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/98217d451c268/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/never-stop-playing-warhammer-survivors-with-its-first-major-update-out-now-on-ps5",
+   "ts": "2026-12-09T15:45:39.969744+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-09T15:30:56.805617+00:00",
  "published": [
-  {
-   "ts": "2026-12-01T15:31:00.596363+00:00",
-   "title": "Фабрика безумия от Devolver",
-   "body": "Издатель Devolver Digital анонсировал новое шоу Devolver Direct, которое пройдет уже на этой неделе. На этот раз презентация пройдет в пугающем стиле «Чарли и шоколадной фабрики» с участием маскота по имени Volvy, обещая"
-  },
   {
    "ts": "2026-12-01T17:01:11.863577+00:00",
    "title": "Цена каждого шага — прощание",
