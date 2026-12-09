@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208148",
-  "https://www.pushsquare.com/#article-208143",
-  "https://www.pushsquare.com/#article-208131",
-  "https://www.nintendolife.com/#article-208169",
-  "https://www.nintendolife.com/#article-208168",
   "https://www.nintendolife.com/#article-208167",
   "https://www.nintendolife.com/#article-208166",
   "https://www.nintendolife.com/#article-208028",
@@ -2999,10 +2994,14 @@
   "https://www.gematsu.com/?p=1089865",
   "https://www.nintendolife.com/#article-210262",
   "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
-  "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away"
+  "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+  "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+  "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+  "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
+  "https://www.pushsquare.com/#article-210202",
+  "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again"
  ],
  "titles": [
-  "Возвращение дракона откладывается",
   "Машина времени в мире RPG",
   "Слухи о Persona 6 звучат всё громче",
   "Захват вашего рабочего стола",
@@ -3021,7 +3020,8 @@
   "Секрет фирменного апскейла Switch 2",
   "Игры на ПК — это скучно. Пора играть на рабочем столе",
   "Ледяной апокалипсис в кубическом мире",
-  "Эпоха дисков для PlayStation подходит к концу?"
+  "Эпоха дисков для PlayStation подходит к концу?",
+  "Роман с ветряной мельницей отменяется"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
    "ts": "2026-12-09T09:45:40.681478+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Роман с ветряной мельницей отменяется</b>\n\nНеобычный симулятор свиданий Building Relationships, где домики ищут свою любовь, снова перенесли. Теперь релиз намечен только на 2027 год вместо ранее планировавшегося 2026-го. Разработчик признался, что просто недооценил масштабы работы над столь специфической игрой.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/building-relationships-delayed-again-2027-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again",
+   "ts": "2026-12-09T11:15:44.847350+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-09T11:01:07.493066+00:00",
  "published": [
-  {
-   "ts": "2026-12-01T11:01:08.827027+00:00",
-   "title": "Удар мимо кассы",
-   "body": "Экранизация Street Fighter провалилась в прокате, не сумев привлечь зрителей в кинотеатры. Теперь студия спешно отправляет фильм на цифровые площадки, надеясь отбить хоть часть затрат дома."
-  },
   {
    "ts": "2026-12-01T12:30:55.353877+00:00",
    "title": "Финал эпохи близко",
