@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-15 19:14",
   "2026-11-16 12:00",
   "2026-11-16 19:00",
   "вручную 2026-11-16 20:10",
@@ -59,7 +58,8 @@
   "2026-12-07 12:00",
   "2026-12-07 19:00",
   "2026-12-08 12:00",
-  "2026-12-08 19:00"
+  "2026-12-08 19:00",
+  "2026-12-09 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -158,15 +158,10 @@
   "1070d58f-f751-4173-862b-f177442c9dff",
   "https://www.pushsquare.com/#article-210131",
   "https://www.gematsu.com/?p=1091361",
-  "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities"
+  "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
+  "https://www.nintendolife.com/#article-210099"
  ],
  "topics": [
-  {
-   "ts": "2026-11-20T16:04:16.942811+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Скамерский порт GTA 6 за 200 баксов",
-   "src": "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click"
-  },
   {
    "ts": "2026-11-21T09:01:36.449222+00:00",
    "game": "Grand Theft Auto VI",
@@ -400,6 +395,12 @@
    "game": "Helldivers 2",
    "title": "Helldivers 2: Автоматоны атакуют!",
    "src": "Helldivers 2's Wings of Annihilation major update launches an Automaton armada assault with new missions, enemies and embiggened megacities"
+  },
+  {
+   "ts": "2026-12-09T09:01:25.678721+00:00",
+   "game": "Power Rangers: Battle for the Grid",
+   "title": "Power Rangers: Battle For The Grid удаляют!",
+   "src": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop"
   }
  ]
 }
