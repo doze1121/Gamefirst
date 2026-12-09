@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Капитальный ремонт на Edgefield Road</b>\n\nДля Phasmophobia вышло крупное обновление, полностью переработавшее культовую карту 42 Edgefield Road. Авторы из Kinetic Games также добавили новые возможности кастомизации и исправили множество багов для комфортной охоты на призраков.\n\n#релиз\n\n🎮 Первый игровой",
-   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/16x9-KG_Phas_Winters_Jest_2026_Screenshots-7-0fd133197a5e5c2d5df1-1024x576.jpg",
-   "link": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
-   "ts": "2026-12-08T20:15:44.010326+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Секрет фирменного апскейла Switch 2</b>\n\nДатамайнеры добрались до секретов технологии NDSR,\n\n🎮 Первый игровой",
    "image": "https://images.nintendolife.com/afd301ead0237/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-09T06:30:55.481701+00:00",
+ "last_post": "2026-12-09T08:01:05.025366+00:00",
  "published": [
   {
    "ts": "2026-12-01T08:01:05.209913+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-09T06:30:55.481701+00:00",
    "title": "Зомби-возвращение по расписанию",
    "body": "В SteamDB заметили тестовые списки игры Back 4 Blood 2. Идеальный сюрприз всплыл всего за пару дней до старта The Game Awards, где вполне могут показать официальный анонс."
+  },
+  {
+   "ts": "2026-12-09T08:01:05.025366+00:00",
+   "title": "Капитальный ремонт на Edgefield Road",
+   "body": "Для Phasmophobia вышло крупное обновление, полностью переработавшее культовую карту 42 Edgefield Road. Авторы из Kinetic Games также добавили новые возможности кастомизации и исправили множество багов для комфортной охот"
   }
  ],
  "last_digest": "2026-W49"
