@@ -1,16 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208167",
-  "https://www.nintendolife.com/#article-208166",
-  "https://www.nintendolife.com/#article-208028",
-  "https://www.nintendolife.com/#article-208165",
-  "https://www.nintendolife.com/#article-208156",
-  "https://www.nintendolife.com/#article-205357",
-  "https://www.nintendolife.com/#article-208031",
-  "https://www.nintendolife.com/#article-208151",
-  "https://www.nintendolife.com/#article-208144",
-  "https://www.nintendolife.com/#article-208048",
-  "https://www.nintendolife.com/#article-208127",
   "https://news.xbox.com/en-us/?p=227641",
   "https://news.xbox.com/en-us/?p=227638",
   "https://news.xbox.com/en-us/?p=227624",
@@ -2999,10 +2988,20 @@
   "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
   "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
   "https://www.pushsquare.com/#article-210202",
-  "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again"
+  "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again",
+  "vcoyzQb5iDeCaZD5xgQiRi",
+  "8PJHUgPoDZTVELHMKgNZqb",
+  "aYrKGKyJkPs6aA8zKbZ7xH",
+  "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+  "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+  "https://www.rockpapershotgun.com/forza-horizon-6-kept-up-the-series-relentless-presence-in-the-racing-game-podium-places-this-year-despite-some-seriously-swift-competition",
+  "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
+  "https://www.pushsquare.com/#article-210209",
+  "https://www.nintendolife.com/#article-210215",
+  "https://www.nintendolife.com/#article-210206",
+  "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year"
  ],
  "titles": [
-  "Машина времени в мире RPG",
   "Слухи о Persona 6 звучат всё громче",
   "Захват вашего рабочего стола",
   "Отец Мастера Чифа готов вернуться к Halo",
@@ -3021,7 +3020,8 @@
   "Игры на ПК — это скучно. Пора играть на рабочем столе",
   "Ледяной апокалипсис в кубическом мире",
   "Эпоха дисков для PlayStation подходит к концу?",
-  "Роман с ветряной мельницей отменяется"
+  "Роман с ветряной мельницей отменяется",
+  "Суд против Steam наконец-то начнется"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/building-relationships-delayed-again-2027-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again",
    "ts": "2026-12-09T11:15:44.847350+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Суд против Steam наконец-то начнется</b>\n\nАнтимонопольный иск против Valve, который студия Wolfire Games инициировала еще в 2021 году, дошел до реальных судебных разбирательств. Спустя годы разбирательств и превращения дела в коллективный иск, масштабный процесс по обвинению Steam в монополии назначен на следующий год.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+   "ts": "2026-12-09T12:45:44.081728+00:00",
    "tries": 0
   }
  ],
