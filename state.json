@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208215",
-  "https://www.pushsquare.com/#article-208205",
-  "CKxkMjr6gRu2bSazw95kx9",
-  "https://www.nintendolife.com/#article-208171",
-  "https://news.xbox.com/en-us/?p=227686",
-  "mriCikhwFW8vZXTYkSKKN",
   "https://www.pushsquare.com/#article-208279",
   "https://www.pushsquare.com/#article-208223",
   "https://www.pushsquare.com/#article-208287",
@@ -2999,10 +2993,15 @@
   "https://www.pushsquare.com/#article-210247",
   "https://www.pushsquare.com/#article-210224",
   "https://news.xbox.com/en-us/?p=228949",
-  "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026"
+  "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+  "U6Mb7Xun6irYMqMD3Ruibi",
+  "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
+  "https://www.pushsquare.com/#article-210172",
+  "https://news.xbox.com/en-us/?p=229034",
+  "https://news.xbox.com/en-us/?p=229031",
+  "https://www.nintendolife.com/#article-210326"
  ],
  "titles": [
-  "Охота за бонусами открыта",
   "Зомби-шутер возвращается?",
   "Домашний контроль для портативки",
   "Новая порция зомби-апокалипсиса уже на подходе",
@@ -3021,7 +3020,8 @@
   "Строим парки по-новому",
   "Гринд в Warhammer Survivors официально продолжается",
   "Кооперативный кошмар с удочками",
-  "Инди-тишина перед бурей The Game Awards"
+  "Инди-тишина перед бурей The Game Awards",
+  "Майкл Джордан от мира видеоигр"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
    "ts": "2026-12-09T18:46:17.261877+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Майкл Джордан от мира видеоигр</b>\n\nСооснователь EA и член совета директоров Take-Two Бинг Гордон заявил, что гениальный Сигэру Миямото долгое время был недооценен индустрией. По его мнению, создатель Mario и Zelda заслуживал еще большего признания за свой вклад в развитие видеоигр.\n\n#индустрия #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/76a788250859b/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated",
+   "ts": "2026-12-09T20:15:43.578673+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-09T20:01:04.060502+00:00",
  "published": [
-  {
-   "ts": "2026-12-01T20:01:08.400670+00:00",
-   "title": "Планы выросли вместе с поколением",
-   "body": "Экшен-RPG Second Stone готовится покорить не только актуальные консоли, но и заглянуть на будущую Nintendo Switch 2. Авторы явно решили охватить максимум аудитории на старте."
-  },
   {
    "ts": "2026-12-02T05:01:14.882346+00:00",
    "title": "Железная дисциплина в виртуальном мире",
