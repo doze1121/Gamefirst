@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208150",
-  "https://www.pushsquare.com/#article-208153",
   "https://www.pushsquare.com/#article-208148",
   "https://www.pushsquare.com/#article-208143",
   "https://www.pushsquare.com/#article-208131",
@@ -2999,10 +2997,11 @@
   "https://news.xbox.com/en-us/?p=228921",
   "https://www.nintendolife.com/#article-210259",
   "https://www.gematsu.com/?p=1089865",
-  "https://www.nintendolife.com/#article-210262"
+  "https://www.nintendolife.com/#article-210262",
+  "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+  "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away"
  ],
  "titles": [
-  "Кассетные монстры переезжают в Лондон",
   "Возвращение дракона откладывается",
   "Машина времени в мире RPG",
   "Слухи о Persona 6 звучат всё громче",
@@ -3021,7 +3020,8 @@
   "Капитальный ремонт на Edgefield Road",
   "Секрет фирменного апскейла Switch 2",
   "Игры на ПК — это скучно. Пора играть на рабочем столе",
-  "Ледяной апокалипсис в кубическом мире"
+  "Ледяной апокалипсис в кубическом мире",
+  "Эпоха дисков для PlayStation подходит к концу?"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/a806a76cd33ee/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
    "ts": "2026-12-09T08:15:41.937549+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Эпоха дисков для PlayStation подходит к концу?</b>\n\nПо слухам, Sony установила дедлайн для издателей: заказать физические копии новых игр для PlayStation можно будет лишь до 1 декабря 2027 года. После этой даты релизы станут исключительно цифровыми.\n\n#индустрия #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+   "ts": "2026-12-09T09:45:40.681478+00:00",
    "tries": 0
   }
  ],
