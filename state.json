@@ -1,13 +1,5 @@
 {
  "ids": [
-  "https://news.xbox.com/en-us/?p=227641",
-  "https://news.xbox.com/en-us/?p=227638",
-  "https://news.xbox.com/en-us/?p=227624",
-  "https://news.xbox.com/en-us/?p=227470",
-  "https://news.xbox.com/en-us/?p=227612",
-  "https://news.xbox.com/en-us/?p=227607",
-  "https://news.xbox.com/en-us/?p=227600",
-  "https://news.xbox.com/en-us/?p=227559",
   "https://www.nintendolife.com/#article-208234",
   "https://www.nintendolife.com/#article-208230",
   "https://www.nintendolife.com/#article-208233",
@@ -2999,10 +2991,17 @@
   "https://www.pushsquare.com/#article-210209",
   "https://www.nintendolife.com/#article-210215",
   "https://www.nintendolife.com/#article-210206",
-  "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year"
+  "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+  "KG7M29oamsejhhtxLjq59M",
+  "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+  "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
+  "https://www.pushsquare.com/#article-210171",
+  "https://www.pushsquare.com/#article-210218",
+  "https://www.nintendolife.com/#article-210201",
+  "https://news.xbox.com/en-us/?p=228747",
+  "https://www.gematsu.com/?p=1091737"
  ],
  "titles": [
-  "Слухи о Persona 6 звучат всё громче",
   "Захват вашего рабочего стола",
   "Отец Мастера Чифа готов вернуться к Halo",
   "Сек",
@@ -3021,7 +3020,8 @@
   "Ледяной апокалипсис в кубическом мире",
   "Эпоха дисков для PlayStation подходит к концу?",
   "Роман с ветряной мельницей отменяется",
-  "Суд против Steam наконец-то начнется"
+  "Суд против Steam наконец-то начнется",
+  "Строим парки по-новому"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
    "ts": "2026-12-09T12:45:44.081728+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Строим парки по-новому</b>\n\nЛегендарная серия симуляторов парков развлечений возвращается с новой частью. Ранний доступ RollerCoaster Tycoon Wonderworks стартует уже в начале 2027 года, обещая фанатам еще больше возможностей для создания уникальных аттракционов.\n\n#анонс #релиз\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/RCTWW_12-09-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/rollercoaster-tycoon-wonderworks-launches-in-early-access-on-january-21-2027",
+   "ts": "2026-12-09T14:15:44.180731+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-09T14:01:09.901897+00:00",
  "published": [
-  {
-   "ts": "2026-12-01T14:01:12.486819+00:00",
-   "title": "Завал из демок",
-   "body": "Valve отменила февральский фестиваль «Играм быть» в 2027 году. Компания просто не справляется с гигантским потоком заявок от разработчиков, желающих показать свои пробные версии."
-  },
   {
    "ts": "2026-12-01T15:31:00.596363+00:00",
    "title": "Фабрика безумия от Devolver",
