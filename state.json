@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208126",
   "https://www.pushsquare.com/#article-208150",
   "https://www.pushsquare.com/#article-208153",
   "https://www.pushsquare.com/#article-208148",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210183",
   "https://news.xbox.com/en-us/?p=228921",
   "https://www.nintendolife.com/#article-210259",
-  "https://www.gematsu.com/?p=1089865"
+  "https://www.gematsu.com/?p=1089865",
+  "https://www.nintendolife.com/#article-210262"
  ],
  "titles": [
-  "Чуть не отменили ради Switch 2",
   "Кассетные монстры переезжают в Лондон",
   "Возвращение дракона откладывается",
   "Машина времени в мире RPG",
@@ -3021,7 +3020,8 @@
   "Зомби-возвращение по расписанию",
   "Капитальный ремонт на Edgefield Road",
   "Секрет фирменного апскейла Switch 2",
-  "Игры на ПК — это скучно. Пора играть на рабочем столе"
+  "Игры на ПК — это скучно. Пора играть на рабочем столе",
+  "Ледяной апокалипсис в кубическом мире"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/memory-of-memorie-a-chill-story-coming-to-ps5-ps4-in-march-2027",
    "ts": "2026-12-09T06:45:48.659170+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Ледяной апокалипсис в кубическом мире</b>\n\nВ Minecraft вышло обновление Deep Freeze, которое добавило на Switch 2 поддержку режима мыши и увеличило лимит памяти для сохранения миров. Теперь выживать в ледяных пещерах среди морозных зомби станет еще комфортнее.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/a806a76cd33ee/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
+   "ts": "2026-12-09T08:15:41.937549+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-09T08:01:05.025366+00:00",
  "published": [
-  {
-   "ts": "2026-12-01T08:01:05.209913+00:00",
-   "title": "Лезвие рубит планы наотмашь",
-   "body": "Разработчики Phantom Blade Zero поделились радостью: продажи боевика за первый месяц уверенно перешагнули все внутренние ожидания студии S-Game. В благодарность за теплый прием авторы пообещали в ближайшем будущем выпуст"
-  },
   {
    "ts": "2026-12-01T09:30:54.711529+00:00",
    "title": "Праздник с привкусом кроссовера",
