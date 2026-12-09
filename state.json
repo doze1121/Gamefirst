@@ -1,20 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/call-of-duty-modern-warfare-4-shipment-map-date",
-  "https://www.gematsu.com/?p=1086183",
-  "vXYLWGSPp9vctN7ZLcvzMR",
-  "https://www.rockpapershotgun.com/steam-frame-kernel-updated-with-external-cd-rom-drive-compatibility-just-one-day-after-a-user-asked-valve-for-it",
-  "https://www.gematsu.com/?p=1086213",
-  "https://www.eurogamer.net/pokemon-unite-closing-date",
-  "https://www.rockpapershotgun.com/mass-effect-was-my-ultimate-white-whale-journey-composer-shares-20-minutes-of-music-created-during-talks-to-work-on-biowares-recently-cancelled-rpg",
-  "https://www.rockpapershotgun.com/boltgun-2-and-warhammer-survivors-devs-auroch-digital-say-theyre-laying-of-25-of-their-staff-in-now-deleted-posts",
-  "https://www.eurogamer.net/mass-effect-5-pitched-music-composer",
-  "https://www.eurogamer.net/ai-fan-wikis-errors-complicating-games-culture",
-  "https://www.eurogamer.net/assassins-creed-black-flag-resynced-new-game-plus-final-update",
-  "https://www.pushsquare.com/#article-208154",
-  "https://www.pushsquare.com/#article-208159",
-  "https://www.pushsquare.com/#article-208162",
-  "https://www.pushsquare.com/#article-208105",
   "https://www.pushsquare.com/#article-208152",
   "https://www.pushsquare.com/#article-208126",
   "https://www.pushsquare.com/#article-208150",
@@ -2999,10 +2984,24 @@
   "https://www.pushsquare.com/#article-210173",
   "https://www.pushsquare.com/#article-210175",
   "https://www.nintendolife.com/#article-210122",
-  "https://news.xbox.com/en-us/?p=228938"
+  "https://news.xbox.com/en-us/?p=228938",
+  "AAXqgLDiqsp8torktFTQ8Y",
+  "qDkpm9GUmVZ8xdCpQmMR3g",
+  "mi8a926WhYCnq5jjow3Ke9",
+  "XUL4xNmXZeM4jSaMxZGRCe",
+  "2G9wCpGNsNdisDVYsAYTJC",
+  "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+  "https://www.pushsquare.com/#article-210187",
+  "https://www.pushsquare.com/#article-210094",
+  "https://www.pushsquare.com/#article-210184",
+  "https://www.pushsquare.com/#article-210182",
+  "https://www.nintendolife.com/#article-210186",
+  "https://www.nintendolife.com/#article-210185",
+  "https://www.nintendolife.com/#article-210183",
+  "https://news.xbox.com/en-us/?p=228921",
+  "https://www.nintendolife.com/#article-210259"
  ],
  "titles": [
-  "Гоити Суда возвращается к корням",
   "Дикие места вместо тихой рыбалки",
   "Чуть не отменили ради Switch 2",
   "Кассетные монстры переезжают в Лондон",
@@ -3021,7 +3020,8 @@
   "Грандиозный финал — это только начало",
   "При",
   "Зомби-возвращение по расписанию",
-  "Капитальный ремонт на Edgefield Road"
+  "Капитальный ремонт на Edgefield Road",
+  "Секрет фирменного апскейла Switch 2"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
    "ts": "2026-12-08T20:15:44.010326+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Секрет фирменного апскейла Switch 2</b>\n\nДатамайнеры добрались до секретов технологии NDSR,\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/afd301ead0237/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/new-report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+   "ts": "2026-12-09T05:15:44.523501+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-09T05:01:06.279700+00:00",
  "published": [
-  {
-   "ts": "2026-12-01T05:01:12.969184+00:00",
-   "title": "Консольное наследство Deus Ex",
-   "body": "Уровни в Deus Ex: Invisible War делались с оглядкой на Xbox, из-за чего игра чуть не лишилась своей главной гордости. Разработчикам пришлось сильно урезать пространства, чтобы они поместились в скромную память первой кон"
-  },
   {
    "ts": "2026-12-01T06:30:54.759883+00:00",
    "title": "Тодд Говард держит марку",
