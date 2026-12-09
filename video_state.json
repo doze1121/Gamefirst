@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-16 12:00",
   "2026-11-16 19:00",
   "вручную 2026-11-16 20:10",
   "2026-11-17 12:00",
@@ -59,7 +58,8 @@
   "2026-12-07 19:00",
   "2026-12-08 12:00",
   "2026-12-08 19:00",
-  "2026-12-09 12:00"
+  "2026-12-09 12:00",
+  "2026-12-09 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -159,15 +159,10 @@
   "https://www.pushsquare.com/#article-210131",
   "https://www.gematsu.com/?p=1091361",
   "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
-  "https://www.nintendolife.com/#article-210099"
+  "https://www.nintendolife.com/#article-210099",
+  "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up"
  ],
  "topics": [
-  {
-   "ts": "2026-11-21T09:01:36.449222+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "GTA 6 тонет в оценках?!",
-   "src": "'Overrated Game': GTA 6 PS5 Review Bombing Has Started After Record-Breaking Release"
-  },
   {
    "ts": "2026-11-21T16:01:57.322657+00:00",
    "game": "Grand Theft Auto VI",
@@ -401,6 +396,12 @@
    "game": "Power Rangers: Battle for the Grid",
    "title": "Power Rangers: Battle For The Grid удаляют!",
    "src": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop"
+  },
+  {
+   "ts": "2026-12-09T16:04:30.647794+00:00",
+   "game": "Injustice 3",
+   "title": "Слили Injustice 3?",
+   "src": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up"
   }
  ]
 }
