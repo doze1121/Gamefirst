@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086582",
   "0d974d01-1aac-447c-a085-0352b1fc2407",
   "https://www.nintendolife.com/#article-208298",
   "https://www.nintendolife.com/#article-208297",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210255",
   "https://news.xbox.com/en-us/?p=228990",
   "https://www.gematsu.com/?p=1091970",
-  "https://www.gematsu.com/?p=1091986"
+  "https://www.gematsu.com/?p=1091986",
+  "oCZEBMTWUVw82AFjinKun8"
  ],
  "titles": [
-  "Новая порция зомби-апокалипсиса уже на подходе",
   "Дыра в старом движке",
   "Знакомые лица на утечке",
   "Грандиозный финал — это только начало",
@@ -3021,7 +3020,8 @@
   "Инди-тишина перед бурей The Game Awards",
   "Майкл Джордан от мира видеоигр",
   "Disney готовит сюрпризы для The Game Awards",
-  "Призраки прошлого возвращаются в Microsoft Store"
+  "Призраки прошлого возвращаются в Microsoft Store",
+  "Утечка прямо перед The Game Awards"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots",
    "ts": "2026-12-10T06:45:40.270211+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Утечка прямо перед The Game Awards</b>\n\nВ сети появились материалы, намекающие на скорый анонс файтинга Injustice 3. Инсайдеры поделились деталями о новом визуальном стиле и свежем дизайне Бэтмена.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+   "ts": "2026-12-10T08:02:18.311195+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-10T08:01:07.882894+00:00",
  "published": [
-  {
-   "ts": "2026-12-02T08:01:14.987519+00:00",
-   "title": "Волка ноги кормят, а наука — воскрешает",
-   "body": "Биотехнологическая компания Colossal продолжает эксперименты по возвращению исчезнувших видов и объявила о рождении еще двух щенков ужасного волка. Ученые уверены, что подобные проекты помогут не только восстановить древ"
-  },
   {
    "ts": "2026-12-02T09:30:55.845808+00:00",
    "title": "Прыжок на вершину стриминга",
