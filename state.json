@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Утечка прямо перед The Game Awards</b>\n\nВ сети появились материалы, намекающие на скорый анонс файтинга Injustice 3. Инсайдеры поделились деталями о новом визуальном стиле и свежем дизайне Бэтмена.\n\n#анонс\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg",
-   "link": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
-   "ts": "2026-12-10T08:02:18.311195+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Tencent спасает Ubisoft деньгами</b>\n\nКитайский гигант Tencent вливает в Ubisoft еще почти 500 млн долларов. В обмен компания получает увеличенную долю и голоса в ключевом подразделении Vantage Studios, которое контролирует серии Assassin's Creed, Rainbow Six и Far Cry.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-10T11:01:14.519314+00:00",
+ "last_post": "2026-12-10T12:30:56.331326+00:00",
  "published": [
   {
    "ts": "2026-12-02T12:30:59.941454+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-10T11:01:14.519314+00:00",
    "title": "Призраки прошлого возвращаются в Microsoft Store",
    "body": "В сети неожиданно всплыла страница многострадального ремейка Star Wars: Knights of the Old Republic. Похоже, проект жив: игроков встретили свежие скриншоты и полноценный трейлер долгожданного возвращения культовой RPG."
+  },
+  {
+   "ts": "2026-12-10T12:30:56.331326+00:00",
+   "title": "Утечка прямо перед The Game Awards",
+   "body": "В сети появились материалы, намекающие на скорый анонс файтинга Injustice 3. Инсайдеры поделились деталями о новом визуальном стиле и свежем дизайне Бэтмена."
   }
  ],
  "last_digest": "2026-W49"
