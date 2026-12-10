@@ -1,6 +1,5 @@
 {
  "ids": [
-  "0d974d01-1aac-447c-a085-0352b1fc2407",
   "https://www.nintendolife.com/#article-208298",
   "https://www.nintendolife.com/#article-208297",
   "12e58bf0-24c9-4e0e-a53b-dd40f17d13f3",
@@ -2999,10 +2998,10 @@
   "https://news.xbox.com/en-us/?p=228990",
   "https://www.gematsu.com/?p=1091970",
   "https://www.gematsu.com/?p=1091986",
-  "oCZEBMTWUVw82AFjinKun8"
+  "oCZEBMTWUVw82AFjinKun8",
+  "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios"
  ],
  "titles": [
-  "Дыра в старом движке",
   "Знакомые лица на утечке",
   "Грандиозный финал — это только начало",
   "При",
@@ -3021,7 +3020,8 @@
   "Майкл Джордан от мира видеоигр",
   "Disney готовит сюрпризы для The Game Awards",
   "Призраки прошлого возвращаются в Microsoft Store",
-  "Утечка прямо перед The Game Awards"
+  "Утечка прямо перед The Game Awards",
+  "Tencent спасает Ubisoft деньгами"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
    "ts": "2026-12-10T08:02:18.311195+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Tencent спасает Ubisoft деньгами</b>\n\nКитайский гигант Tencent вливает в Ubisoft еще почти 500 млн долларов. В обмен компания получает увеличенную долю и голоса в ключевом подразделении Vantage Studios, которое контролирует серии Assassin's Creed, Rainbow Six и Far Cry.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+   "ts": "2026-12-10T09:45:38.333895+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-10T09:30:55.522103+00:00",
  "published": [
-  {
-   "ts": "2026-12-02T09:30:55.845808+00:00",
-   "title": "Прыжок на вершину стриминга",
-   "body": "Недавний мультфильм по мотивам Super Mario Galaxy добрался до американского Netflix и моментально взлетел на первую строчку локального топа фильмов. Картина, полная отсылок к культовым играм Nintendo, покорила зрителей в"
-  },
   {
    "ts": "2026-12-02T11:01:10.056805+00:00",
    "title": "Тройная порция романтического тира",
