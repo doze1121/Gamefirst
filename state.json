@@ -1,20 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086434",
-  "https://www.gematsu.com/?p=1086537",
-  "https://www.gematsu.com/?p=1008135",
-  "https://www.eurogamer.net/fromsofts-switch-2-exclusive-the-duskbloods-has-been-delayed-into-2027",
-  "https://www.eurogamer.net/steam-ai-clone-game-problem-valve-response",
-  "https://www.eurogamer.net/mass-effect-universe-trailer-rescore-composer-n7-day",
-  "https://www.gematsu.com/?p=1086479",
-  "https://www.pushsquare.com/#article-208201",
-  "https://www.nintendolife.com/#article-208269",
-  "https://news.xbox.com/en-us/?p=227790",
-  "https://www.eurogamer.net/capcom-financial-report-onimusha-sales-pragmata-monster-hunter-wilds",
-  "https://www.rockpapershotgun.com/subnautica-2-dev-thinks-early-access-teams-should-worry-less-about-adding-features-that-are-very-ugly-incomplete-or-prototype",
-  "https://www.gematsu.com/?p=1086463",
-  "https://www.gematsu.com/?p=1086546",
-  "https://www.pushsquare.com/#article-208225",
   "https://www.pushsquare.com/#article-208333",
   "https://www.eurogamer.net/playstation-plus-monthly-games-november-2026",
   "https://www.pushsquare.com/#article-208219",
@@ -2999,10 +2984,24 @@
   "https://www.pushsquare.com/#article-210306",
   "https://www.nintendolife.com/#article-210288",
   "https://news.xbox.com/en-us/?p=229059",
-  "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem"
+  "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
+  "c7xBUfgVu2LNF76GWvc6NF",
+  "WZ7XX9NucsGvDMbujaHFBn",
+  "https://www.eurogamer.net/playstation-plus-december-2026-games",
+  "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
+  "https://www.gematsu.com/?p=1091493",
+  "https://www.gematsu.com/?p=1091840",
+  "https://www.gematsu.com/?p=1091700",
+  "https://www.pushsquare.com/#article-210235",
+  "https://www.pushsquare.com/#article-210317",
+  "https://www.pushsquare.com/#article-210055",
+  "https://www.pushsquare.com/#article-210295",
+  "https://www.nintendolife.com/#article-210320",
+  "https://news.xbox.com/en-us/?p=229052",
+  "https://news.xbox.com/en-us/?p=228917",
+  "3pxXd2hrzzbHggz4B2Mv3d"
  ],
  "titles": [
-  "Секрет фирменного апскейла Switch 2",
   "Игры на ПК — это скучно. Пора играть на рабочем столе",
   "Ледяной апокалипсис в кубическом мире",
   "Эпоха дисков для PlayStation подходит к концу?",
@@ -3021,7 +3020,8 @@
   "Технологический прыжок Intel",
   "Четкая картинка без Pro-версии",
   "Бюджеты игр стали слишком опасными",
-  "Dawn of War 4 наводит порядок в сети"
+  "Dawn of War 4 наводит порядок в сети",
+  "Точное время старта Path of Exile 2"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
    "ts": "2026-12-10T17:15:46.660051+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Точное время старта Path of Exile 2</b>\n\nДолгожданная условно-бесплатная ARPG наконец-то готова покинуть ранний доступ и распахнуть свои двери для всех игроков. Разработчики опубликовали глобальное расписание релиза, так что самое время сверить часы перед грандиозным погружением в мрачный мир.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/AVWseYC6jQYiP9LmZCuk6e-2560-80.jpg",
+   "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
+   "ts": "2026-12-10T18:45:47.453592+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-10T18:30:58.774051+00:00",
  "published": [
-  {
-   "ts": "2026-12-02T18:31:00.483739+00:00",
-   "title": "Прогрев кремниевых моторов",
-   "body": "Intel неожиданно подкинула пищи для размышлений геймерам и энтузиастам, тизернув линейку процессоров Nova Lake серии Core Ultra 4. Полноценного показа придется ждать аж до выставки CES в 2027 году, но сама заявка на техн"
-  },
   {
    "ts": "2026-12-02T20:01:07.240532+00:00",
    "title": "Ранний доступ для зомби-апокалипсиса",
