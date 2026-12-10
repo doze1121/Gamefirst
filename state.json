@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208333",
-  "https://www.eurogamer.net/playstation-plus-monthly-games-november-2026",
-  "https://www.pushsquare.com/#article-208219",
-  "https://news.xbox.com/en-us/?p=227715",
-  "https://www.eurogamer.net/dont-nod-insolvency-life-is-strange-aphelion",
-  "https://www.rockpapershotgun.com/we-are-more-concerned-about-the-risks-of-moving-too-slowly-epic-get-more-specific-about-genai-use-in-unreal-engine-and-fortnite-development",
-  "https://www.gematsu.com/?p=1086508",
   "https://www.pushsquare.com/#article-208268",
   "https://news.xbox.com/en-us/?p=227729",
   "https://news.xbox.com/en-us/?p=227746",
@@ -2999,10 +2992,16 @@
   "https://www.nintendolife.com/#article-210320",
   "https://news.xbox.com/en-us/?p=229052",
   "https://news.xbox.com/en-us/?p=228917",
-  "3pxXd2hrzzbHggz4B2Mv3d"
+  "3pxXd2hrzzbHggz4B2Mv3d",
+  "d8ToJTBXBk9AFpNz4K8CYW",
+  "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
+  "https://www.eurogamer.net/twin-peaks-the-game-announced",
+  "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+  "https://www.pushsquare.com/#article-210310",
+  "https://news.xbox.com/en-us/?p=229011",
+  "https://www.nintendolife.com/#article-210407"
  ],
  "titles": [
-  "Игры на ПК — это скучно. Пора играть на рабочем столе",
   "Ледяной апокалипсис в кубическом мире",
   "Эпоха дисков для PlayStation подходит к концу?",
   "Роман с ветряной мельницей отменяется",
@@ -3021,7 +3020,8 @@
   "Четкая картинка без Pro-версии",
   "Бюджеты игр стали слишком опасными",
   "Dawn of War 4 наводит порядок в сети",
-  "Точное время старта Path of Exile 2"
+  "Точное время старта Path of Exile 2",
+  "Внезапное возвращение в Rapture"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/AVWseYC6jQYiP9LmZCuk6e-2560-80.jpg",
    "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
    "ts": "2026-12-10T18:45:47.453592+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Внезапное возвращение в Rapture</b>\n\nТрилогия BioShock получила неожиданный патч, превратившись в BioShock: Legacy Collection с новыми коллекционными предметами. Кроме того, владельцев преемника гибридной консоли Nintendo ждут приятные улучшения вроде стабильных 60 кадров в секунду и подросшего разрешения.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/109771cf1001d/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
+   "ts": "2026-12-10T20:15:41.654209+00:00",
    "tries": 0
   }
  ],
