@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Tencent спасает Ubisoft деньгами</b>\n\nКитайский гигант Tencent вливает в Ubisoft еще почти 500 млн долларов. В обмен компания получает увеличенную долю и голоса в ключевом подразделении Vantage Studios, которое контролирует серии Assassin's Creed, Rainbow Six и Far Cry.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
-   "ts": "2026-12-10T09:45:38.333895+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Microsoft Store снова всё испортил</b>\n\nРелизный повторный анонс Star Wars KOTOR Remake неожиданно утёк в сеть прямо через магазин Microsoft. Пользователи успели рассмотреть свежие скриншоты и даже найти упоминания трейлера аккурат перед церемонией The Game Awards.\n\n#новости #трейлер\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/kotor_kQM9BLI.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
@@ -3046,13 +3039,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-10T12:30:56.331326+00:00",
+ "last_post": "2026-12-10T14:01:13.878137+00:00",
  "published": [
-  {
-   "ts": "2026-12-02T14:01:11.942289+00:00",
-   "title": "Одиночный побег без лишних нервов",
-   "body": "Разработчики Call of Duty: Modern Warfare 4 наконец-то услышали фанатов и добавили в DMZ долгожданный PvE-режим. Теперь игроки смогут спокойно исследовать карту и эвакуироваться, не опасаясь внезапных нападений со сторон"
-  },
   {
    "ts": "2026-12-02T15:31:03.099967+00:00",
    "title": "Аналоговый ответ Logitech",
@@ -3482,6 +3470,11 @@
    "ts": "2026-12-10T12:30:56.331326+00:00",
    "title": "Утечка прямо перед The Game Awards",
    "body": "В сети появились материалы, намекающие на скорый анонс файтинга Injustice 3. Инсайдеры поделились деталями о новом визуальном стиле и свежем дизайне Бэтмена."
+  },
+  {
+   "ts": "2026-12-10T14:01:13.878137+00:00",
+   "title": "Tencent спасает Ubisoft деньгами",
+   "body": "Китайский гигант Tencent вливает в Ubisoft еще почти 500 млн долларов. В обмен компания получает увеличенную долю и голоса в ключевом подразделении Vantage Studios, которое контролирует серии Assassin's Creed, Rainbow Si"
   }
  ],
  "last_digest": "2026-W49"
