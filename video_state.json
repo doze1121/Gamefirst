@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-16 19:00",
   "вручную 2026-11-16 20:10",
   "2026-11-17 12:00",
   "2026-11-17 19:00",
@@ -59,7 +58,8 @@
   "2026-12-08 12:00",
   "2026-12-08 19:00",
   "2026-12-09 12:00",
-  "2026-12-09 19:00"
+  "2026-12-09 19:00",
+  "2026-12-10 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -160,15 +160,10 @@
   "https://www.gematsu.com/?p=1091361",
   "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
   "https://www.nintendolife.com/#article-210099",
-  "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up"
+  "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
+  "https://www.pushsquare.com/#article-210330"
  ],
  "topics": [
-  {
-   "ts": "2026-11-21T16:01:57.322657+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "NPC в ГТА 6: Неприкосновенный персонаж",
-   "src": "GTA 6 features the series' first non-binary character, says actor Jesse James Rose, and players can't hurt them"
-  },
   {
    "ts": "2026-11-22T09:01:37.724851+00:00",
    "game": "Grand Theft Auto VI",
@@ -402,6 +397,12 @@
    "game": "Injustice 3",
    "title": "Слили Injustice 3?",
    "src": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up"
+  },
+  {
+   "ts": "2026-12-10T09:01:38.478912+00:00",
+   "game": "",
+   "title": "Тенсент спасает Ubisoft!",
+   "src": "Chinese Mega Company Tencent Invests Another Massive Chunk of Money in Ubisoft"
   }
  ]
 }
