@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/skydance-return-to-office-voluntary-buyouts",
-  "https://www.pushsquare.com/#article-208262",
-  "https://www.nintendolife.com/#article-208258",
   "https://www.pushsquare.com/#article-208325",
   "https://www.eurogamer.net/palworld-switch-2-port-legal-battle-nintendo",
   "https://www.eurogamer.net/no-mans-sky-forsaken-update-release-ipad-iphone",
@@ -2999,10 +2996,12 @@
   "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
   "https://www.pushsquare.com/#article-210285",
   "https://www.pushsquare.com/#article-210275",
-  "https://www.pushsquare.com/#article-210379"
+  "https://www.pushsquare.com/#article-210379",
+  "p8mFhR5FGQGGRetqnXDLuk",
+  "https://www.nintendolife.com/#article-210302",
+  "yYuCGT5NuqQHEGAqqKCYQQ"
  ],
  "titles": [
-  "Зомби-возвращение по расписанию",
   "Капитальный ремонт на Edgefield Road",
   "Секрет фирменного апскейла Switch 2",
   "Игры на ПК — это скучно. Пора играть на рабочем столе",
@@ -3021,7 +3020,8 @@
   "Tencent спасает Ubisoft деньгами",
   "Microsoft Store снова всё испортил",
   "Технологический прыжок Intel",
-  "Четкая картинка без Pro-версии"
+  "Четкая картинка без Pro-версии",
+  "Бюджеты игр стали слишком опасными"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/news/2026/12/control-resonant-enhanced-on-base-ps5-in-todays-qssr-patch",
    "ts": "2026-12-10T14:15:51.029431+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Бюджеты игр стали слишком опасными</b>\n\nТехнический директор PlayStation Studios Луис Вильегас заявил, что раздутые бюджеты AAA-хитов угрожают всей индустрии. По его словам, разработчики уже пересматривают масштабы проектов, но реальным спасением в будущем должны стать технологии искусственного интеллекта.\n\n#индустрия #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/L2WH4mt4ZkrLgBJUyxkcQM-2560-80.jpg",
+   "link": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+   "ts": "2026-12-10T15:45:44.590917+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-10T15:30:57.716229+00:00",
  "published": [
-  {
-   "ts": "2026-12-02T15:31:03.099967+00:00",
-   "title": "Аналоговый ответ Logitech",
-   "body": "Keychron готовится выпустить беспроводную мышь, которая может серьезно потеснить популярную модель от Logitech. Главная фишка новинки — честные аналоговые клики и тонкая настройка тактильной отдачи под предпочтения игрок"
-  },
   {
    "ts": "2026-12-02T17:01:14.692980+00:00",
    "title": "Замена для Steam Next Fest",
