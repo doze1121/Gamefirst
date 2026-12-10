@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/rockstar-union-vote-november",
-  "https://www.pushsquare.com/#article-208069",
-  "https://www.nintendolife.com/#article-208238",
-  "https://www.nintendolife.com/#article-208307",
-  "https://www.nintendolife.com/#article-207669",
-  "https://www.rockpapershotgun.com/gta-6-has-a-smell-reaction-system-which-immediately-joins-red-dead-redemption-2s-dynamically-shrinking-horse-balls-on-rockstars-list-of-immersive-symbols-of-excess",
-  "https://www.eurogamer.net/arc-raiders-pve-mode-embark-undecided",
   "https://www.eurogamer.net/mike-klubnika-buckshot-roulette-machine-party-interview",
   "https://www.rockpapershotgun.com/creation-without-a-creator-pathologic-3s-devs-have-refused-to-patch-an-invisible-apple-tree-and-for-a-blissful-moment-i-thought-they-were-lying-to-poison-googles-ai",
   "https://www.nintendolife.com/#article-208251",
@@ -2999,10 +2992,16 @@
   "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
   "https://www.nintendolife.com/#article-210271",
   "https://www.nintendolife.com/#article-209958",
-  "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots"
+  "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
+  "nXEqY62TyCXT9LF4HmwK8Z",
+  "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+  "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+  "https://www.rockpapershotgun.com/the-horrible-tension-at-the-heart-of-whiskerwood-makes-it-one-of-the-best-city-builders-of-2026",
+  "https://www.pushsquare.com/#article-210274",
+  "https://www.nintendolife.com/#article-210280",
+  "vRkHTtM5gDwUHXBoZikHE8"
  ],
  "titles": [
-  "Грандиозный финал — это только начало",
   "При",
   "Зомби-возвращение по расписанию",
   "Капитальный ремонт на Edgefield Road",
@@ -3021,7 +3020,8 @@
   "Призраки прошлого возвращаются в Microsoft Store",
   "Утечка прямо перед The Game Awards",
   "Tencent спасает Ubisoft деньгами",
-  "Microsoft Store снова всё испортил"
+  "Microsoft Store снова всё испортил",
+  "Технологический прыжок Intel"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
    "ts": "2026-12-10T11:15:42.913525+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Технологический прыжок Intel</b>\n\nВице-президент Intel намекнул, что будущие процессоры Nova Lake получат передовые вычислительные тайлы на базе техпроцесса 18A-P. Ожидается, что новая архитектура обеспечит прирост производительности на 9% при том же энергопотреблении, так что ждать революции осталось недолго.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/DiHFyxWzVTST2CGsgkBepk-2560-80.jpg",
+   "link": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
+   "ts": "2026-12-10T12:45:47.277101+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-10T12:30:56.331326+00:00",
  "published": [
-  {
-   "ts": "2026-12-02T12:30:59.941454+00:00",
-   "title": "Танцующий гость в прямом эфире",
-   "body": "The Pokémon Company запустила неожиданный стрим на YouTube и Twitch, где загадочный покемон безостановочно отплясывает прямо перед зрителями. Трансляция завершится показом специального видео, посвященного второй части до"
-  },
   {
    "ts": "2026-12-02T14:01:11.942289+00:00",
    "title": "Одиночный побег без лишних нервов",
