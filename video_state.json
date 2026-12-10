@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-16 20:10",
   "2026-11-17 12:00",
   "2026-11-17 19:00",
   "вручную 2026-11-17 19:20",
@@ -59,7 +58,8 @@
   "2026-12-08 19:00",
   "2026-12-09 12:00",
   "2026-12-09 19:00",
-  "2026-12-10 12:00"
+  "2026-12-10 12:00",
+  "2026-12-10 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -161,15 +161,10 @@
   "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
   "https://www.nintendolife.com/#article-210099",
   "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
-  "https://www.pushsquare.com/#article-210330"
+  "https://www.pushsquare.com/#article-210330",
+  "https://www.pushsquare.com/#article-210349"
  ],
  "topics": [
-  {
-   "ts": "2026-11-22T09:01:37.724851+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "GTA 6 СИЛОЙ МЫСЛИ?!",
-   "src": "Neuralink Participant Showcases What It's Like to Play GTA 6 With His Mind"
-  },
   {
    "ts": "2026-11-22T16:01:35.162672+00:00",
    "game": "Grand Theft Auto VI",
@@ -403,6 +398,12 @@
    "game": "",
    "title": "Тенсент спасает Ubisoft!",
    "src": "Chinese Mega Company Tencent Invests Another Massive Chunk of Money in Ubisoft"
+  },
+  {
+   "ts": "2026-12-10T16:01:45.535020+00:00",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "title": "KOTOR Remake вышел из тени!",
+   "src": "Star Wars: Knights of the Old Republic Remake Trailer Leaks Multiplatform Launch"
   }
  ]
 }
