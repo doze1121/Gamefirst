@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/mike-klubnika-buckshot-roulette-machine-party-interview",
-  "https://www.rockpapershotgun.com/creation-without-a-creator-pathologic-3s-devs-have-refused-to-patch-an-invisible-apple-tree-and-for-a-blissful-moment-i-thought-they-were-lying-to-poison-googles-ai",
-  "https://www.nintendolife.com/#article-208251",
-  "https://www.eurogamer.net/world-of-warcraft-halloween-housing-cosmetics-controversy-kul-tiran",
-  "https://www.rockpapershotgun.com/we-basically-rewrote-the-entire-state-of-decay-game-undead-labs-spent-years-trying-to-make-state-of-decay-3-into-a-full-blown-zombie-apocalypse-mmo",
-  "https://www.pushsquare.com/#article-208243",
-  "https://www.rockpapershotgun.com/call-of-duty-modern-warfare-4-intro-cinematic-is-not-intended-to-reference-or-trivialise-real-world-south-korean-crowd-crush-activision-say-amid-reported-backlash",
   "https://www.eurogamer.net/skydance-return-to-office-voluntary-buyouts",
   "https://www.pushsquare.com/#article-208262",
   "https://www.nintendolife.com/#article-208258",
@@ -2999,10 +2992,16 @@
   "https://www.rockpapershotgun.com/the-horrible-tension-at-the-heart-of-whiskerwood-makes-it-one-of-the-best-city-builders-of-2026",
   "https://www.pushsquare.com/#article-210274",
   "https://www.nintendolife.com/#article-210280",
-  "vRkHTtM5gDwUHXBoZikHE8"
+  "vRkHTtM5gDwUHXBoZikHE8",
+  "rmkVFcd8Fs2LLDTGaYNn2e",
+  "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report",
+  "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
+  "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
+  "https://www.pushsquare.com/#article-210285",
+  "https://www.pushsquare.com/#article-210275",
+  "https://www.pushsquare.com/#article-210379"
  ],
  "titles": [
-  "При",
   "Зомби-возвращение по расписанию",
   "Капитальный ремонт на Edgefield Road",
   "Секрет фирменного апскейла Switch 2",
@@ -3021,7 +3020,8 @@
   "Утечка прямо перед The Game Awards",
   "Tencent спасает Ubisoft деньгами",
   "Microsoft Store снова всё испортил",
-  "Технологический прыжок Intel"
+  "Технологический прыжок Intel",
+  "Четкая картинка без Pro-версии"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/DiHFyxWzVTST2CGsgkBepk-2560-80.jpg",
    "link": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
    "ts": "2026-12-10T12:45:47.277101+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Четкая картинка без Pro-версии</b>\n\nСтудия Remedy выпустила патч 1.5 для Control Resonant на PS5, добавив долгожданную технологию QSSR. Она заметно улучшает графику даже на базовой версии консоли. Кроме того, обновление принесло в игру полноценный фоторежим, режим истории и новые наряды.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/b6c0b22dee001/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/control-resonant-enhanced-on-base-ps5-in-todays-qssr-patch",
+   "ts": "2026-12-10T14:15:51.029431+00:00",
    "tries": 0
   }
  ],
