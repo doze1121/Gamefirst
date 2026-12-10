@@ -1,20 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208279",
-  "https://www.pushsquare.com/#article-208223",
-  "https://www.pushsquare.com/#article-208287",
-  "https://www.pushsquare.com/#article-208290",
-  "https://www.pushsquare.com/#article-208221",
-  "q6ybMxXAC5pSAjHP765UMC",
-  "73e8fc55-a185-46e0-a147-a6e4ee8f07bc",
-  "soZRKZmxVo9MBV4ds2RVmj",
-  "https://www.pushsquare.com/#article-208292",
-  "https://www.pushsquare.com/#article-208208",
-  "https://www.nintendolife.com/#article-208232",
-  "U8AU5XD6KA9xjLoqNfFYEm",
-  "jPYY7i43Fyxtq6iKfi6rzj",
-  "https://news.xbox.com/en-us/?p=227784",
-  "https://www.gematsu.com/?p=1086607",
   "https://www.gematsu.com/?p=1086613",
   "https://www.gematsu.com/?p=1086582",
   "0d974d01-1aac-447c-a085-0352b1fc2407",
@@ -2999,10 +2984,24 @@
   "https://www.pushsquare.com/#article-210172",
   "https://news.xbox.com/en-us/?p=229034",
   "https://news.xbox.com/en-us/?p=229031",
-  "https://www.nintendolife.com/#article-210326"
+  "https://www.nintendolife.com/#article-210326",
+  "Pmupj8zxVztnxKgLfxvCQC",
+  "9yBn5yJ2mxEEVLzSpBhhrG",
+  "bMWHt7GvrTAqVa3Q5FReSB",
+  "5QhQajs2ZrHRK3gfpiJkyd",
+  "GCYQden37SVH6j8AjQivWD",
+  "Gh28rhhdLDxEcTnXtSLAWF",
+  "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
+  "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now",
+  "https://www.pushsquare.com/#article-210258",
+  "https://www.pushsquare.com/#article-210233",
+  "https://www.nintendolife.com/#article-210261",
+  "https://www.nintendolife.com/#article-210260",
+  "https://www.nintendolife.com/#article-210255",
+  "https://news.xbox.com/en-us/?p=228990",
+  "https://www.gematsu.com/?p=1091970"
  ],
  "titles": [
-  "Зомби-шутер возвращается?",
   "Домашний контроль для портативки",
   "Новая порция зомби-апокалипсиса уже на подходе",
   "Дыра в старом движке",
@@ -3021,7 +3020,8 @@
   "Гринд в Warhammer Survivors официально продолжается",
   "Кооперативный кошмар с удочками",
   "Инди-тишина перед бурей The Game Awards",
-  "Майкл Джордан от мира видеоигр"
+  "Майкл Джордан от мира видеоигр",
+  "Disney готовит сюрпризы для The Game Awards"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated",
    "ts": "2026-12-09T20:15:43.578673+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Disney готовит сюрпризы для The Game Awards</b>\n\nВ базе данных EIDR неожиданно всплыло сразу несколько трейлеров неанонсированных игр по франшизам Disney. Похоже, на грядущей церемонии нас ждет пара громких игровых сюрпризов.\n\n#анонс #трейлер\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/TGA-2026-Trailers-Leak-Disney_12-09-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026",
+   "ts": "2026-12-10T05:15:43.129336+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-10T05:01:03.170157+00:00",
  "published": [
-  {
-   "ts": "2026-12-02T05:01:14.882346+00:00",
-   "title": "Железная дисциплина в виртуальном мире",
-   "body": "Один из энтузиастов решил не ждать релиза и устроил полноценную гонку Ironman прямо в мире GTA 6. На преодоление сложнейшей дистанции ушло чуть больше двенадцати часов, хотя сам автор шутит, что в реальности потратил бы "
-  },
   {
    "ts": "2026-12-02T06:30:55.087131+00:00",
    "title": "Две стороны одного преступления",
