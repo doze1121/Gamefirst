@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208298",
-  "https://www.nintendolife.com/#article-208297",
-  "12e58bf0-24c9-4e0e-a53b-dd40f17d13f3",
-  "23f4aad0-7beb-4d39-9e62-e6878ad4ffb0",
-  "https://www.nintendolife.com/#article-208296",
-  "https://www.rockpapershotgun.com/part-idle-game-part-automation-game-moon-sweepers-exploits-the-sickness-in-me-that-adores-both-satisfactory-and-cookie-clicker",
-  "https://www.pushsquare.com/#article-208299",
   "https://www.eurogamer.net/rockstar-union-vote-november",
   "https://www.pushsquare.com/#article-208069",
   "https://www.nintendolife.com/#article-208238",
@@ -2999,10 +2992,16 @@
   "https://www.gematsu.com/?p=1091970",
   "https://www.gematsu.com/?p=1091986",
   "oCZEBMTWUVw82AFjinKun8",
-  "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios"
+  "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+  "njYqSeyviKSL3TAmnidaZR",
+  "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+  "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion",
+  "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
+  "https://www.nintendolife.com/#article-210271",
+  "https://www.nintendolife.com/#article-209958",
+  "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots"
  ],
  "titles": [
-  "Знакомые лица на утечке",
   "Грандиозный финал — это только начало",
   "При",
   "Зомби-возвращение по расписанию",
@@ -3021,7 +3020,8 @@
   "Disney готовит сюрпризы для The Game Awards",
   "Призраки прошлого возвращаются в Microsoft Store",
   "Утечка прямо перед The Game Awards",
-  "Tencent спасает Ubisoft деньгами"
+  "Tencent спасает Ubisoft деньгами",
+  "Microsoft Store снова всё испортил"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
    "ts": "2026-12-10T09:45:38.333895+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Microsoft Store снова всё испортил</b>\n\nРелизный повторный анонс Star Wars KOTOR Remake неожиданно утёк в сеть прямо через магазин Microsoft. Пользователи успели рассмотреть свежие скриншоты и даже найти упоминания трейлера аккурат перед церемонией The Game Awards.\n\n#новости #трейлер\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/kotor_kQM9BLI.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
+   "ts": "2026-12-10T11:15:42.913525+00:00",
    "tries": 0
   }
  ],
