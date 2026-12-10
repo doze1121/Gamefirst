@@ -1,18 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208325",
-  "https://www.eurogamer.net/palworld-switch-2-port-legal-battle-nintendo",
-  "https://www.eurogamer.net/no-mans-sky-forsaken-update-release-ipad-iphone",
-  "https://www.eurogamer.net/dawn-of-war-4-preview-most-generous-rts",
-  "https://www.pushsquare.com/#article-208227",
-  "https://www.nintendolife.com/#article-208141",
-  "https://news.xbox.com/en-us/?p=227649",
-  "https://www.gematsu.com/?p=1086429",
-  "https://www.gematsu.com/?p=1086562",
-  "https://www.gematsu.com/?p=1086486",
-  "https://www.gematsu.com/?p=1086460",
-  "https://www.gematsu.com/?p=1086543",
-  "https://www.gematsu.com/?p=1086455",
   "https://www.gematsu.com/?p=1086434",
   "https://www.gematsu.com/?p=1086537",
   "https://www.gematsu.com/?p=1008135",
@@ -2999,10 +2986,22 @@
   "https://www.pushsquare.com/#article-210379",
   "p8mFhR5FGQGGRetqnXDLuk",
   "https://www.nintendolife.com/#article-210302",
-  "yYuCGT5NuqQHEGAqqKCYQQ"
+  "yYuCGT5NuqQHEGAqqKCYQQ",
+  "uiZXqUcpEhj4EwSa5boESj",
+  "S6VMMQWUpSmYnFZ6smPPwW",
+  "fJ353osimL9tSviPp5N3aV",
+  "6UQeXQhu2VU3YLRxQvDxmX",
+  "G2uj4KaCD6CGK3WyhXS7kh",
+  "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
+  "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
+  "https://www.pushsquare.com/#article-210314",
+  "https://www.pushsquare.com/#article-210276",
+  "https://www.pushsquare.com/#article-210306",
+  "https://www.nintendolife.com/#article-210288",
+  "https://news.xbox.com/en-us/?p=229059",
+  "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem"
  ],
  "titles": [
-  "Капитальный ремонт на Edgefield Road",
   "Секрет фирменного апскейла Switch 2",
   "Игры на ПК — это скучно. Пора играть на рабочем столе",
   "Ледяной апокалипсис в кубическом мире",
@@ -3021,7 +3020,8 @@
   "Microsoft Store снова всё испортил",
   "Технологический прыжок Intel",
   "Четкая картинка без Pro-версии",
-  "Бюджеты игр стали слишком опасными"
+  "Бюджеты игр стали слишком опасными",
+  "Dawn of War 4 наводит порядок в сети"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
    "ts": "2026-12-10T15:45:44.590917+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Dawn of War 4 наводит порядок в сети</b>\n\nДля стратегии вышел первый крупный патч, который заметно ускорил поиск матчей в мультиплеере. Разработчики также избавились от раздражающей задержки ввода, сделав сетевые батареи намного комфортнее.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
+   "ts": "2026-12-10T17:15:46.660051+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-10T17:01:11.223557+00:00",
  "published": [
-  {
-   "ts": "2026-12-02T17:01:14.692980+00:00",
-   "title": "Замена для Steam Next Fest",
-   "body": "Пока Valve отменяет февральский фестиваль «демок» из-за засилья ИИ-мусора и перегрузки заявками, itch.io вовсю спасает положение. Инди-площадка открыла прием заявок на собственный цифровой фестиваль свежих игр и пробнико"
-  },
   {
    "ts": "2026-12-02T18:31:00.483739+00:00",
    "title": "Прогрев кремниевых моторов",
