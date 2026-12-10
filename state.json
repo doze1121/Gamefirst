@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Microsoft Store снова всё испортил</b>\n\nРелизный повторный анонс Star Wars KOTOR Remake неожиданно утёк в сеть прямо через магазин Microsoft. Пользователи успели рассмотреть свежие скриншоты и даже найти упоминания трейлера аккурат перед церемонией The Game Awards.\n\n#новости #трейлер\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/kotor_kQM9BLI.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
-   "ts": "2026-12-10T11:15:42.913525+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Технологический прыжок Intel</b>\n\nВице-президент Intel намекнул, что будущие процессоры Nova Lake получат передовые вычислительные тайлы на базе техпроцесса 18A-P. Ожидается, что новая архитектура обеспечит прирост производительности на 9% при том же энергопотреблении, так что ждать революции осталось недолго.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/DiHFyxWzVTST2CGsgkBepk-2560-80.jpg",
    "link": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-10T14:01:13.878137+00:00",
+ "last_post": "2026-12-10T15:30:57.716229+00:00",
  "published": [
   {
    "ts": "2026-12-02T15:31:03.099967+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-10T14:01:13.878137+00:00",
    "title": "Tencent спасает Ubisoft деньгами",
    "body": "Китайский гигант Tencent вливает в Ubisoft еще почти 500 млн долларов. В обмен компания получает увеличенную долю и голоса в ключевом подразделении Vantage Studios, которое контролирует серии Assassin's Creed, Rainbow Si"
+  },
+  {
+   "ts": "2026-12-10T15:30:57.716229+00:00",
+   "title": "Microsoft Store снова всё испортил",
+   "body": "Релизный повторный анонс Star Wars KOTOR Remake неожиданно утёк в сеть прямо через магазин Microsoft. Пользователи успели рассмотреть свежие скриншоты и даже найти упоминания трейлера аккурат перед церемонией The Game Aw"
   }
  ],
  "last_digest": "2026-W49"
