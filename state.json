@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086613",
   "https://www.gematsu.com/?p=1086582",
   "0d974d01-1aac-447c-a085-0352b1fc2407",
   "https://www.nintendolife.com/#article-208298",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210260",
   "https://www.nintendolife.com/#article-210255",
   "https://news.xbox.com/en-us/?p=228990",
-  "https://www.gematsu.com/?p=1091970"
+  "https://www.gematsu.com/?p=1091970",
+  "https://www.gematsu.com/?p=1091986"
  ],
  "titles": [
-  "Домашний контроль для портативки",
   "Новая порция зомби-апокалипсиса уже на подходе",
   "Дыра в старом движке",
   "Знакомые лица на утечке",
@@ -3021,7 +3020,8 @@
   "Кооперативный кошмар с удочками",
   "Инди-тишина перед бурей The Game Awards",
   "Майкл Джордан от мира видеоигр",
-  "Disney готовит сюрпризы для The Game Awards"
+  "Disney готовит сюрпризы для The Game Awards",
+  "Призраки прошлого возвращаются в Microsoft Store"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/TGA-2026-Trailers-Leak-Disney_12-09-26.jpg",
    "link": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026",
    "ts": "2026-12-10T05:15:43.129336+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Призраки прошлого возвращаются в Microsoft Store</b>\n\nВ сети неожиданно всплыла страница многострадального ремейка Star Wars: Knights of the Old Republic. Похоже, проект жив: игроков встретили свежие скриншоты и полноценный трейлер долгожданного возвращения культовой RPG.\n\n#трейлер #анонс\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/KOTOR-Remake-Leak_12-10-26_002.jpg",
+   "link": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots",
+   "ts": "2026-12-10T06:45:40.270211+00:00",
    "tries": 0
   }
  ],
