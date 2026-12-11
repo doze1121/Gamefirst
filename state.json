@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/it-sounds-like-you-shouldnt-expect-destiny-2s-campaign-unvaulting-to-be-ready-until-2028-as-bungie-tease-their-plans-for-the-future-of-the-series",
-  "https://www.eurogamer.net/alien-isolation-2-commit-physical-edition",
-  "mAVV7ZijAhQbamyx5BGmWF",
-  "https://www.eurogamer.net/epic-genai-fortnite-unreal-engine-6-no-longer-writing-code",
-  "https://www.pushsquare.com/#article-208288",
   "https://www.pushsquare.com/#article-208351",
   "ieYgCBCYX3wzXPUUtx9bQe",
   "https://www.rockpapershotgun.com/we-didnt-want-the-brooding-hero-out-for-revenge-how-quiet-lulls-and-a-bird-sketching-lead-make-control-resonant-a-more-introspective-kind-of-action-game",
@@ -2999,10 +2994,14 @@
   "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
   "https://www.rockpapershotgun.com/esoteric-ebb-made-it-a-parade-of-cool-crpgs-this-year-with-fantasy-funkiness-dangerous-dice-rolls-and-at-least-one-shouty-skull",
   "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge",
-  "jdVWw9evnQ4E6GEG67fbYE"
+  "jdVWw9evnQ4E6GEG67fbYE",
+  "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
+  "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+  "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
+  "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
+  "https://www.pushsquare.com/#article-210478"
  ],
  "titles": [
-  "Кооперативный кошмар с удочками",
   "Инди-тишина перед бурей The Game Awards",
   "Майкл Джордан от мира видеоигр",
   "Disney готовит сюрпризы для The Game Awards",
@@ -3021,7 +3020,8 @@
   "Триумф одиночных историй",
   "Зацениваем Switch 2 для избранных",
   "Сюрприз, которого никто не ждал",
-  "Уголек токсичным игрокам"
+  "Уголек токсичным игрокам",
+  "Красота запредельного мира"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
    "ts": "2026-12-11T12:45:42.467830+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Красота запредельного мира</b>\n\nSanta Monica Studio показала новые кадры God of War Laufey, демонстрирующие способности Фэй и ее противников в загробном мире Everywhen. Художники первой стороны отдали предпочтение еще более фантастическому и сказочному стилю, чем в приключениях Кратоса.\n\n#PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/c12101470293c/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/god-of-war-laufey-is-pushing-ps5-hard-in-6-magical-new-screenshots",
+   "ts": "2026-12-11T14:15:41.029164+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-11T14:01:07.509684+00:00",
  "published": [
-  {
-   "ts": "2026-12-03T14:01:14.793666+00:00",
-   "title": "Парный размах вместо тройного",
-   "body": "Изначально GTA 6 должна была продолжить формулу GTA 5 с тремя главными героями. Однако в процессе разработки в Rockstar случился тот самый переломный момент, который подарил нам историю любви Джейсона и Люсии."
-  },
   {
    "ts": "2026-12-03T15:31:00.719042+00:00",
    "title": "Защита от взлома не дремлет",
