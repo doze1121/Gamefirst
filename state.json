@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Зацениваем Switch 2 для избранных</b>\n\nNintendo и FromSoftware выкатывают тяжелую артилле\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-   "ts": "2026-12-11T09:45:42.397167+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Сюрприз, которого никто не ждал</b>\n\nНа The Game Awards неожиданно показали короткий тизер Persona 6, впервые продемонстрировав нового главного героя. Сам ролик оказался совсем крошечным, но атмосферное шоу в честь 30-летия серии полностью искупило этот недостаток.\n\n#анонс #трейлер\n\n🎮 Первый игровой",
    "image": "https://images.nintendolife.com/f3d74721b603a/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-11T12:31:00.235807+00:00",
+ "last_post": "2026-12-11T14:01:07.509684+00:00",
  "published": [
   {
    "ts": "2026-12-03T14:01:14.793666+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-11T12:31:00.235807+00:00",
    "title": "Триумф одиночных историй",
    "body": "Grand Theft Auto 6 ожидаемо забрала звание «Игры года» на The Game Awards 2026. Соруководитель Rockstar Роб Нельсон после победы заявил, что геймеры по-прежнему жаждут качественных сюжетных приключений без навязанного му"
+  },
+  {
+   "ts": "2026-12-11T14:01:07.509684+00:00",
+   "title": "Зацениваем Switch 2 для избранных",
+   "body": "Nintendo и FromSoftware выкатывают тяжелую артилле"
   }
  ],
  "last_digest": "2026-W49"
