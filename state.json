@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/mouthwashing-is-getting-a-feature-film-adaptation-from-sony-and-i-need-all-of-you-to-be-normal-about-it-whenever-it-comes-out",
-  "https://news.xbox.com/en-us/?p=227774",
-  "584c2076-4255-4182-bc5c-7f66baeaf6b8",
   "https://www.gematsu.com/?p=1086625",
   "https://www.gematsu.com/?p=1086585",
   "https://www.nintendolife.com/#article-208295",
@@ -2999,10 +2996,12 @@
   "https://www.pushsquare.com/#article-210486",
   "https://www.rockpapershotgun.com/for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-reinstated-nvidia-boss-the-very-much-not-endangered-jensen-huang",
   "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
-  "https://www.pushsquare.com/#article-210492"
+  "https://www.pushsquare.com/#article-210492",
+  "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
+  "https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates",
+  "https://www.pushsquare.com/#article-210482"
  ],
  "titles": [
-  "Disney готовит сюрпризы для The Game Awards",
   "Призраки прошлого возвращаются в Microsoft Store",
   "Утечка прямо перед The Game Awards",
   "Tencent спасает Ubisoft деньгами",
@@ -3021,7 +3020,8 @@
   "Уголек токсичным игрокам",
   "Красота запредельного мира",
   "Харли Квинн зовет на арену",
-  "Ждать ремастера придется еще долго"
+  "Ждать ремастера придется еще долго",
+  "Какой анонс для PS5 на TGA 2026 стал лучшим?"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-schedules-next-info-drop-for-april",
    "ts": "2026-12-11T17:09:02.549621+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Какой анонс для PS5 на TGA 2026 стал лучшим?</b>\n\nШоу от Geoff Keighley уже отгремело, и геймеры со всего мира активно обсуждают показанные новинки. Большинству зрителей трансляция зашла, так что поводов для споров предостаточно. Самое время выбрать фаворита.\n\n#анонс #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/2be75296e8466/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
+   "ts": "2026-12-11T18:45:38.145541+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-11T18:30:56.022145+00:00",
  "published": [
-  {
-   "ts": "2026-12-03T18:30:57.768125+00:00",
-   "title": "Охота на блогеров отменяется",
-   "body": "Разработчики Build a Rocket Boy тихо вырезали из MindsEye скандальное задание Blacklisted. По сюжету игрокам нужно было преследовать инфлюенсера, но в реальности студия использовала этот образ для оправдания собственных "
-  },
   {
    "ts": "2026-12-03T20:01:06.511306+00:00",
    "title": "Охота на ведьм срывается в судах",
