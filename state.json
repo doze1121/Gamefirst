@@ -1,7 +1,5 @@
 {
  "ids": [
-  "zptXqDkQtbF5FRhLjKv36L",
-  "https://www.eurogamer.net/cyberpunk-2077-multiplayer-quests-cd-projekt-red",
   "https://www.rockpapershotgun.com/cyberpunk-trading-sim-probably-stolen-is-about-running-a-kiosk-in-a-space-station-full-of-gangs-megacorps-and-secret-rogue-cyborgs",
   "https://www.gematsu.com/?p=1086511",
   "https://www.pushsquare.com/#article-208270",
@@ -2999,10 +2997,11 @@
   "https://www.nintendolife.com/#article-210407",
   "https://www.eurogamer.net/gta-6-online-summer-2027",
   "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
-  "https://www.pushsquare.com/#article-210148"
+  "https://www.pushsquare.com/#article-210148",
+  "o4ZNa5ywVi3vwyDCWmUZAh",
+  "P4XER5Rs5BZjJhuckUXRNm"
  ],
  "titles": [
-  "Эпоха дисков для PlayStation подходит к концу?",
   "Роман с ветряной мельницей отменяется",
   "Суд против Steam наконец-то начнется",
   "Строим парки по-новому",
@@ -3021,7 +3020,8 @@
   "Dawn of War 4 наводит порядок в сети",
   "Точное время старта Path of Exile 2",
   "Внезапное возвращение в Rapture",
-  "Все анонсы с TGA 2026 в одном месте"
+  "Все анонсы с TGA 2026 в одном месте",
+  "Память легендарной RPG-студии"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/97666b6d44042/1280x720.jpg",
    "link": "https://www.pushsquare.com/features/round-up-what-was-announced-at-the-game-awards-2026",
    "ts": "2026-12-11T05:15:46.385868+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Память легендарной RPG-студии</b>\n\nНа The Game Awards создатель Cyberpunk 2046 Конрад Томашкевич и экс-глава BioWare Кейси Хадсон трогательно почтили наследие культовых разработчиков, закрытых EA ранее в этом году. Игровой мир до сих пор помнит их великие творения, задавшие планку для всего жанра.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/ipwdLyc3sdMxnVV98pEAKc-2560-80.jpg",
+   "link": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
+   "ts": "2026-12-11T06:45:51.754481+00:00",
    "tries": 0
   }
  ],
