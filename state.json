@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/cyberpunk-trading-sim-probably-stolen-is-about-running-a-kiosk-in-a-space-station-full-of-gangs-megacorps-and-secret-rogue-cyborgs",
   "https://www.gematsu.com/?p=1086511",
   "https://www.pushsquare.com/#article-208270",
   "https://www.pushsquare.com/#article-208244",
@@ -2999,10 +2998,10 @@
   "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
   "https://www.pushsquare.com/#article-210148",
   "o4ZNa5ywVi3vwyDCWmUZAh",
-  "P4XER5Rs5BZjJhuckUXRNm"
+  "P4XER5Rs5BZjJhuckUXRNm",
+  "f0be4a36-76d7-4a29-8c95-3b50ab9bfdd3"
  ],
  "titles": [
-  "Роман с ветряной мельницей отменяется",
   "Суд против Steam наконец-то начнется",
   "Строим парки по-новому",
   "Гринд в Warhammer Survivors официально продолжается",
@@ -3021,7 +3020,8 @@
   "Точное время старта Path of Exile 2",
   "Внезапное возвращение в Rapture",
   "Все анонсы с TGA 2026 в одном месте",
-  "Память легендарной RPG-студии"
+  "Память легендарной RPG-студии",
+  "Триумф одиночных историй"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
    "ts": "2026-12-11T06:45:51.754481+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Триумф одиночных историй</b>\n\nGrand Theft Auto 6 ожидаемо забрала звание «Игры года» на The Game Awards 2026. Соруководитель Rockstar Роб Нельсон после победы заявил, что геймеры по-прежнему жаждут качественных сюжетных приключений без навязанного мультиплеера.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg",
+   "link": "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+   "ts": "2026-12-11T08:15:48.778847+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-11T08:01:05.888013+00:00",
  "published": [
-  {
-   "ts": "2026-12-03T08:01:14.938079+00:00",
-   "title": "Чума возвращается в раннем доступе",
-   "body": "Undead Labs назвали дату выхода State of Decay 3 в Xbox PC Game Preview. Зомби-песочница отправится покорять ранний доступ 2 марта 2027 года, предлагая игрокам вновь заняться выживанием и строительством общины в суровых "
-  },
   {
    "ts": "2026-12-03T09:30:57.040435+00:00",
    "title": "Питомцы на экранах смартфонов",
