@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/phantom-blade-zero-kicks-off-its-launch-with-a-day-one-patch-that-offers-improvements-to-ray-tracing-and-some-bug-fixes-to-boot",
-  "WYVRVR43bS8UTFzNmuisJA",
-  "https://www.pushsquare.com/#article-208329",
   "https://www.rockpapershotgun.com/mouthwashing-is-getting-a-feature-film-adaptation-from-sony-and-i-need-all-of-you-to-be-normal-about-it-whenever-it-comes-out",
   "https://news.xbox.com/en-us/?p=227774",
   "584c2076-4255-4182-bc5c-7f66baeaf6b8",
@@ -2999,10 +2996,12 @@
   "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
   "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
   "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
-  "https://www.pushsquare.com/#article-210486"
+  "https://www.pushsquare.com/#article-210486",
+  "https://www.rockpapershotgun.com/for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-reinstated-nvidia-boss-the-very-much-not-endangered-jensen-huang",
+  "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
+  "https://www.pushsquare.com/#article-210492"
  ],
  "titles": [
-  "Майкл Джордан от мира видеоигр",
   "Disney готовит сюрпризы для The Game Awards",
   "Призраки прошлого возвращаются в Microsoft Store",
   "Утечка прямо перед The Game Awards",
@@ -3021,7 +3020,8 @@
   "Сюрприз, которого никто не ждал",
   "Уголек токсичным игрокам",
   "Красота запредельного мира",
-  "Харли Квинн зовет на арену"
+  "Харли Квинн зовет на арену",
+  "Ждать ремастера придется еще долго"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5",
    "ts": "2026-12-11T15:45:40.171490+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Ждать ремастера придется еще долго</b>\n\nActivision неожиданно подтвердила разработку The Simpsons: Hit & Run Remaster для PS5, но фанатам запаситесь терпением. Следующую порцию подробностей о культовой игре нам раскроют только 19 апреля 2027 года в День Симпсонов.\n\n#анонс #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/416ccd49cbb41/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-schedules-next-info-drop-for-april",
+   "ts": "2026-12-11T17:09:02.549621+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-11T17:01:04.899370+00:00",
  "published": [
-  {
-   "ts": "2026-12-03T17:01:29.847528+00:00",
-   "title": "Ушли от Xbox к зомби-хиту",
-   "body": "Студия Undead Labs рассталась с Microsoft и нашла нового издателя в лице Secret Mode. Теперь долгострой State of Decay 3 планируют выпустить в ранний доступ Steam 2 марта 2027 года."
-  },
   {
    "ts": "2026-12-03T18:30:57.768125+00:00",
    "title": "Охота на блогеров отменяется",
