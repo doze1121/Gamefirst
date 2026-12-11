@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208286",
-  "https://news.xbox.com/en-us/?p=227615",
-  "https://www.pushsquare.com/#article-208145",
-  "https://www.pushsquare.com/#article-208285",
   "https://www.rockpapershotgun.com/it-sounds-like-you-shouldnt-expect-destiny-2s-campaign-unvaulting-to-be-ready-until-2028-as-bungie-tease-their-plans-for-the-future-of-the-series",
   "https://www.eurogamer.net/alien-isolation-2-commit-physical-edition",
   "mAVV7ZijAhQbamyx5BGmWF",
@@ -2999,10 +2995,13 @@
   "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
   "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
   "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
-  "https://www.nintendolife.com/#article-210461"
+  "https://www.nintendolife.com/#article-210461",
+  "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
+  "https://www.rockpapershotgun.com/esoteric-ebb-made-it-a-parade-of-cool-crpgs-this-year-with-fantasy-funkiness-dangerous-dice-rolls-and-at-least-one-shouty-skull",
+  "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge",
+  "jdVWw9evnQ4E6GEG67fbYE"
  ],
  "titles": [
-  "Гринд в Warhammer Survivors официально продолжается",
   "Кооперативный кошмар с удочками",
   "Инди-тишина перед бурей The Game Awards",
   "Майкл Джордан от мира видеоигр",
@@ -3021,7 +3020,8 @@
   "Память легендарной RPG-студии",
   "Триумф одиночных историй",
   "Зацениваем Switch 2 для избранных",
-  "Сюрприз, которого никто не ждал"
+  "Сюрприз, которого никто не ждал",
+  "Уголек токсичным игрокам"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser",
    "ts": "2026-12-11T11:15:40.273916+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Уголек токсичным игрокам</b>\n\nValve решили\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ-1920-80.png",
+   "link": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
+   "ts": "2026-12-11T12:45:42.467830+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-11T12:31:00.235807+00:00",
  "published": [
-  {
-   "ts": "2026-12-03T12:31:08.647729+00:00",
-   "title": "Новый полет откладывается",
-   "body": "Релиз вертикального скролл-шутера Zaleste от издательства Compile Heart и разработчиков из M2 сместился на более поздний срок. Поклонникам жанра придется запастись терпением, ведь теперь выход игры в Японии намечен тольк"
-  },
   {
    "ts": "2026-12-03T14:01:14.793666+00:00",
    "title": "Парный размах вместо тройного",
