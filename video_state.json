@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-17 12:00",
   "2026-11-17 19:00",
   "вручную 2026-11-17 19:20",
   "вручную 2026-11-17 19:24",
@@ -59,7 +58,8 @@
   "2026-12-09 12:00",
   "2026-12-09 19:00",
   "2026-12-10 12:00",
-  "2026-12-10 19:00"
+  "2026-12-10 19:00",
+  "2026-12-11 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -162,15 +162,10 @@
   "https://www.nintendolife.com/#article-210099",
   "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
   "https://www.pushsquare.com/#article-210330",
-  "https://www.pushsquare.com/#article-210349"
+  "https://www.pushsquare.com/#article-210349",
+  "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision"
  ],
  "topics": [
-  {
-   "ts": "2026-11-22T16:01:35.162672+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Бан за фото в GTA 6!",
-   "src": "GTA 6 player gets 30-day PSN ban for sharing in-game nudist photo with a friend"
-  },
   {
    "ts": "2026-11-23T09:01:36.753527+00:00",
    "game": "The Binding of Isaac: Rebirth",
@@ -404,6 +399,12 @@
    "game": "Star Wars: Knights of the Old Republic Remake",
    "title": "KOTOR Remake вышел из тени!",
    "src": "Star Wars: Knights of the Old Republic Remake Trailer Leaks Multiplatform Launch"
+  },
+  {
+   "ts": "2026-12-11T09:01:43.347510+00:00",
+   "game": "The Simpsons: Hit & Run",
+   "title": "Hit & Run Remaster анонсирован!",
+   "src": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio"
   }
  ]
 }
