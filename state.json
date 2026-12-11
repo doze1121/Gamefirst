@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208270",
-  "https://www.pushsquare.com/#article-208244",
-  "https://www.nintendolife.com/#article-207708",
   "https://www.nintendolife.com/#article-208286",
   "https://news.xbox.com/en-us/?p=227615",
   "https://www.pushsquare.com/#article-208145",
@@ -2999,10 +2996,12 @@
   "o4ZNa5ywVi3vwyDCWmUZAh",
   "P4XER5Rs5BZjJhuckUXRNm",
   "f0be4a36-76d7-4a29-8c95-3b50ab9bfdd3",
-  "https://www.eurogamer.net/duskbloods-limited-edition-switch-2"
+  "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+  "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
+  "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
+  "https://www.nintendolife.com/#article-210461"
  ],
  "titles": [
-  "Строим парки по-новому",
   "Гринд в Warhammer Survivors официально продолжается",
   "Кооперативный кошмар с удочками",
   "Инди-тишина перед бурей The Game Awards",
@@ -3021,7 +3020,8 @@
   "Все анонсы с TGA 2026 в одном месте",
   "Память легендарной RPG-студии",
   "Триумф одиночных историй",
-  "Зацениваем Switch 2 для избранных"
+  "Зацениваем Switch 2 для избранных",
+  "Сюрприз, которого никто не ждал"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
    "ts": "2026-12-11T09:45:42.397167+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Сюрприз, которого никто не ждал</b>\n\nНа The Game Awards неожиданно показали короткий тизер Persona 6, впервые продемонстрировав нового главного героя. Сам ролик оказался совсем крошечным, но атмосферное шоу в честь 30-летия серии полностью искупило этот недостаток.\n\n#анонс #трейлер\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/f3d74721b603a/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser",
+   "ts": "2026-12-11T11:15:40.273916+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-11T11:01:08.794717+00:00",
  "published": [
-  {
-   "ts": "2026-12-03T11:01:21.950016+00:00",
-   "title": "Призрак западного релиза",
-   "body": "Бывший сотрудник Level-5 Abby Мэтт Матоба приоткрыл завесу тайны над отменой локализации Yo-kai Watch 4 на Западе. По его словам, игра действительно планировалась к выходу за пределами Японии, но судьба проекта была пред"
-  },
   {
    "ts": "2026-12-03T12:31:08.647729+00:00",
    "title": "Новый полет откладывается",
