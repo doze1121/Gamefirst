@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Уголек токсичным игрокам</b>\n\nValve решили\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ-1920-80.png",
-   "link": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
-   "ts": "2026-12-11T12:45:42.467830+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Красота запредельного мира</b>\n\nSanta Monica Studio показала новые кадры God of War Laufey, демонстрирующие способности Фэй и ее противников в загробном мире Everywhen. Художники первой стороны отдали предпочтение еще более фантастическому и сказочному стилю, чем в приключениях Кратоса.\n\n#PlayStation\n\n🎮 Первый игровой",
    "image": "https://images.pushsquare.com/c12101470293c/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/god-of-war-laufey-is-pushing-ps5-hard-in-6-magical-new-screenshots",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-11T15:30:57.261761+00:00",
+ "last_post": "2026-12-11T17:01:04.899370+00:00",
  "published": [
   {
    "ts": "2026-12-03T17:01:29.847528+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-11T15:30:57.261761+00:00",
    "title": "Сюрприз, которого никто не ждал",
    "body": "На The Game Awards неожиданно показали короткий тизер Persona 6, впервые продемонстрировав нового главного героя. Сам ролик оказался совсем крошечным, но атмосферное шоу в честь 30-летия серии полностью искупило этот нед"
+  },
+  {
+   "ts": "2026-12-11T17:01:04.899370+00:00",
+   "title": "Уголек токсичным игрокам",
+   "body": "Valve решили"
   }
  ],
  "last_digest": "2026-W49"
