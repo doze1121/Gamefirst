@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208351",
-  "ieYgCBCYX3wzXPUUtx9bQe",
-  "https://www.rockpapershotgun.com/we-didnt-want-the-brooding-hero-out-for-revenge-how-quiet-lulls-and-a-bird-sketching-lead-make-control-resonant-a-more-introspective-kind-of-action-game",
-  "https://www.gematsu.com/?p=1086327",
   "https://www.rockpapershotgun.com/phantom-blade-zero-kicks-off-its-launch-with-a-day-one-patch-that-offers-improvements-to-ray-tracing-and-some-bug-fixes-to-boot",
   "WYVRVR43bS8UTFzNmuisJA",
   "https://www.pushsquare.com/#article-208329",
@@ -2999,10 +2995,13 @@
   "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
   "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
   "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
-  "https://www.pushsquare.com/#article-210478"
+  "https://www.pushsquare.com/#article-210478",
+  "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+  "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
+  "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
+  "https://www.pushsquare.com/#article-210486"
  ],
  "titles": [
-  "Инди-тишина перед бурей The Game Awards",
   "Майкл Джордан от мира видеоигр",
   "Disney готовит сюрпризы для The Game Awards",
   "Призраки прошлого возвращаются в Microsoft Store",
@@ -3021,7 +3020,8 @@
   "Зацениваем Switch 2 для избранных",
   "Сюрприз, которого никто не ждал",
   "Уголек токсичным игрокам",
-  "Красота запредельного мира"
+  "Красота запредельного мира",
+  "Харли Квинн зовет на арену"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/news/2026/12/god-of-war-laufey-is-pushing-ps5-hard-in-6-magical-new-screenshots",
    "ts": "2026-12-11T14:15:41.029164+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Харли Квинн зовет на арену</b>\n\nNetherRealm раскрыла детали грядущего файтинга Injustice 3. За предзаказ любого издания игры на PS5 поклонники получат в подарок саму Харли Квинн и ранний доступ к бета-тестированию. Релиз проекта намечен на 27 апреля.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/b5f1e1c878e72/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5",
+   "ts": "2026-12-11T15:45:40.171490+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-11T15:30:57.261761+00:00",
  "published": [
-  {
-   "ts": "2026-12-03T15:31:00.719042+00:00",
-   "title": "Защита от взлома не дремлет",
-   "body": "Sony выпустила очередное системное обновление для PS5 весом более гигабайта. Традиционно в описании прописаны лишь стандартные улучшения производительности и стабильности, но за ними кроется очередная попытка закрыть уяз"
-  },
   {
    "ts": "2026-12-03T17:01:29.847528+00:00",
    "title": "Ушли от Xbox к зомби-хиту",
