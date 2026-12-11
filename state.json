@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086511",
   "https://www.pushsquare.com/#article-208270",
   "https://www.pushsquare.com/#article-208244",
   "https://www.nintendolife.com/#article-207708",
@@ -2999,10 +2998,10 @@
   "https://www.pushsquare.com/#article-210148",
   "o4ZNa5ywVi3vwyDCWmUZAh",
   "P4XER5Rs5BZjJhuckUXRNm",
-  "f0be4a36-76d7-4a29-8c95-3b50ab9bfdd3"
+  "f0be4a36-76d7-4a29-8c95-3b50ab9bfdd3",
+  "https://www.eurogamer.net/duskbloods-limited-edition-switch-2"
  ],
  "titles": [
-  "Суд против Steam наконец-то начнется",
   "Строим парки по-новому",
   "Гринд в Warhammer Survivors официально продолжается",
   "Кооперативный кошмар с удочками",
@@ -3021,7 +3020,8 @@
   "Внезапное возвращение в Rapture",
   "Все анонсы с TGA 2026 в одном месте",
   "Память легендарной RPG-студии",
-  "Триумф одиночных историй"
+  "Триумф одиночных историй",
+  "Зацениваем Switch 2 для избранных"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
    "ts": "2026-12-11T08:15:48.778847+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Зацениваем Switch 2 для избранных</b>\n\nNintendo и FromSoftware выкатывают тяжелую артилле\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+   "ts": "2026-12-11T09:45:42.397167+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-11T09:30:56.076772+00:00",
  "published": [
-  {
-   "ts": "2026-12-03T09:30:57.040435+00:00",
-   "title": "Питомцы на экранах смартфонов",
-   "body": "Мобильная забава Pictonico! от Nintendo получила крупное обновление. В игре появился третий набор мини-игр, а свежее обновление добавило поддержку лиц домашних животных и новые стикеры для творчества."
-  },
   {
    "ts": "2026-12-03T11:01:21.950016+00:00",
    "title": "Призрак западного релиза",
