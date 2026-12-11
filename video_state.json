@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-17 19:00",
   "вручную 2026-11-17 19:20",
   "вручную 2026-11-17 19:24",
   "вручную 2026-11-17 19:27",
@@ -59,7 +58,8 @@
   "2026-12-09 19:00",
   "2026-12-10 12:00",
   "2026-12-10 19:00",
-  "2026-12-11 12:00"
+  "2026-12-11 12:00",
+  "2026-12-11 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -163,15 +163,10 @@
   "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
   "https://www.pushsquare.com/#article-210330",
   "https://www.pushsquare.com/#article-210349",
-  "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision"
+  "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+  "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners"
  ],
  "topics": [
-  {
-   "ts": "2026-11-23T09:01:36.753527+00:00",
-   "game": "The Binding of Isaac: Rebirth",
-   "title": "Скандал с ИИ в Binding of Isaac!",
-   "src": "Binding of Isaac DLC adds AI music in GTA 6-parodying update despite not having an AI disclosure, Steam reviews drop to Overwhelmingly Negative, music gets pulled"
-  },
   {
    "ts": "2026-11-23T16:02:21.251938+00:00",
    "game": "",
@@ -405,6 +400,12 @@
    "game": "The Simpsons: Hit & Run",
    "title": "Hit & Run Remaster анонсирован!",
    "src": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio"
+  },
+  {
+   "ts": "2026-12-11T16:06:23.102079+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 ТРИУМФАТОР THE GAME AWARDS!",
+   "src": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet"
   }
  ]
 }
