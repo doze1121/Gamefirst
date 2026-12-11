@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1086625",
-  "https://www.gematsu.com/?p=1086585",
   "https://www.nintendolife.com/#article-208295",
   "FFsgnDeG3YvaaTZPa87Pia",
   "J8EguWYDuGP8AQkUbnPiSW",
@@ -2999,10 +2997,11 @@
   "https://www.pushsquare.com/#article-210492",
   "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
   "https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates",
-  "https://www.pushsquare.com/#article-210482"
+  "https://www.pushsquare.com/#article-210482",
+  "https://www.rockpapershotgun.com/the-original-three-bioshock-games-have-received-a-suspiciously-timed-update-that-adds-in-new-bits-of-collectible-lore-and-quality-of-life-improvements",
+  "CcJ5gXY3m8Ra4mKGypszqh"
  ],
  "titles": [
-  "Призраки прошлого возвращаются в Microsoft Store",
   "Утечка прямо перед The Game Awards",
   "Tencent спасает Ubisoft деньгами",
   "Microsoft Store снова всё испортил",
@@ -3021,7 +3020,8 @@
   "Красота запредельного мира",
   "Харли Квинн зовет на арену",
   "Ждать ремастера придется еще долго",
-  "Какой анонс для PS5 на TGA 2026 стал лучшим?"
+  "Какой анонс для PS5 на TGA 2026 стал лучшим?",
+  "Игры дешевле чашки кофе"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/2be75296e8466/1280x720.jpg",
    "link": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
    "ts": "2026-12-11T18:45:38.145541+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Игры дешевле чашки кофе</b>\n\nВ магазине GOG стартовала масштабная зимняя распродажа, где сотни проектов отдают буквально за бесценок. Поклонники классики и независимых релизов могут пополнить свои цифровые полки более чем шестьюстами играми, каждая из которых обойдется дешевле двух долларов.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/5ksqqteshZoFah4KsLm8Vo-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+   "ts": "2026-12-11T20:15:52.193727+00:00",
    "tries": 0
   }
  ],
