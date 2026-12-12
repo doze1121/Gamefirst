@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208330",
   "https://www.nintendolife.com/#article-208294",
   "https://news.xbox.com/en-us/?p=227688",
   "jyvPfAjDsyBGBYsiRe9FaX",
@@ -2999,10 +2998,10 @@
   "https://news.xbox.com/en-us/?p=229217",
   "https://news.xbox.com/en-us/?p=229191",
   "https://news.xbox.com/en-us/?p=229243",
-  "https://www.nintendolife.com/#article-210413"
+  "https://www.nintendolife.com/#article-210413",
+  "https://www.nintendolife.com/#article-210520"
  ],
  "titles": [
-  "Tencent спасает Ubisoft деньгами",
   "Microsoft Store снова всё испортил",
   "Технологический прыжок Intel",
   "Четкая картинка без Pro-версии",
@@ -3021,7 +3020,8 @@
   "Ждать ремастера придется еще долго",
   "Какой анонс для PS5 на TGA 2026 стал лучшим?",
   "Игры дешевле чашки кофе",
-  "Агент 007 держит темп и считает миллионы"
+  "Агент 007 держит темп и считает миллионы",
+  "Ремейк KOTOR останется вне канона"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
    "ts": "2026-12-12T05:15:36.322187+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Ремейк KOTOR останется вне канона</b>\n\nСоздатели ремейка STAR WARS: Knights of the Old Republic подтвердили, что игра по-прежнему будет относиться к категории Legends, а не к актуальному канону франшизы. Тем не менее, авторы планируют бережно перенести классическую историю на современные платформы, включая Switch 2, сделав её «правдоподобным мифом».\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/c264a6171da95/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story",
+   "ts": "2026-12-12T06:45:43.356162+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-12T06:30:52.181021+00:00",
  "published": [
-  {
-   "ts": "2026-12-04T06:30:54.091054+00:00",
-   "title": "Halo уходит к Activision",
-   "body": "Microsoft устроила масштабную перестройку внутри Xbox: серия Halo передана Activision, а прежняя команда фактически распущена. Разрабатывать следующую часть франшизы теперь будет новосозданная студия из ветеранов индустр"
-  },
   {
    "ts": "2026-12-04T08:01:11.533098+00:00",
    "title": "Трактирщик вместо дракона",
