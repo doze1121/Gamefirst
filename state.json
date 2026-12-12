@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208348",
-  "https://www.pushsquare.com/#article-208360",
-  "oBjinhifCtWhfiUHqJEpJi",
-  "38J3bQGevA2YL33PxPRBQ6",
-  "https://www.rockpapershotgun.com/after-the-rough-start-that-was-last-years-entry-football-manager-27-is-looking-to-bring-you-in-with-a-few-free-days-of-play-before-the-games-even-out",
-  "https://www.eurogamer.net/shovel-knight-3d-mina-financial-stability",
-  "omiD79yMrrRqw7Ao5YKhhm",
   "7zpJRsuShhUfGpqqzzGqSJ",
   "gQASqMQVbQAGgWk7BAc2rQ",
   "https://www.rockpapershotgun.com/warframes-fantasy-pilled-sister-soulframe-finally-goes-open-to-all-this-november-though-digital-extremes-are-nervous-about-certain-changes",
@@ -2999,10 +2992,16 @@
   "https://www.nintendolife.com/#article-210472",
   "https://www.nintendolife.com/#article-210470",
   "https://www.nintendolife.com/#article-210469",
-  "xWjNvVwKW3aLnZYy7j9PWB"
+  "xWjNvVwKW3aLnZYy7j9PWB",
+  "5Pzto2SHba5ErofgdM3b8C",
+  "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+  "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
+  "https://www.pushsquare.com/#article-210479",
+  "https://www.pushsquare.com/#article-210485",
+  "https://news.xbox.com/en-us/?p=229174",
+  "z7VphUTYGiFABmjMRcCHMA"
  ],
  "titles": [
-  "Точное время старта Path of Exile 2",
   "Внезапное возвращение в Rapture",
   "Все анонсы с TGA 2026 в одном месте",
   "Память легендарной RPG-студии",
@@ -3021,7 +3020,8 @@
   "Утечка подтверди",
   "Планы на выходные",
   "Блогер попался на кликбейте",
-  "Секреты от создателя BioShock"
+  "Секреты от создателя BioShock",
+  "Реки сами накажут за браконьерство"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
    "ts": "2026-12-12T14:15:38.979403+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Реки сами накажут за браконьерство</b>\n\nАвторы крутых британских рогаликов решили сделать свою версию Stardew Valley под названием Mandrake. Главная фишка необычного симулятора деревенской жизни в том, что местная природа и реки будут бурно возмущаться, если вы решите заняться переловом рыбы.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-2204-80.jpg",
+   "link": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
+   "ts": "2026-12-12T15:45:40.140152+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-12T15:30:52.063267+00:00",
  "published": [
-  {
-   "ts": "2026-12-04T15:30:56.622454+00:00",
-   "title": "Тихий час для разработчиков Resident Evil Requiem",
-   "body": "Кажется, фанатам ужастиков пока не о чем беспокоиться. Продюсер серии заверил, что создание таинственного DLC для Resident Evil Requiem идет по плану и без заминок."
-  },
   {
    "ts": "2026-12-04T17:15:46.076209+00:00",
    "title": "В",
