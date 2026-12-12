@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://news.xbox.com/en-us/?p=227688",
-  "jyvPfAjDsyBGBYsiRe9FaX",
-  "ZmPrnHUexjJbgUiLioapPV",
-  "https://www.eurogamer.net/bioware-co-founder-greg-zeschuk-closure-interview",
-  "https://www.gematsu.com/?p=1086144",
-  "https://www.nintendolife.com/#article-208334",
-  "https://www.pushsquare.com/#article-208404",
   "RVPN57SfVPBfjxAhi6tyVN",
   "MauvyX59RAVS3pseGVQ7TQ",
   "https://www.eurogamer.net/mario-kart-world-dataminer-spiny",
@@ -2999,10 +2992,16 @@
   "https://news.xbox.com/en-us/?p=229243",
   "https://www.nintendolife.com/#article-210413",
   "https://www.nintendolife.com/#article-210520",
-  "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch"
+  "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+  "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
+  "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+  "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+  "https://www.nintendolife.com/#article-210456",
+  "https://www.nintendolife.com/#article-210180",
+  "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
+  "https://www.nintendolife.com/#article-210521"
  ],
  "titles": [
-  "Технологический прыжок Intel",
   "Четкая картинка без Pro-версии",
   "Бюджеты игр стали слишком опасными",
   "Dawn of War 4 наводит порядок в сети",
@@ -3021,7 +3020,8 @@
   "Игры дешевле чашки кофе",
   "Агент 007 держит темп и считает миллионы",
   "Ремейк KOTOR останется вне канона",
-  "Во что залипает редакция Eurogamer"
+  "Во что залипает редакция Eurogamer",
+  "Утечка подтверди"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
    "ts": "2026-12-12T08:15:46.495472+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Утечка подтверди\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/61a6df59ac074/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+   "ts": "2026-12-12T09:45:38.281983+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-12T09:30:52.545573+00:00",
  "published": [
-  {
-   "ts": "2026-12-04T09:30:58.553737+00:00",
-   "title": "Паломничество за редким костюмом в GTA 6",
-   "body": "Новая часть криминальной саги отправит игроков на поиски уникального наряда Ascot Paragon. Ради стильной вещицы придется заглянуть в зловещие владения культа Chateau Cellerica."
-  },
   {
    "ts": "2026-12-04T11:01:09.499630+00:00",
    "title": "Роголик по мотивам комикса",
