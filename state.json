@@ -1,12 +1,5 @@
 {
  "ids": [
-  "8fc9e9d0-037b-4530-9716-2cee01d6bceb",
-  "https://www.pushsquare.com/#article-208370",
-  "https://www.eurogamer.net/silver-pines-now-playing",
-  "eQAA7Siq9SF6o42qFVb8nC",
-  "Pc9uDW2RVQ9xdywBaRYUCZ",
-  "https://www.eurogamer.net/elder-scrolls-6-reportedly-revealed-november",
-  "https://www.rockpapershotgun.com/there-are-no-more-assassins-creed-remakes-in-development-because-ubisoft-are-focused-on-hexe-invictus-and-projects-you-havent-heard-about-yet",
   "https://www.rockpapershotgun.com/baldurs-gate-3-custom-campaign-mod-channels-world-of-warcraft-with-an-adventure-about-undead-former-slaves-fighting-to-reclaim-a-kingdom",
   "https://www.pushsquare.com/#article-208369",
   "https://www.nintendolife.com/#article-208381",
@@ -2999,10 +2992,16 @@
   "https://news.xbox.com/en-us/?p=229312",
   "https://news.xbox.com/en-us/?p=229287",
   "zmQH6DtX2auZb6Ki7E9bM8",
-  "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle"
+  "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+  "e8fb9aba-81bc-48f8-9f35-b77ab4631c8f",
+  "08072718-8564-405a-9587-4b7cccc884a9",
+  "44a7eefd-ec86-4d01-8ce4-9f62120a4410",
+  "TUmeTKPWNKYc4okfyXdozA",
+  "WDAtUTYzJuXAqZasGhajA6",
+  "https://www.pushsquare.com/#article-210512",
+  "2d88e7ec-a5bd-4f1c-87c2-4702ae8ac9c8"
  ],
  "titles": [
-  "Память легендарной RPG-студии",
   "Триумф одиночных историй",
   "Зацениваем Switch 2 для избранных",
   "Сюрприз, которого никто не ждал",
@@ -3021,7 +3020,8 @@
   "Секреты от создателя BioShock",
   "Реки сами накажут за браконьерство",
   "Хорнет осваивает рыбную ловлю",
-  "Армия Серых Мантий и толпа гостей на свадьбе"
+  "Армия Серых Мантий и толпа гостей на свадьбе",
+  "Чужой костюм Сорвиголовы не жмет"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
    "ts": "2026-12-12T18:45:36.720556+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Чужой костюм Сорвиголовы не жмет</b>\n\nЧарли Кокс признался, что его совсем не пугает перспектива рекастинга в Marvel. Актер спокойно относится к тому, что когда-нибудь кто-то другой наденет маску Daredevil, ведь он уже успел вдоволь наиграться этой ролью.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/04/28/daredevil-episode-7-thumb-1777406647281.jpg",
+   "link": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
+   "ts": "2026-12-12T20:15:46.758853+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-12T20:01:02.496670+00:00",
  "published": [
-  {
-   "ts": "2026-12-04T20:15:46.623369+00:00",
-   "title": "Новый рекорд скорости для культовой серии",
-   "body": "Создатель серии Кадзунори Ямаути уверен, что Gran Turismo 7 стала самой продаваемой частью во всей истории франшизы. Гоночный симулятор для PlayStation смог обойти даже золотую эпоху прошлых поколений консоли."
-  },
   {
    "ts": "2026-12-05T05:01:04.227272+00:00",
    "title": "Марс в стиле Windows 98",
