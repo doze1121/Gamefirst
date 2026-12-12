@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-17 19:24",
   "вручную 2026-11-17 19:27",
   "вручную 2026-11-17 19:30",
   "2026-11-18 12:00",
@@ -59,7 +58,8 @@
   "2026-12-10 19:00",
   "2026-12-11 12:00",
   "2026-12-11 19:00",
-  "2026-12-12 12:00"
+  "2026-12-12 12:00",
+  "2026-12-12 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -165,15 +165,10 @@
   "https://www.pushsquare.com/#article-210349",
   "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
   "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
-  "845f1816-4262-4cde-abb6-0f5cdc242dbf"
+  "845f1816-4262-4cde-abb6-0f5cdc242dbf",
+  "https://www.nintendolife.com/#article-210521"
  ],
  "topics": [
-  {
-   "ts": "2026-11-24T09:01:23.670067+00:00",
-   "game": "God of War Ragnarok",
-   "title": "Актриса Год оф Вар вернется к роли!",
-   "src": "God of War Laufey Star Will Reprise Role for Live-Action TV Show"
-  },
   {
    "ts": "2026-11-24T16:14:28.399212+00:00",
    "game": "Grand Theft Auto VI",
@@ -407,6 +402,12 @@
    "game": "The Witcher 4",
    "title": "Леди Гага в Witcher 4!",
    "src": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video"
+  },
+  {
+   "ts": "2026-12-12T16:01:27.218328+00:00",
+   "game": "",
+   "title": "Анонс Injustice 3!",
+   "src": "Injustice 3 Character Roster Revealed"
   }
  ]
 }
