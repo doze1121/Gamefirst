@@ -1,14 +1,5 @@
 {
  "ids": [
-  "7zpJRsuShhUfGpqqzzGqSJ",
-  "gQASqMQVbQAGgWk7BAc2rQ",
-  "https://www.rockpapershotgun.com/warframes-fantasy-pilled-sister-soulframe-finally-goes-open-to-all-this-november-though-digital-extremes-are-nervous-about-certain-changes",
-  "a0a6397d-a110-4f6e-80cc-8a84ccfe1d98",
-  "https://www.nintendolife.com/#article-208419",
-  "https://www.pushsquare.com/#article-208406",
-  "https://www.pushsquare.com/#article-208418",
-  "63c25245-909c-4c66-936c-008b37a89a5f",
-  "73ddd8d5-683c-4f4f-af69-1385c105ff29",
   "8e6bd27c-d429-4353-9c4b-9cc204ccf183",
   "837991a7-5fee-4ff3-8d8a-36055edd9d48",
   "https://www.gematsu.com/?p=1086791",
@@ -2999,10 +2990,18 @@
   "https://www.pushsquare.com/#article-210479",
   "https://www.pushsquare.com/#article-210485",
   "https://news.xbox.com/en-us/?p=229174",
-  "z7VphUTYGiFABmjMRcCHMA"
+  "z7VphUTYGiFABmjMRcCHMA",
+  "5JYdT6SYpGw2cnRgXLZSsm",
+  "4M7y8eQUibHVRUUg5mCVz5",
+  "kpXxLvYBimUYs7FWmp26hK",
+  "https://www.pushsquare.com/#article-210490",
+  "https://www.pushsquare.com/#article-210489",
+  "https://www.nintendolife.com/#article-209492",
+  "https://news.xbox.com/en-us/?p=229125",
+  "HekG5JbJBWzU242eXt8jA6",
+  "w27FXLHxGhn6o6iDxtfibS"
  ],
  "titles": [
-  "Внезапное возвращение в Rapture",
   "Все анонсы с TGA 2026 в одном месте",
   "Память легендарной RPG-студии",
   "Триумф одиночных историй",
@@ -3021,7 +3020,8 @@
   "Планы на выходные",
   "Блогер попался на кликбейте",
   "Секреты от создателя BioShock",
-  "Реки сами накажут за браконьерство"
+  "Реки сами накажут за браконьерство",
+  "Хорнет осваивает рыбную ловлю"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-2204-80.jpg",
    "link": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
    "ts": "2026-12-12T15:45:40.140152+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Хорнет осваивает рыбную ловлю</b>\n\nВ ожидании Silksong фанаты продолжают фантазировать о геймплейных механиках. На этот раз энтузиасты вовсю обсуждают гайд по ловле жуков-мотыльков на просторах Фарлума.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/j6uzQZo4tdQJoJ5jihSG24-1751-80.png",
+   "link": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
+   "ts": "2026-12-12T17:01:06.116444+00:00",
    "tries": 0
   }
  ],
