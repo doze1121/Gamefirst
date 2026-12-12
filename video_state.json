@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-17 19:27",
   "вручную 2026-11-17 19:30",
   "2026-11-18 12:00",
   "2026-11-18 19:00",
@@ -59,7 +58,8 @@
   "2026-12-11 12:00",
   "2026-12-11 19:00",
   "2026-12-12 12:00",
-  "2026-12-12 19:00"
+  "2026-12-12 19:00",
+  "вручную 2026-12-12 19:57"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -166,15 +166,10 @@
   "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
   "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
   "845f1816-4262-4cde-abb6-0f5cdc242dbf",
-  "https://www.nintendolife.com/#article-210521"
+  "https://www.nintendolife.com/#article-210521",
+  "https://www.eurogamer.net/007-first-light-5-million-copies-sold"
  ],
  "topics": [
-  {
-   "ts": "2026-11-24T16:14:28.399212+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "GTA 6 диктует моду!",
-   "src": "GTA 6 Fashion Is Taking Social Media by Storm"
-  },
   {
    "ts": "2026-11-25T09:01:28.458685+00:00",
    "game": "Lords of the Fallen 2",
@@ -408,6 +403,12 @@
    "game": "",
    "title": "Анонс Injustice 3!",
    "src": "Injustice 3 Character Roster Revealed"
+  },
+  {
+   "ts": "2026-12-12T16:57:17.705133+00:00",
+   "game": "007 First Light",
+   "title": "007 First Light рвет рекорды!",
+   "src": "007 First Light tops 5 million sales"
   }
  ]
 }
