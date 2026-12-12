@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208294",
   "https://news.xbox.com/en-us/?p=227688",
   "jyvPfAjDsyBGBYsiRe9FaX",
   "ZmPrnHUexjJbgUiLioapPV",
@@ -2999,10 +2998,10 @@
   "https://news.xbox.com/en-us/?p=229191",
   "https://news.xbox.com/en-us/?p=229243",
   "https://www.nintendolife.com/#article-210413",
-  "https://www.nintendolife.com/#article-210520"
+  "https://www.nintendolife.com/#article-210520",
+  "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch"
  ],
  "titles": [
-  "Microsoft Store снова всё испортил",
   "Технологический прыжок Intel",
   "Четкая картинка без Pro-версии",
   "Бюджеты игр стали слишком опасными",
@@ -3021,7 +3020,8 @@
   "Какой анонс для PS5 на TGA 2026 стал лучшим?",
   "Игры дешевле чашки кофе",
   "Агент 007 держит темп и считает миллионы",
-  "Ремейк KOTOR останется вне канона"
+  "Ремейк KOTOR останется вне канона",
+  "Во что залипает редакция Eurogamer"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story",
    "ts": "2026-12-12T06:45:43.356162+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Во что залипает редакция Eurogamer</b>\n\nБерти пытается доказать маме, что он — это он, Коннор уходит в рейды, а Крис командует космическими человечками. Редакторы поделились личным игровым опытом за неделю и обсудили главные впечатления.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/blood-ravens-lore.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+   "ts": "2026-12-12T08:15:46.495472+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-12T08:01:00.570759+00:00",
  "published": [
-  {
-   "ts": "2026-12-04T08:01:11.533098+00:00",
-   "title": "Трактирщик вместо дракона",
-   "body": "В анонсированном симуляторе Dungeons & Dragons: Long Rest Tavern игрокам предлагают отдохнуть от героических подвигов и заняться управлением таверной для приключенцев. Здесь придется смешивать необычные коктейли вроде зм"
-  },
   {
    "ts": "2026-12-04T09:30:58.553737+00:00",
    "title": "Паломничество за редким костюмом в GTA 6",
