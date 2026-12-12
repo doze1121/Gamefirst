@@ -1,15 +1,5 @@
 {
  "ids": [
-  "umncnbjdmzgergRwbFKPgm",
-  "k6MrXuaXLonueYaKUSESSF",
-  "XF3yLSQAFbNA97Z8fv6XQ8",
-  "RfBjYLRnvgj4YZZLtLYjdZ",
-  "https://www.rockpapershotgun.com/celeste-and-towerfall-have-been-removed-from-the-xbox-store-in-a-move-to-support-the-bds-boycott-against-microsoft",
-  "https://www.gematsu.com/?p=1086767",
-  "https://news.xbox.com/en-us/?p=226735",
-  "https://www.rockpapershotgun.com/the-elder-scrolls-6-sentinel-will-be-an-elder-scrolls-game-about-the-infinite-mysteries-of-the-elder-scrolls-report-with-some-plot-hintage-claims",
-  "https://www.pushsquare.com/#article-208358",
-  "odqErXWFsduT2G7Tpj3hcD",
   "https://www.pushsquare.com/#article-208348",
   "https://www.pushsquare.com/#article-208360",
   "oBjinhifCtWhfiUHqJEpJi",
@@ -2999,10 +2989,19 @@
   "https://www.nintendolife.com/#article-210464",
   "https://www.nintendolife.com/#article-209940",
   "https://www.nintendolife.com/#article-210463",
-  "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic"
+  "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+  "ndNQoiyH5EoNSoeB7azSG",
+  "https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books",
+  "https://www.gematsu.com/?p=1091949",
+  "https://www.pushsquare.com/#article-210481",
+  "https://www.pushsquare.com/#article-210394",
+  "https://www.nintendolife.com/#article-210473",
+  "https://www.nintendolife.com/#article-210472",
+  "https://www.nintendolife.com/#article-210470",
+  "https://www.nintendolife.com/#article-210469",
+  "xWjNvVwKW3aLnZYy7j9PWB"
  ],
  "titles": [
-  "Dawn of War 4 наводит порядок в сети",
   "Точное время старта Path of Exile 2",
   "Внезапное возвращение в Rapture",
   "Все анонсы с TGA 2026 в одном месте",
@@ -3021,7 +3020,8 @@
   "Во что залипает редакция Eurogamer",
   "Утечка подтверди",
   "Планы на выходные",
-  "Блогер попался на кликбейте"
+  "Блогер попался на кликбейте",
+  "Секреты от создателя BioShock"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
    "ts": "2026-12-12T12:45:39.010183+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Секреты от создателя BioShock</b>\n\nРазработчики грядущего ремейка BioShock начали работу с беседы с Кеном Левином. Авторы расспросили его о том, что именно он хотел бы исправить или улучшить в оригинальной игре. Полученные инсайды помогли команде уверенно двинуться дальше в создании обновленной версии.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/8pNgFy5D7EwxPoGj2YTirY-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+   "ts": "2026-12-12T14:15:38.979403+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-12T14:00:59.542821+00:00",
  "published": [
-  {
-   "ts": "2026-12-04T14:01:09.067974+00:00",
-   "title": "Прыжки с УПМ и гиганты",
-   "body": "IGN оценил Attack on Titan 3. Критикам понравилась акробатическая боевая система и опасный мир, хотя сама экспедиция получилась довольно ухабистой."
-  },
   {
    "ts": "2026-12-04T15:30:56.622454+00:00",
    "title": "Тихий час для разработчиков Resident Evil Requiem",
