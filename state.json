@@ -1,19 +1,5 @@
 {
  "ids": [
-  "8e6bd27c-d429-4353-9c4b-9cc204ccf183",
-  "837991a7-5fee-4ff3-8d8a-36055edd9d48",
-  "https://www.gematsu.com/?p=1086791",
-  "https://www.nintendolife.com/#article-208420",
-  "https://www.gematsu.com/?p=1086884",
-  "8799d209-ece6-4a4c-b077-5798f631b92c",
-  "https://www.nintendolife.com/#article-208421",
-  "62f76a0a-0ed0-44c9-92ed-006289be801a",
-  "92e91395-31a5-4fa5-87b6-f3adb83c4cbd",
-  "45c6a847-683b-4880-8fb5-7c9950d8e270",
-  "ab3e875c-e905-46c2-9676-354755d246d0",
-  "https://www.eurogamer.net/what-weve-been-playing-tenebris-somnia-moonlight-peaks-amnesia",
-  "https://www.nintendolife.com/#article-208422",
-  "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-406",
   "8fc9e9d0-037b-4530-9716-2cee01d6bceb",
   "https://www.pushsquare.com/#article-208370",
   "https://www.eurogamer.net/silver-pines-now-playing",
@@ -2999,10 +2985,23 @@
   "https://www.nintendolife.com/#article-209492",
   "https://news.xbox.com/en-us/?p=229125",
   "HekG5JbJBWzU242eXt8jA6",
-  "w27FXLHxGhn6o6iDxtfibS"
+  "w27FXLHxGhn6o6iDxtfibS",
+  "uvxfz6GNbCyF45tLcUYBJC",
+  "39Ek9oTvkVpUkYzZSq9Xjk",
+  "ZBRZPN6Sp9eNrNXpss3hfK",
+  "bd66bKED7wL3wL6NZ9QKBM",
+  "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+  "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
+  "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+  "https://www.pushsquare.com/#article-210499",
+  "https://www.pushsquare.com/#article-210495",
+  "https://www.nintendolife.com/#article-210404",
+  "https://news.xbox.com/en-us/?p=229312",
+  "https://news.xbox.com/en-us/?p=229287",
+  "zmQH6DtX2auZb6Ki7E9bM8",
+  "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle"
  ],
  "titles": [
-  "Все анонсы с TGA 2026 в одном месте",
   "Память легендарной RPG-студии",
   "Триумф одиночных историй",
   "Зацениваем Switch 2 для избранных",
@@ -3021,7 +3020,8 @@
   "Блогер попался на кликбейте",
   "Секреты от создателя BioShock",
   "Реки сами накажут за браконьерство",
-  "Хорнет осваивает рыбную ловлю"
+  "Хорнет осваивает рыбную ловлю",
+  "Армия Серых Мантий и толпа гостей на свадьбе"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/j6uzQZo4tdQJoJ5jihSG24-1751-80.png",
    "link": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
    "ts": "2026-12-12T17:01:06.116444+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Армия Серых Мантий и толпа гостей на свадьбе</b>\n\nДля Crimson Desert вышел патч, который заметно расширяет социальные возможности в открытом мире. Теперь игроки смогут нанимать до ста наёмников из группировки Greymanes вместо прежних тридцати, а свадебная церемония наконец-то обзаведётся полноценными гостями из числа NPC.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+   "ts": "2026-12-12T18:45:36.720556+00:00",
    "tries": 0
   }
  ],
