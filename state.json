@@ -1,10 +1,5 @@
 {
  "ids": [
-  "RVPN57SfVPBfjxAhi6tyVN",
-  "MauvyX59RAVS3pseGVQ7TQ",
-  "https://www.eurogamer.net/mario-kart-world-dataminer-spiny",
-  "https://www.rockpapershotgun.com/dont-worry-gta-6s-cars-can-drive-for-ages-before-their-fuel-tanks-need-refilling-leaving-me-wondering-why-this-motor-managements-been-added-at-all",
-  "https://www.rockpapershotgun.com/atmosfar-is-a-giddy-aerial-exploration-game-after-the-heart-of-no-mans-sky-but-im-already-trying-to-escape-it",
   "https://www.gematsu.com/?p=1086761",
   "https://www.nintendolife.com/#article-206905",
   "https://news.xbox.com/en-us/?p=227487",
@@ -2999,10 +2994,14 @@
   "https://www.nintendolife.com/#article-210456",
   "https://www.nintendolife.com/#article-210180",
   "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
-  "https://www.nintendolife.com/#article-210521"
+  "https://www.nintendolife.com/#article-210521",
+  "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+  "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
+  "https://www.nintendolife.com/#article-210460",
+  "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+  "https://www.nintendolife.com/#article-210497"
  ],
  "titles": [
-  "Четкая картинка без Pro-версии",
   "Бюджеты игр стали слишком опасными",
   "Dawn of War 4 наводит порядок в сети",
   "Точное время старта Path of Exile 2",
@@ -3021,7 +3020,8 @@
   "Агент 007 держит темп и считает миллионы",
   "Ремейк KOTOR останется вне канона",
   "Во что залипает редакция Eurogamer",
-  "Утечка подтверди"
+  "Утечка подтверди",
+  "Планы на выходные"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
    "ts": "2026-12-12T09:45:38.281983+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Планы на выходные</b>\n\nНеделя выдалась по-настоящему жаркой на фоне прошедших The Game Awards, где Nintendo отхватила свою порцию наград. Главным событием стал долгожданный показ даты выхода, коллекционного издания и специальной версии консоли для The Duskbloods. А во что в эти дни играете вы?\n\n#Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/823504359de4a/1280x720.jpg",
+   "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+   "ts": "2026-12-12T11:15:37.122186+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-12T11:01:05.978316+00:00",
  "published": [
-  {
-   "ts": "2026-12-04T11:01:09.499630+00:00",
-   "title": "Роголик по мотивам комикса",
-   "body": "Корейская студия Offbeat анонсировала динамичный экшен Doom Breaker, созданный по мотивам популярного веб-туна. Игроков ждет мрачное фэнтези с упором на процедурную генерацию и сражения в духе классических рогаликов. Про"
-  },
   {
    "ts": "2026-12-04T12:30:59.077899+00:00",
    "title": "Мгновенный дефицит коллекционки",
