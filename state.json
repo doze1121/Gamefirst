@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/tenebris-somnia-horror-game-fmv-live-action-faith",
-  "https://www.rockpapershotgun.com/splendid-junji-ito-inspired-rpg-world-of-horror-is-now-20-more-horrible-thanks-to-a-free-pc-update-with-extra-gods-locations-and-wounds",
   "https://www.eurogamer.net/playable-archive-paranormal-activity-threshold-the-mortuary-assistant-interview",
   "https://www.pushsquare.com/#article-208391",
   "https://news.xbox.com/en-us/?p=227587",
@@ -2999,10 +2997,11 @@
   "https://www.gematsu.com/?p=1093281",
   "https://www.gematsu.com/?p=1093271",
   "https://www.pushsquare.com/#article-210513",
-  "ZQXX3viJD56ruDVGDXxeJ7"
+  "ZQXX3viJD56ruDVGDXxeJ7",
+  "https://www.nintendolife.com/#article-210525",
+  "https://www.pushsquare.com/#article-210542"
  ],
  "titles": [
-  "Ждать ремастера придется еще долго",
   "Какой анонс для PS5 на TGA 2026 стал лучшим?",
   "Игры дешевле чашки кофе",
   "Агент 007 держит темп и считает миллионы",
@@ -3021,7 +3020,8 @@
   "Историческая стратегия уходит в юбилейный отрыв",
   "Паутина в стиле Marvel доберется до NTE",
   "Чтиво на воскресенье от RPS",
-  "Утечка в EVE Online: под угрозой тайны реальных игроков"
+  "Утечка в EVE Online: под угрозой тайны реальных игроков",
+  "Неожиданный дуэт Джеймса Бонда и поп-звезды"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
    "ts": "2026-12-13T12:45:41.788056+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Неожиданный дуэт Джеймса Бонда и поп-звезды</b>\n\nТираж 007 First Light перешагнул отметку в пять миллионов копий, и разработчики сразу анонсировали крупное дополнение. В DLC под названием Crown of Aleph агенту 007 придется выручать Пиратского Короля, роль которого исполнил Ленни Кравиц, а компанию им составит певица Doja Cat в образе новой героини.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/53f93516be2f6/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission",
+   "ts": "2026-12-13T14:15:39.350393+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-13T14:01:02.033883+00:00",
  "published": [
-  {
-   "ts": "2026-12-05T14:01:03.347492+00:00",
-   "title": "Залипание в Вайс-Сити продолжается",
-   "body": "Прошло уже пару недель с релиза GTA 6, а игроки всё еще исследуют криминальный мир и пытаются сколотить состояние. Редакция Push Square зависает на четвертой главе сюжета, но интересно узнать, во что на выходных рубитесь"
-  },
   {
    "ts": "2026-12-05T15:30:55.606444+00:00",
    "title": "Выходные под стук колес и с картриджем с подвохом",
