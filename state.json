@@ -1,9 +1,5 @@
 {
  "ids": [
-  "0412dc09-a567-405a-85ce-a20c821ac277",
-  "iBAx53Jteg4JKVweckDFmm",
-  "https://www.eurogamer.net/blizzard-console-port-hints-world-of-warcraft-forever",
-  "https://www.nintendolife.com/#article-208416",
   "LS3Hbeaea5AveDoNXQUsFd",
   "85ca62bd-b5da-4394-ae01-212dfa6592c4",
   "raYMVRyvrNYAUvVzXaXAMa",
@@ -2999,10 +2995,13 @@
   "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
   "https://www.gematsu.com/?p=1093292",
   "https://www.pushsquare.com/#article-210528",
-  "BwqPXYPZNFF26yqYns4H9o"
+  "BwqPXYPZNFF26yqYns4H9o",
+  "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+  "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
+  "https://www.pushsquare.com/#article-210529",
+  "apAkvnFsUJpyKGnmxbGwYN"
  ],
  "titles": [
-  "Агент 007 держит темп и считает миллионы",
   "Ремейк KOTOR останется вне канона",
   "Во что залипает редакция Eurogamer",
   "Утечка подтверди",
@@ -3021,7 +3020,8 @@
   "Утечка в EVE Online: под угрозой тайны реальных игроков",
   "Неожиданный дуэт Джеймса Бонда и поп-звезды",
   "Осторожно, пацифист в деле!",
-  "Компас, которого так не хватало"
+  "Компас, которого так не хватало",
+  "Doom был трехмерным или все-таки «2.5D»?"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
    "ts": "2026-12-13T18:45:42.355850+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Doom был трехмерным или все-таки «2.5D»?</b>\n\nСоздатели легендарного шутера от id Software вспомнили в новой книге о создании игры и тех амбициозных планах, которые навсегда изменили всю игровую индустрию.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+   "ts": "2026-12-13T20:15:43.257271+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-13T20:01:00.258858+00:00",
  "published": [
-  {
-   "ts": "2026-12-05T20:01:07.367128+00:00",
-   "title": "Конец эпохи рейнджеров",
-   "body": "Файтинг Power Rangers: Battle for the Grid исчезнет из продажи в Steam, а уже в конце месяца разработчики отключат сетевые серверы. При этом владельцы игры по-прежнему смогут запускать оффлайн-режимы."
-  },
   {
    "ts": "2026-12-06T05:01:01.984499+00:00",
    "title": "Призрачный отель для ёкаев",
