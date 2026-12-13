@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208075",
-  "https://www.eurogamer.net/final-fantasy-14-evercold-zephyr-job-release-date",
-  "https://www.pushsquare.com/#article-208424",
-  "https://www.nintendolife.com/#article-208425",
-  "AK8ZuvxWnAXqkDRro3vx9e",
-  "qeow8sk3gyCH3oaedeWNqX",
-  "6HKctDYRn5s77obU5s387U",
   "https://www.eurogamer.net/tenebris-somnia-horror-game-fmv-live-action-faith",
   "https://www.rockpapershotgun.com/splendid-junji-ito-inspired-rpg-world-of-horror-is-now-20-more-horrible-thanks-to-a-free-pc-update-with-extra-gods-locations-and-wounds",
   "https://www.eurogamer.net/playable-archive-paranormal-activity-threshold-the-mortuary-assistant-interview",
@@ -2999,10 +2992,16 @@
   "mRSQ5Vkzndim2zFXvdWhUB",
   "https://www.nintendolife.com/#article-210541",
   "https://www.pushsquare.com/#article-210540",
-  "https://www.rockpapershotgun.com/the-sunday-papers-840"
+  "https://www.rockpapershotgun.com/the-sunday-papers-840",
+  "TaMdCjSUmJD8nQxGvKoFTZ",
+  "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+  "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+  "https://www.gematsu.com/?p=1093281",
+  "https://www.gematsu.com/?p=1093271",
+  "https://www.pushsquare.com/#article-210513",
+  "ZQXX3viJD56ruDVGDXxeJ7"
  ],
  "titles": [
-  "Харли Квинн зовет на арену",
   "Ждать ремастера придется еще долго",
   "Какой анонс для PS5 на TGA 2026 стал лучшим?",
   "Игры дешевле чашки кофе",
@@ -3021,7 +3020,8 @@
   "Книги — это наша Библия",
   "Историческая стратегия уходит в юбилейный отрыв",
   "Паутина в стиле Marvel доберется до NTE",
-  "Чтиво на воскресенье от RPS"
+  "Чтиво на воскресенье от RPS",
+  "Утечка в EVE Online: под угрозой тайны реальных игроков"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.rockpapershotgun.com/the-sunday-papers-840",
    "ts": "2026-12-13T11:15:38.033261+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Утечка в EVE Online: под угрозой тайны реальных игроков</b>\n\nРазработчики EVE Online столкнулись с утечкой персональных данных пользователей, но уверяют, что пароли и платежи в безопасности. Сообщество встревожено сильнее: слитая информация может раскрыть связи между альтами и поставить под удар многолетние шпионские интриги.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/NRnZEzkyvdXudjAyoY9aXY-1280-80.jpg",
+   "link": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+   "ts": "2026-12-13T12:45:41.788056+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-13T12:30:56.589237+00:00",
  "published": [
-  {
-   "ts": "2026-12-05T12:30:56.602553+00:00",
-   "title": "Абсурдный экшен в духе серий вроде 24",
-   "body": "Редакция Eurogamer делится своими игровыми буднями. Бэрти продолжает восхищаться масштабными и безумными сценами из GTA 6, а Дом считает, что серия Monster Hunter была и останется идеальным развлечением для портативных к"
-  },
   {
    "ts": "2026-12-05T14:01:03.347492+00:00",
    "title": "Залипание в Вайс-Сити продолжается",
