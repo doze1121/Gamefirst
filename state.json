@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208387",
   "https://www.nintendolife.com/#article-208075",
   "https://www.eurogamer.net/final-fantasy-14-evercold-zephyr-job-release-date",
   "https://www.pushsquare.com/#article-208424",
@@ -2999,10 +2998,10 @@
   "azfcr5T3EQGLtjNT7gZbgA",
   "mRSQ5Vkzndim2zFXvdWhUB",
   "https://www.nintendolife.com/#article-210541",
-  "https://www.pushsquare.com/#article-210540"
+  "https://www.pushsquare.com/#article-210540",
+  "https://www.rockpapershotgun.com/the-sunday-papers-840"
  ],
  "titles": [
-  "Красота запредельного мира",
   "Харли Квинн зовет на арену",
   "Ждать ремастера придется еще долго",
   "Какой анонс для PS5 на TGA 2026 стал лучшим?",
@@ -3021,7 +3020,8 @@
   "Sega зовет фанатов в прошлое",
   "Книги — это наша Библия",
   "Историческая стратегия уходит в юбилейный отрыв",
-  "Паутина в стиле Marvel доберется до NTE"
+  "Паутина в стиле Marvel доберется до NTE",
+  "Чтиво на воскресенье от RPS"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/b7b01e5d66a87/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
    "ts": "2026-12-13T09:45:41.546112+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Чтиво на воскресенье от RPS</b>\n\nЕсли вы тоже проснулись ни свет ни заря или просто решили провести утро в постели, самое время заглянуть в свежую подборку лонгридов. Журналисты Rock Paper Shotgun собрали лучшие материалы игровой прессы, чтобы было чем занять себя в утренние часы.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/the-sunday-papers-840",
+   "ts": "2026-12-13T11:15:38.033261+00:00",
    "tries": 0
   }
  ],
