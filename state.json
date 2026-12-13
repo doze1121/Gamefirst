@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/crimson-desert-free-demo-xbox-playstation",
   "https://www.eurogamer.net/ea-closed-bioware-because-star-wars-battlefront-3",
   "https://www.eurogamer.net/director-leaves-forza-playground-games-merge-microsoft",
   "https://www.pushsquare.com/#article-208387",
@@ -2999,10 +2998,10 @@
   "https://www.pushsquare.com/#article-210519",
   "https://www.pushsquare.com/#article-210517",
   "https://news.xbox.com/en-us/?p=229387",
-  "azfcr5T3EQGLtjNT7gZbgA"
+  "azfcr5T3EQGLtjNT7gZbgA",
+  "mRSQ5Vkzndim2zFXvdWhUB"
  ],
  "titles": [
-  "Зацениваем Switch 2 для избранных",
   "Сюрприз, которого никто не ждал",
   "Уголек токсичным игрокам",
   "Красота запредельного мира",
@@ -3021,7 +3020,8 @@
   "Хорнет осваивает рыбную ловлю",
   "Армия Серых Мантий и толпа гостей на свадьбе",
   "Чужой костюм Сорвиголовы не жмет",
-  "Sega зовет фанатов в прошлое"
+  "Sega зовет фанатов в прошлое",
+  "Книги — это наша Библия"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
    "link": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
    "ts": "2026-12-13T05:15:42.802840+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Книги — это наша Библия</b>\n\nСюжетный директор The Witcher 4 заявил, что разработчики относятся к литературному первоисточнику Анджея Сапковского с абсолютным уважением. Команда намерена опираться на канон книг, а не только на события предыдущих игр CD Projekt RED.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+   "ts": "2026-12-13T06:45:38.270608+00:00",
    "tries": 0
   }
  ],
