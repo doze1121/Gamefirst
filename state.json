@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/ea-closed-bioware-because-star-wars-battlefront-3",
   "https://www.eurogamer.net/director-leaves-forza-playground-games-merge-microsoft",
   "https://www.pushsquare.com/#article-208387",
   "https://www.nintendolife.com/#article-208075",
@@ -2999,10 +2998,10 @@
   "https://www.pushsquare.com/#article-210517",
   "https://news.xbox.com/en-us/?p=229387",
   "azfcr5T3EQGLtjNT7gZbgA",
-  "mRSQ5Vkzndim2zFXvdWhUB"
+  "mRSQ5Vkzndim2zFXvdWhUB",
+  "https://www.nintendolife.com/#article-210541"
  ],
  "titles": [
-  "Сюрприз, которого никто не ждал",
   "Уголек токсичным игрокам",
   "Красота запредельного мира",
   "Харли Квинн зовет на арену",
@@ -3021,7 +3020,8 @@
   "Армия Серых Мантий и толпа гостей на свадьбе",
   "Чужой костюм Сорвиголовы не жмет",
   "Sega зовет фанатов в прошлое",
-  "Книги — это наша Библия"
+  "Книги — это наша Библия",
+  "Историческая стратегия уходит в юбилейный отрыв"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
    "ts": "2026-12-13T06:45:38.270608+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Историческая стратегия уходит в юбилейный отрыв</b>\n\nKoei Tecmo анонсировала Romance Of The Three Kingdoms XV в честь сорокалетия культовой серии. Масштабный исторический симулятор вновь отправит игроков в романтизированную эпоху древнего Китая.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/02a6621a0aa0b/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv",
+   "ts": "2026-12-13T08:15:48.235065+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-13T08:01:08.025778+00:00",
  "published": [
-  {
-   "ts": "2026-12-05T08:01:08.660564+00:00",
-   "title": "Искусство подвело стратегию",
-   "body": "Свежее обновление Silk and Silver для Crusader Kings 3 подпортило репутацию игры из-за сгенерированных нейросетью сценок. Геймдиректор Александр Олтнер признал ошибку, взял вину на себя и пообещал вырезать сомнительный к"
-  },
   {
    "ts": "2026-12-05T09:30:59.515454+00:00",
    "title": "Улучшенный путь по Элизию",
