@@ -1,13 +1,5 @@
 {
  "ids": [
-  "MqTXigrsAR8gybbhHthEGR",
-  "4gbLWdeXzzKnPxiCRbYrJ6",
-  "https://www.eurogamer.net/dark-souls-servers-temporarily-shutting-down-fromsoftware",
-  "https://www.rockpapershotgun.com/phantom-blade-zero-steam-machine-steam-deck",
-  "https://www.nintendolife.com/#article-79493",
-  "https://www.nintendolife.com/#article-208413",
-  "https://news.xbox.com/en-us/?p=227713",
-  "JLrurPBSonfEwm4mGnUVb5",
   "0412dc09-a567-405a-85ce-a20c821ac277",
   "iBAx53Jteg4JKVweckDFmm",
   "https://www.eurogamer.net/blizzard-console-port-hints-world-of-warcraft-forever",
@@ -2999,10 +2991,17 @@
   "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
   "https://www.pushsquare.com/#article-210526",
   "https://www.nintendolife.com/#article-210316",
-  "uZ4XhsWzHVrNePpEQ9CwKE"
+  "uZ4XhsWzHVrNePpEQ9CwKE",
+  "bebb837c-e00c-428a-a4c6-e180b80ce254",
+  "7h8S6ApVR3TuE6TcBpQK6F",
+  "xwzZa9ijm4poJNEFJYfxJ8",
+  "HeR4HSHuS3YDtSxsgsXeWM",
+  "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+  "https://www.gematsu.com/?p=1093292",
+  "https://www.pushsquare.com/#article-210528",
+  "BwqPXYPZNFF26yqYns4H9o"
  ],
  "titles": [
-  "Игры дешевле чашки кофе",
   "Агент 007 держит темп и считает миллионы",
   "Ремейк KOTOR останется вне канона",
   "Во что залипает редакция Eurogamer",
@@ -3021,7 +3020,8 @@
   "Чтиво на воскресенье от RPS",
   "Утечка в EVE Online: под угрозой тайны реальных игроков",
   "Неожиданный дуэт Джеймса Бонда и поп-звезды",
-  "Осторожно, пацифист в деле!"
+  "Осторожно, пацифист в деле!",
+  "Компас, которого так не хватало"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/GBPaiGzXSukv6QpUYrPuSY-2140-80.png",
    "link": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
    "ts": "2026-12-13T17:15:40.163633+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Компас, которого так не хватало</b>\n\nМоддеры исправили главный навигационный недочет в ремастере Thief, добавив удобный компас из Deadly Shadows. С ним блуждание по темным переулкам классической стелс-игры станет куда комфортнее.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1280-80.jpg",
+   "link": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+   "ts": "2026-12-13T18:45:42.355850+00:00",
    "tries": 0
   }
  ],
