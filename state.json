@@ -1,7 +1,5 @@
 {
  "ids": [
-  "RUHMFZyNwGPnzE8iR9w7Sf",
-  "https://www.eurogamer.net/silent-hill-townfall-hard-mode-update",
   "https://www.eurogamer.net/dune-awakening-blood-and-ice-free-expansion",
   "https://www.pushsquare.com/#article-208436",
   "588bbb8a-5d4b-4620-8ce7-1aeac4ce4d6e",
@@ -2999,10 +2997,11 @@
   "m5QVnSwkTkwrNLeDTnHBBT",
   "2e774975-cc37-4dcf-a781-b7cbea502c60",
   "15a36b8b-e1dd-423d-809e-2bd3baec5eeb",
-  "https://www.eurogamer.net/halo-campaign-firefight-update-release-date"
+  "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+  "https://www.nintendolife.com/#article-210483",
+  "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing"
  ],
  "titles": [
-  "Блогер попался на кликбейте",
   "Секреты от создателя BioShock",
   "Реки сами накажут за браконьерство",
   "Хорнет осваивает рыбную ловлю",
@@ -3021,7 +3020,8 @@
   "Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров",
   "Студия nWay закрывается",
   "ИИ на страже морали и глупости",
-  "Halo: Campaign Evolved получила шанс на искупление"
+  "Halo: Campaign Evolved получила шанс на искупление",
+  "Утечка в EVE Online: личные данные под ударом"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
    "ts": "2026-12-14T09:45:42.841460+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Утечка в EVE Online: личные данные под ударом</b>\n\nРазработчики EVE Online подтвердили утечку данных: злоумышленники получили доступ к почтам, именам аккаунтов и никнеймам большинства игроков. В некоторых случаях скомпрометировали даже реальные имена и даты рождения. Игрокам срочно рекомендуют включить двухфакторную аутентификацию.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/eve-online-google-deepmind-ai-research-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+   "ts": "2026-12-14T11:15:46.538791+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-14T11:01:08.638072+00:00",
  "published": [
-  {
-   "ts": "2026-12-06T11:01:10.583377+00:00",
-   "title": "Монстры зовут в дорогу",
-   "body": "Square Enix отметилась декабрьским релизом Dragon Quest Monsters: The Dark Prince. Профильная пресса уже успела оценить новинку, вынеся свой вердикт новому путешествию по миру монстров. Критики делятся впечатлениями, а и"
-  },
   {
    "ts": "2026-12-06T12:30:52.598603+00:00",
    "title": "Никаких перезапусков для Mortal Kombat",
