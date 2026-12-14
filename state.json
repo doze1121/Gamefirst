@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/what-remains-of-canned-portal-prequel-white-whale-f-stop-is-now-fully-playable-thanks-to-modders-and-some-big-leaks",
-  "e9fb2ec8-094b-4bf1-820e-b13e763f5886",
   "61c207e2-0f87-462d-89df-1fa6c9854aea",
   "63d9fc97-77db-4fda-a6b8-227a599818b6",
   "81587c64-d8b0-4727-961d-d34ef3c385f7",
@@ -2999,10 +2997,11 @@
   "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
   "https://www.nintendolife.com/#article-210580",
   "KYAiKUUzDghLFEMrLw5YuV",
-  "3XkPjnN3LVQRgF3WR8YFZC"
+  "3XkPjnN3LVQRgF3WR8YFZC",
+  "https://www.gematsu.com/?p=1093294",
+  "https://www.pushsquare.com/#article-210391"
  ],
  "titles": [
-  "Sega зовет фанатов в прошлое",
   "Книги — это наша Библия",
   "Историческая стратегия уходит в юбилейный отрыв",
   "Паутина в стиле Marvel доберется до NTE",
@@ -3021,7 +3020,8 @@
   "Учим японский прямо в подземельях",
   "Доктор Дум готовится к премьере «Мстителей»",
   "Чистка eShop от цифрового мусора",
-  "Мечтать не вредно, но амбиции впечатляют"
+  "Мечтать не вредно, но амбиции впечатляют",
+  "Заглядываем в далекое будущее PS5"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
    "ts": "2026-12-14T18:45:52.669094+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Заглядываем в далекое будущее PS5</b>\n\nКоллеги из Push Square предлагают геймерам оставить позади бурный 2026-й и помечтать о релизах, которые гремят на горизонте 2027 года. Плейлист на этот период обещает быть невероятно мощным, так что самое время составить свой личный топ ожидания.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/43c390d2d69d5/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/poll-what-are-your-most-anticipated-ps5-games-of-2027",
+   "ts": "2026-12-14T20:15:48.134560+00:00",
    "tries": 0
   }
  ],
