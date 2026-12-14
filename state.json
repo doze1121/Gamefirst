@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tWgmzi8bzqezcP34GV4QG9",
-  "2RvF2JUdH6CmtTFtxEwDza",
-  "72RxDoVemMtejmvQN7rH8L",
-  "https://www.eurogamer.net/modern-warfare-4-itaewon-footage-removed-activision-apology",
   "https://www.pushsquare.com/#article-208426",
   "https://www.nintendolife.com/#article-208354",
   "ydAekTHxBJ5Qu9HSYbuNbJ",
@@ -2999,10 +2995,13 @@
   "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
   "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
   "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
-  "uvAboY8Gd6oxNvx3Z98qTQ"
+  "uvAboY8Gd6oxNvx3Z98qTQ",
+  "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+  "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
+  "https://www.nintendolife.com/#article-210073",
+  "https://www.nintendolife.com/#article-210510"
  ],
  "titles": [
-  "Реки сами накажут за браконьерство",
   "Хорнет осваивает рыбную ловлю",
   "Армия Серых Мантий и толпа гостей на свадьбе",
   "Чужой костюм Сорвиголовы не жмет",
@@ -3021,7 +3020,8 @@
   "ИИ на страже морали и глупости",
   "Halo: Campaign Evolved получила шанс на искупление",
   "Утечка в EVE Online: личные данные под ударом",
-  "Sapphire готовит кошельки к худшему"
+  "Sapphire готовит кошельки к худшему",
+  "Учим японский прямо в подземельях"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/CgHoVicGNwLPFSBKVVZA4a-1920-80.jpg",
    "link": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
    "ts": "2026-12-14T12:45:37.750163+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Учим японский прямо в подземельях</b>\n\nRPG Shujinkou от Rice Games получила бесплатную демоверсию в Nintendo eShop. Проект совмещает классический геймплей dungeon crawler и обучение базовой азбуке хирагана и катакана через необычные игровые механики.\n\n#Nintendo #релиз\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/72bda16aacd20/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/language-learning-dungeon-crawler-shujinkou-gets-a-switch-demo-today",
+   "ts": "2026-12-14T14:15:40.244896+00:00",
    "tries": 0
   }
  ],
