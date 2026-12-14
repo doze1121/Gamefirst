@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-18 19:00",
   "вручную 2026-11-18 20:20",
   "вручную 2026-11-18 21:19",
   "вручную 2026-11-18 21:35",
@@ -59,7 +58,8 @@
   "2026-12-12 19:00",
   "вручную 2026-12-12 19:57",
   "2026-12-13 12:00",
-  "2026-12-13 19:00"
+  "2026-12-13 19:00",
+  "2026-12-14 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -169,15 +169,10 @@
   "https://www.nintendolife.com/#article-210521",
   "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
   "X3XYdzcavqPwHAH8z2myN8",
-  "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3"
+  "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+  "https://www.nintendolife.com/#article-210436"
  ],
  "topics": [
-  {
-   "ts": "2026-11-26T09:01:23.023915+00:00",
-   "game": "The Witcher 4",
-   "title": "The Witcher 4 выйдет везде сразу!",
-   "src": "\"No One Gets Left Behind\" - CDPR On The Witcher 4 Releasing For All Platforms At The Same Time"
-  },
   {
    "ts": "2026-11-26T16:01:36.089960+00:00",
    "game": "Grand Theft Auto VI",
@@ -411,6 +406,12 @@
    "game": "Injustice 3",
    "title": "Бэтмен один и тот же голос!",
    "src": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too"
+  },
+  {
+   "ts": "2026-12-14T09:01:34.168917+00:00",
+   "game": "The Simpsons: Hit & Run",
+   "title": "Simpsons Hit & Run Remaster в 2027!",
+   "src": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027"
   }
  ]
 }
