@@ -1,9 +1,5 @@
 {
  "ids": [
-  "J5jYMmNsDG79Am5rLcg7PF",
-  "https://www.eurogamer.net/pubg-live-action-netflix-series-donald-glover",
-  "https://www.pushsquare.com/#article-208316",
-  "FqbkKXEJdsbE49xwJ2Kd4d",
   "76fd5527-9e8f-4cd3-9ae4-be682a9e5aef",
   "fb2dada7-596a-473d-ac6a-8a778bcd0cec",
   "https://www.rockpapershotgun.com/what-remains-of-canned-portal-prequel-white-whale-f-stop-is-now-fully-playable-thanks-to-modders-and-some-big-leaks",
@@ -2999,10 +2995,13 @@
   "u3FesxLzboJMFVHaSiRNiS",
   "AJYzaGwya9duD55xRgrgtd",
   "https://www.pushsquare.com/#article-210543",
-  "https://www.pushsquare.com/#article-210578"
+  "https://www.pushsquare.com/#article-210578",
+  "BS24zokWSsZNqKMuqJDRc3",
+  "Y3mgmi8u4SsboetgDyjP46",
+  "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+  "https://www.nintendolife.com/#article-210580"
  ],
  "titles": [
-  "Армия Серых Мантий и толпа гостей на свадьбе",
   "Чужой костюм Сорвиголовы не жмет",
   "Sega зовет фанатов в прошлое",
   "Книги — это наша Библия",
@@ -3021,7 +3020,8 @@
   "Утечка в EVE Online: личные данные под ударом",
   "Sapphire готовит кошельки к худшему",
   "Учим японский прямо в подземельях",
-  "Доктор Дум готовится к премьере «Мстителей»"
+  "Доктор Дум готовится к премьере «Мстителей»",
+  "Чистка eShop от цифрового мусора"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/547e4443aeb9a/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/2026s-best-ps5-fighting-game-gets-a-big-update-before-avengers-doomsday",
    "ts": "2026-12-14T15:45:47.636768+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Чистка eShop от цифрового мусора</b>\n\nNintendo всерьез решила очистить магазин Switch от низкосортного треша и дешевых поделок на нейросетях, заполонивших платформу. Компания обновила правила для разработчиков, чтобы усложнить жизнь создателям сомнительного контента и поддержать качественные релизы.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/f6ca499578e88/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop",
+   "ts": "2026-12-14T17:15:40.973179+00:00",
    "tries": 0
   }
  ],
