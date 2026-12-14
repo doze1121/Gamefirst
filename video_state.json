@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-18 21:19",
   "вручную 2026-11-18 21:35",
   "вручную 2026-11-19 09:53",
   "2026-11-19 12:00",
@@ -59,7 +58,8 @@
   "2026-12-13 12:00",
   "2026-12-13 19:00",
   "2026-12-14 12:00",
-  "вручную 2026-12-14 14:52"
+  "вручную 2026-12-14 14:52",
+  "2026-12-14 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -171,15 +171,10 @@
   "X3XYdzcavqPwHAH8z2myN8",
   "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
   "https://www.nintendolife.com/#article-210436",
-  "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
+  "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+  "https://news.xbox.com/en-us/?p=229397"
  ],
  "topics": [
-  {
-   "ts": "2026-11-27T09:01:48.446853+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Физику машин в GTA 6 делал профи из Gran Turismo!",
-   "src": "GTA 6's Car Physics Were Tuned by a Gran Turismo Pro"
-  },
   {
    "ts": "2026-11-27T16:01:25.709583+00:00",
    "game": "Hollow Knight: Silksong",
@@ -413,6 +408,12 @@
    "game": "Path of Exile 2",
    "title": "Path of Exile 2: Один миллион!",
    "src": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms"
+  },
+  {
+   "ts": "2026-12-14T16:02:01.227943+00:00",
+   "game": "Star Wars: Knights of the Old Republic",
+   "title": "Возвращение KOTOR: ремейк легенды!",
+   "src": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake"
   }
  ]
 }
