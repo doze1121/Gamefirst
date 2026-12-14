@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/dune-awakening-blood-and-ice-free-expansion",
-  "https://www.pushsquare.com/#article-208436",
-  "588bbb8a-5d4b-4620-8ce7-1aeac4ce4d6e",
-  "3164647d-4eee-4ebc-9c42-acdd5e144ca7",
-  "kahdb3jsncxHgQcud4xVFh",
   "tWgmzi8bzqezcP34GV4QG9",
   "2RvF2JUdH6CmtTFtxEwDza",
   "72RxDoVemMtejmvQN7rH8L",
@@ -2999,10 +2994,14 @@
   "15a36b8b-e1dd-423d-809e-2bd3baec5eeb",
   "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
   "https://www.nintendolife.com/#article-210483",
-  "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing"
+  "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+  "25de677d-868d-4dae-bf81-fb2cdde59422",
+  "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+  "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+  "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
+  "uvAboY8Gd6oxNvx3Z98qTQ"
  ],
  "titles": [
-  "Секреты от создателя BioShock",
   "Реки сами накажут за браконьерство",
   "Хорнет осваивает рыбную ловлю",
   "Армия Серых Мантий и толпа гостей на свадьбе",
@@ -3021,7 +3020,8 @@
   "Студия nWay закрывается",
   "ИИ на страже морали и глупости",
   "Halo: Campaign Evolved получила шанс на искупление",
-  "Утечка в EVE Online: личные данные под ударом"
+  "Утечка в EVE Online: личные данные под ударом",
+  "Sapphire готовит кошельки к худшему"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/eve-online-google-deepmind-ai-research-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
    "ts": "2026-12-14T11:15:46.538791+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Sapphire готовит кошельки к худшему</b>\n\nЯпонское подразделение компании намекнуло на скорое подорожание видеокарт AMD. Пока игроки гадают, действительно ли нас ждет очередной скачок цен или это просто агрессивный маркетинговый ход, энтузиасты уже напряглись.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/CgHoVicGNwLPFSBKVVZA4a-1920-80.jpg",
+   "link": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+   "ts": "2026-12-14T12:45:37.750163+00:00",
    "tries": 0
   }
  ],
