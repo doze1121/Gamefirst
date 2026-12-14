@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Утечка в EVE Online: личные данные под ударом</b>\n\nРазработчики EVE Online подтвердили утечку данных: злоумышленники получили доступ к почтам, именам аккаунтов и никнеймам большинства игроков. В некоторых случаях скомпрометировали даже реальные имена и даты рождения. Игрокам срочно рекомендуют включить двухфакторную аутентификацию.\n\n#новости #индустрия\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/eve-online-google-deepmind-ai-research-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
-   "ts": "2026-12-14T11:15:46.538791+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Sapphire готовит кошельки к худшему</b>\n\nЯпонское подразделение компании намекнуло на скорое подорожание видеокарт AMD. Пока игроки гадают, действительно ли нас ждет очередной скачок цен или это просто агрессивный маркетинговый ход, энтузиасты уже напряглись.\n\n#новости #индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/CgHoVicGNwLPFSBKVVZA4a-1920-80.jpg",
    "link": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-14T14:01:07.736047+00:00",
+ "last_post": "2026-12-14T15:31:07.210209+00:00",
  "published": [
   {
    "ts": "2026-12-06T17:01:01.138332+00:00",
@@ -3477,6 +3470,11 @@
    "ts": "2026-12-14T14:01:07.736047+00:00",
    "title": "Halo: Campaign Evolved получила шанс на искупление",
    "body": "Завтра для игры на Xbox, PlayStation и PC выйдет крупное"
+  },
+  {
+   "ts": "2026-12-14T15:31:07.210209+00:00",
+   "title": "Утечка в EVE Online: личные данные под ударом",
+   "body": "Разработчики EVE Online подтвердили утечку данных: злоумышленники получили доступ к почтам, именам аккаунтов и никнеймам большинства игроков. В некоторых случаях скомпрометировали даже реальные имена и даты рождения. Игр"
   }
  ],
  "last_digest": "2026-W50"
