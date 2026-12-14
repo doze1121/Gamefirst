@@ -1,7 +1,5 @@
 {
  "ids": [
-  "76fd5527-9e8f-4cd3-9ae4-be682a9e5aef",
-  "fb2dada7-596a-473d-ac6a-8a778bcd0cec",
   "https://www.rockpapershotgun.com/what-remains-of-canned-portal-prequel-white-whale-f-stop-is-now-fully-playable-thanks-to-modders-and-some-big-leaks",
   "e9fb2ec8-094b-4bf1-820e-b13e763f5886",
   "61c207e2-0f87-462d-89df-1fa6c9854aea",
@@ -2999,10 +2997,11 @@
   "BS24zokWSsZNqKMuqJDRc3",
   "Y3mgmi8u4SsboetgDyjP46",
   "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
-  "https://www.nintendolife.com/#article-210580"
+  "https://www.nintendolife.com/#article-210580",
+  "KYAiKUUzDghLFEMrLw5YuV",
+  "3XkPjnN3LVQRgF3WR8YFZC"
  ],
  "titles": [
-  "Чужой костюм Сорвиголовы не жмет",
   "Sega зовет фанатов в прошлое",
   "Книги — это наша Библия",
   "Историческая стратегия уходит в юбилейный отрыв",
@@ -3021,7 +3020,8 @@
   "Sapphire готовит кошельки к худшему",
   "Учим японский прямо в подземельях",
   "Доктор Дум готовится к премьере «Мстителей»",
-  "Чистка eShop от цифрового мусора"
+  "Чистка eShop от цифрового мусора",
+  "Мечтать не вредно, но амбиции впечатляют"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop",
    "ts": "2026-12-14T17:15:40.973179+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Мечтать не вредно, но амбиции впечатляют</b>\n\nГлава Saber Interactive поделился грандиозными планами на многострадальный ремейк Star Wars: Knights of the Old Republic. Руководитель студии искренне надеется, что игра станет самым масштабным и успешным переизданием в истории индустрии.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+   "ts": "2026-12-14T18:45:52.669094+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-14T18:30:49.676749+00:00",
  "published": [
-  {
-   "ts": "2026-12-06T18:30:53.909454+00:00",
-   "title": "Диагноз для Америки от Rockstar",
-   "body": "Новый анализ истории студии помогает понять, почему сатира в GTA 6 бьет точнее и злее, чем когда-либо раньше. Разработчики десятилетиями изучали изнанку американской культуры, и в новой части их высказывание станет преде"
-  },
   {
    "ts": "2026-12-06T20:01:01.601678+00:00",
    "title": "Бесплатная сказка на вечер",
