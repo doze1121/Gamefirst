@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208426",
-  "https://www.nintendolife.com/#article-208354",
-  "ydAekTHxBJ5Qu9HSYbuNbJ",
-  "NxsKTyBiPPvjdBdzpBtY2S",
   "J5jYMmNsDG79Am5rLcg7PF",
   "https://www.eurogamer.net/pubg-live-action-netflix-series-donald-glover",
   "https://www.pushsquare.com/#article-208316",
@@ -2999,10 +2995,13 @@
   "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
   "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
   "https://www.nintendolife.com/#article-210073",
-  "https://www.nintendolife.com/#article-210510"
+  "https://www.nintendolife.com/#article-210510",
+  "u3FesxLzboJMFVHaSiRNiS",
+  "AJYzaGwya9duD55xRgrgtd",
+  "https://www.pushsquare.com/#article-210543",
+  "https://www.pushsquare.com/#article-210578"
  ],
  "titles": [
-  "Хорнет осваивает рыбную ловлю",
   "Армия Серых Мантий и толпа гостей на свадьбе",
   "Чужой костюм Сорвиголовы не жмет",
   "Sega зовет фанатов в прошлое",
@@ -3021,7 +3020,8 @@
   "Halo: Campaign Evolved получила шанс на искупление",
   "Утечка в EVE Online: личные данные под ударом",
   "Sapphire готовит кошельки к худшему",
-  "Учим японский прямо в подземельях"
+  "Учим японский прямо в подземельях",
+  "Доктор Дум готовится к премьере «Мстителей»"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/72bda16aacd20/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/language-learning-dungeon-crawler-shujinkou-gets-a-switch-demo-today",
    "ts": "2026-12-14T14:15:40.244896+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Доктор Дум готовится к премьере «Мстителей»</b>\n\nФайтинг Marvel Tokon: Fighting Souls получил крупный патч как раз перед выходом фильма Avengers: Doomsday. Авторы из Arc System Works добавили в игру балансные правки и новые облики для главного злодея вечера, включая его классический костюм.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/547e4443aeb9a/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/2026s-best-ps5-fighting-game-gets-a-big-update-before-avengers-doomsday",
+   "ts": "2026-12-14T15:45:47.636768+00:00",
    "tries": 0
   }
  ],
