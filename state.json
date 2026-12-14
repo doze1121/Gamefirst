@@ -1,6 +1,5 @@
 {
  "ids": [
-  "1dbab4d4-40d2-4b85-87ac-c202e87a89ed",
   "RUHMFZyNwGPnzE8iR9w7Sf",
   "https://www.eurogamer.net/silent-hill-townfall-hard-mode-update",
   "https://www.eurogamer.net/dune-awakening-blood-and-ice-free-expansion",
@@ -2999,10 +2998,10 @@
   "https://news.xbox.com/en-us/?p=229416",
   "m5QVnSwkTkwrNLeDTnHBBT",
   "2e774975-cc37-4dcf-a781-b7cbea502c60",
-  "15a36b8b-e1dd-423d-809e-2bd3baec5eeb"
+  "15a36b8b-e1dd-423d-809e-2bd3baec5eeb",
+  "https://www.eurogamer.net/halo-campaign-firefight-update-release-date"
  ],
  "titles": [
-  "Планы на выходные",
   "Блогер попался на кликбейте",
   "Секреты от создателя BioShock",
   "Реки сами накажут за браконьерство",
@@ -3021,7 +3020,8 @@
   "Doom был трехмерным или все-таки «2.5D»?",
   "Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров",
   "Студия nWay закрывается",
-  "ИИ на страже морали и глупости"
+  "ИИ на страже морали и глупости",
+  "Halo: Campaign Evolved получила шанс на искупление"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2023/12/07/gta6-trailer-4k-00-00-38-29-still001-1701962524689.png",
    "link": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
    "ts": "2026-12-14T08:15:39.767987+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Halo: Campaign Evolved получила шанс на искупление</b>\n\nЗавтра для игры на Xbox, PlayStation и PC выйдет крупное\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+   "ts": "2026-12-14T09:45:42.841460+00:00",
    "tries": 0
   }
  ],
