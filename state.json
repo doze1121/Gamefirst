@@ -1,17 +1,5 @@
 {
  "ids": [
-  "LS3Hbeaea5AveDoNXQUsFd",
-  "85ca62bd-b5da-4394-ae01-212dfa6592c4",
-  "raYMVRyvrNYAUvVzXaXAMa",
-  "8yX7dTV7VxHdQ3JPkJnqmG",
-  "gGJyzmUaFRJUKtT8UaczLm",
-  "gUJqQ5BxGJWoARauzqbqS7",
-  "https://www.pushsquare.com/#article-208430",
-  "https://www.gematsu.com/?p=1086999",
-  "XnaPPu9BzDisK3eMn4jGc6",
-  "https://www.nintendolife.com/#article-208432",
-  "https://www.nintendolife.com/#article-208434",
-  "https://www.nintendolife.com/#article-208433",
   "https://www.eurogamer.net/pikmin-4-switch-2-edition-release-date-demo",
   "https://www.gematsu.com/?p=1087027",
   "1dbab4d4-40d2-4b85-87ac-c202e87a89ed",
@@ -2999,10 +2987,21 @@
   "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
   "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
   "https://www.pushsquare.com/#article-210529",
-  "apAkvnFsUJpyKGnmxbGwYN"
+  "apAkvnFsUJpyKGnmxbGwYN",
+  "1ce981ba-24a3-4172-838c-9e9cf782f86f",
+  "b162f749-c55d-4e92-8e2b-675ad4ca3eb4",
+  "0cc0f73b-0d65-4b0f-97a4-1127f6aeff82",
+  "X3XYdzcavqPwHAH8z2myN8",
+  "gyhBMNthbyJ44aMtU24JyJ",
+  "kw3Ufbs5bG5T9i9hRKJk2S",
+  "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
+  "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
+  "https://www.pushsquare.com/#article-210537",
+  "https://www.nintendolife.com/#article-210536",
+  "https://news.xbox.com/en-us/?p=229416",
+  "m5QVnSwkTkwrNLeDTnHBBT"
  ],
  "titles": [
-  "Ремейк KOTOR останется вне канона",
   "Во что залипает редакция Eurogamer",
   "Утечка подтверди",
   "Планы на выходные",
@@ -3021,7 +3020,8 @@
   "Неожиданный дуэт Джеймса Бонда и поп-звезды",
   "Осторожно, пацифист в деле!",
   "Компас, которого так не хватало",
-  "Doom был трехмерным или все-таки «2.5D»?"
+  "Doom был трехмерным или все-таки «2.5D»?",
+  "Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
    "ts": "2026-12-13T20:15:43.257271+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров</b>\n\nАвторы культовой Thief объяснили, почему местный прогресс ощущается как угроза, а не благо. Индустриализация в игре показана не как триумф науки, а как жуткое «вторжение из будущего», которое постепенно затягивает петлю на шее игроков.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/43ATXJSV5JVwRRBRSQBBYN-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+   "ts": "2026-12-14T05:15:37.420566+00:00",
    "tries": 0
   }
  ],
