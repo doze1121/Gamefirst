@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Halo: Campaign Evolved получила шанс на искупление</b>\n\nЗавтра для игры на Xbox, PlayStation и PC выйдет крупное\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
-   "ts": "2026-12-14T09:45:42.841460+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Утечка в EVE Online: личные данные под ударом</b>\n\nРазработчики EVE Online подтвердили утечку данных: злоумышленники получили доступ к почтам, именам аккаунтов и никнеймам большинства игроков. В некоторых случаях скомпрометировали даже реальные имена и даты рождения. Игрокам срочно рекомендуют включить двухфакторную аутентификацию.\n\n#новости #индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/eve-online-google-deepmind-ai-research-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
@@ -3046,13 +3039,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-14T12:31:09.807830+00:00",
+ "last_post": "2026-12-14T14:01:07.736047+00:00",
  "published": [
-  {
-   "ts": "2026-12-06T14:01:06.855853+00:00",
-   "title": "Джей Джилленхол возвращается без рубашки",
-   "body": "Amazon поделилась постером сиквела Road House с раздетым по пояс"
-  },
   {
    "ts": "2026-12-06T17:01:01.138332+00:00",
    "title": "Битва обложек: девять дверей, девять человек",
@@ -3477,6 +3465,11 @@
    "ts": "2026-12-14T12:31:09.807830+00:00",
    "title": "ИИ на страже морали и глупости",
    "body": "Искусственный интеллект Microsoft начал массово банить владельцев Xbox из-за троллей. Злоумышленники вычисляли открытые профили игроков и жаловались на них за достижение из GTA 6, содержащее нецензурную лексику. Корпорац"
+  },
+  {
+   "ts": "2026-12-14T14:01:07.736047+00:00",
+   "title": "Halo: Campaign Evolved получила шанс на искупление",
+   "body": "Завтра для игры на Xbox, PlayStation и PC выйдет крупное"
   }
  ],
  "last_digest": "2026-W50"
