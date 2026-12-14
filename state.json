@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087027",
   "1dbab4d4-40d2-4b85-87ac-c202e87a89ed",
   "RUHMFZyNwGPnzE8iR9w7Sf",
   "https://www.eurogamer.net/silent-hill-townfall-hard-mode-update",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210536",
   "https://news.xbox.com/en-us/?p=229416",
   "m5QVnSwkTkwrNLeDTnHBBT",
-  "2e774975-cc37-4dcf-a781-b7cbea502c60"
+  "2e774975-cc37-4dcf-a781-b7cbea502c60",
+  "15a36b8b-e1dd-423d-809e-2bd3baec5eeb"
  ],
  "titles": [
-  "Утечка подтверди",
   "Планы на выходные",
   "Блогер попался на кликбейте",
   "Секреты от создателя BioShock",
@@ -3021,7 +3020,8 @@
   "Компас, которого так не хватало",
   "Doom был трехмерным или все-таки «2.5D»?",
   "Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров",
-  "Студия nWay закрывается"
+  "Студия nWay закрывается",
+  "ИИ на страже морали и глупости"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/14/nway-power-rangers-shutting-down-1797207496764.png",
    "link": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
    "ts": "2026-12-14T06:45:39.223315+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>ИИ на страже морали и глупости</b>\n\nИскусственный интеллект Microsoft начал массово банить владельцев Xbox из-за троллей. Злоумышленники вычисляли открытые профили игроков и жаловались на них за достижение из GTA 6, содержащее нецензурную лексику. Корпорация уже признала ошибку автоматики и пообещала разобраться с инцидентом.\n\n#новости #Xbox\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2023/12/07/gta6-trailer-4k-00-00-38-29-still001-1701962524689.png",
+   "link": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+   "ts": "2026-12-14T08:15:39.767987+00:00",
    "tries": 0
   }
  ],
