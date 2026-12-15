@@ -1,12 +1,5 @@
 {
  "ids": [
-  "e001e8fb-ebc7-44e8-9c40-a365a019fbb4",
-  "https://www.rockpapershotgun.com/delve-into-a-deep-underground-facility-full-of-secrets-and-horrors-in-the-latest-fallout-4-quest-mod-from-the-commonwealth-story-expansion-project",
-  "50271e53-382d-475e-a3fd-4bce2a39cd76",
-  "https://www.pushsquare.com/#article-208374",
-  "https://www.pushsquare.com/#article-208435",
-  "https://www.nintendolife.com/#article-208306",
-  "https://www.nintendolife.com/#article-208344",
   "4Qfu9HAvpneB5KXLQbHqwX",
   "https://www.gematsu.com/?p=1087075",
   "https://www.gematsu.com/?p=1087121",
@@ -2999,10 +2992,16 @@
   "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
   "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
   "https://www.gematsu.com/?p=1093315",
-  "Y56u5yvt2MRVnpbNW9ziAn"
+  "Y56u5yvt2MRVnpbNW9ziAn",
+  "TYfHTxppKutkMPVGTQx2k5",
+  "eNMJQG6pv636njiEhJD4Ni",
+  "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
+  "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
+  "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
+  "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved",
+  "ZqBZoy8CZJkznDjscn6XFX"
  ],
  "titles": [
-  "Неожиданный дуэт Джеймса Бонда и поп-звезды",
   "Осторожно, пацифист в деле!",
   "Компас, которого так не хватало",
   "Doom был трехмерным или все-таки «2.5D»?",
@@ -3021,7 +3020,8 @@
   "Классика о роботах добралась до PC",
   "Островной отдых с привкусом отчаяния",
   "Ведьмак возвращается, но меч снова в чужих руках",
-  "Как правильно говорить: Nvidia или Nvidia?"
+  "Как правильно говорить: Nvidia или Nvidia?",
+  "Легендарному портативу — флагманский кремний"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/tnVBJSEsdRiz5SYJ6bjDAL-1690-80.png",
    "link": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
    "ts": "2026-12-15T11:15:43.534935+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Легендарному портативу — флагманский кремний</b>\n\nПо слухам, Lenovo Legion Go второго поколения получит топовый мобильный процессор от Intel. Железо обещает быть мощным, но главный вопрос упирается в ценник, который может сильно расстроить фанатов.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/Mtd9KE9GGKAYgcADYHEt2L-1920-80.jpg",
+   "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
+   "ts": "2026-12-15T12:45:39.054912+00:00",
    "tries": 0
   }
  ],
