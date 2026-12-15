@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208504",
-  "veSvhc49CzwLHsUhSvMEqk",
   "https://www.eurogamer.net/id-software-doing-great-losing-half-the-studio",
   "https://www.eurogamer.net/soulframe-open-prelude-date-verse-of-the-veillands",
   "https://www.rockpapershotgun.com/skyblivion-modders-reveal-a-former-volunteer-is-threatening-to-sue-for-damages-upwards-of-30000-over-work-on-the-unofficial-oblivion-remake-project",
@@ -2999,10 +2997,11 @@
   "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
   "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
   "https://www.nintendolife.com/#article-210388",
-  "https://www.gematsu.com/?p=1093561"
+  "https://www.gematsu.com/?p=1093561",
+  "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
+  "pWV6NXMApUy9AVHvWMQWkX"
  ],
  "titles": [
-  "Студия nWay закрывается",
   "ИИ на страже морали и глупости",
   "Halo: Campaign Evolved получила шанс на искупление",
   "Утечка в EVE Online: личные данные под ударом",
@@ -3021,7 +3020,8 @@
   "Даже у радиоуправляемых машинок бывают большие приключения",
   "Г",
   "Четверть терабайта под одну игру",
-  "Ксеноморфы заглянут на наследника гибридной консоли Nintendo"
+  "Ксеноморфы заглянут на наследника гибридной консоли Nintendo",
+  "Ирония судьбы от создателя Garry's Mod"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
    "ts": "2026-12-15T18:45:40.566733+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Ирония судьбы от создателя Garry's Mod</b>\n\nГарри Ньюман признался, что Facepunch выпустила идеальный движок в худшее для индустрии время. На фоне шторма в геймдеве их духовный наследник Garry's Mod под названием s&box неожиданно стал бесплатным.\n\n#индустрия #релиз\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-2560-80.jpg",
+   "link": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+   "ts": "2026-12-15T20:15:41.824710+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-15T20:01:03.524232+00:00",
  "published": [
-  {
-   "ts": "2026-12-07T20:01:04.984603+00:00",
-   "title": "Машина времени в мире RPG",
-   "body": "Авторы масштабного free-to-play экшена Where Winds Meet удивили игроков неожиданным кроссовером с интерактивным кино Detroit: Become Human. Такая коллаборация спустя столько лет после релиза творения Quantic Dream вызгла"
-  },
   {
    "ts": "2026-12-08T05:01:02.510659+00:00",
    "title": "Слухи о Persona 6 звучат всё громче",
