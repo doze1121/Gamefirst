@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-19 09:53",
   "2026-11-19 12:00",
   "2026-11-19 19:00",
   "2026-11-20 12:00",
@@ -59,7 +58,8 @@
   "2026-12-14 12:00",
   "вручную 2026-12-14 14:52",
   "2026-12-14 19:00",
-  "2026-12-15 12:00"
+  "2026-12-15 12:00",
+  "2026-12-15 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -173,15 +173,10 @@
   "https://www.nintendolife.com/#article-210436",
   "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
   "https://news.xbox.com/en-us/?p=229397",
-  "06f513b1-53b3-480b-89d8-621716646158"
+  "06f513b1-53b3-480b-89d8-621716646158",
+  "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way"
  ],
  "topics": [
-  {
-   "ts": "2026-11-28T09:01:33.073819+00:00",
-   "game": "Skate.",
-   "title": "Skate убивает боевые пропуска!",
-   "src": "Skate is dropping seasons and season passes in favor of 'regular, agile content updates'"
-  },
   {
    "ts": "2026-11-28T09:05:14.260914+00:00",
    "game": "Tomodachi Life",
@@ -415,6 +410,12 @@
    "game": "Grand Theft Auto VI",
    "title": "GTA 6 за пару месяцев с ИИ?",
    "src": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI"
+  },
+  {
+   "ts": "2026-12-15T16:04:54.902508+00:00",
+   "game": "The Witcher 4",
+   "title": "Ведьмак 4 без Геральта?",
+   "src": "Ciri is replacing Geralt in The Witcher 4, but the White Wolf isn't quite out of the picture just yet: \"We want to say that his story has ended in a way\""
   }
  ]
 }
