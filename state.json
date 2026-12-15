@@ -1,13 +1,5 @@
 {
  "ids": [
-  "qqZ5UzENKaJyu2PYkhGo5D",
-  "https://www.eurogamer.net/at-dead-of-night-2-the-great-hugo-sequel-announced",
-  "https://www.eurogamer.net/modern-warfare-4-switch-2-input-lag-digital-foundry",
-  "https://www.rockpapershotgun.com/final-fantasy-14-evercold-sets-itself-a-release-date-at-the-tail-end-of-winter-alongside-offering-a-look-at-its-second-avian-inclined-new-job",
-  "https://www.rockpapershotgun.com/it-looks-like-footage-of-a-persona-1-remake-has-leaked-and-if-its-legit-i-really-hope-you-dont-hate-the-colour-purple",
-  "https://www.eurogamer.net/borderlands-100-million-copies-gearbox",
-  "https://www.rockpapershotgun.com/you-can-make-a-vampire-hunter-whos-afraid-of-the-dark-disease-and-small-spaces-in-hunter-the-reckoning-deathwish-and-thats-surely-the-best-way-to-play",
-  "z8GzTynJThckCcAyvREogV",
   "do4FxLxP76c4W7M8Q2wnuL",
   "6RAnW2gg6Ev5Z5bH4LBwyn",
   "https://www.rockpapershotgun.com/gag-order-is-a-co-op-scp-ish-horror-shooter-about-surviving-as-best-you-can-against-some-nasty-tentacle-covered-cephalopod-creatures",
@@ -2999,10 +2991,17 @@
   "https://www.pushsquare.com/#article-210560",
   "https://www.nintendolife.com/#article-210467",
   "https://news.xbox.com/en-us/?p=229071",
-  "https://www.gematsu.com/?p=1093327"
+  "https://www.gematsu.com/?p=1093327",
+  "NFafmoXFcdzNDboMjQEtqV",
+  "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
+  "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
+  "https://www.gematsu.com/?p=1093337",
+  "https://www.gematsu.com/?p=1093334",
+  "https://www.pushsquare.com/#article-210570",
+  "https://www.nintendolife.com/#article-210571",
+  "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes"
  ],
  "titles": [
-  "Компас, которого так не хватало",
   "Doom был трехмерным или все-таки «2.5D»?",
   "Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров",
   "Студия nWay закрывается",
@@ -3021,7 +3020,8 @@
   "Ведьмак возвращается, но меч снова в чужих руках",
   "Как правильно говорить: Nvidia или Nvidia?",
   "Легендарному портативу — флагманский кремний",
-  "Даже у радиоуправляемых машинок бывают большие приключения"
+  "Даже у радиоуправляемых машинок бывают большие приключения",
+  "Г"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/wheelmates-for-ps5-xbox-series-launches-february-17-2027-alongside-dlc-the-attic-trials",
    "ts": "2026-12-15T14:15:44.357467+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Г\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+   "ts": "2026-12-15T15:45:43.354792+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-15T15:30:53.530963+00:00",
  "published": [
-  {
-   "ts": "2026-12-07T15:30:57.595506+00:00",
-   "title": "Чуть не отменили ради Switch 2",
-   "body": "Портирование ремейка Persona 4 на консоль от Nintendo едва не зашло в тупик. Разработчики из Atlus признались, что из-за технических трудностей они серьезно подумывали вообще отказаться от этой затеи, поэтому игра задерж"
-  },
   {
    "ts": "2026-12-07T17:01:08.992800+00:00",
    "title": "Кассетные монстры переезжают в Лондон",
