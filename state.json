@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208431",
-  "BTcJPWzkes3swYwUb7spSC",
-  "https://www.nintendolife.com/#article-208441",
   "de509aec-c32c-467e-8591-c8174cbbfb0c",
   "https://www.eurogamer.net/phantom-blade-zero-4-million-copies-steam-biggest-launch",
   "https://www.rockpapershotgun.com/the-sunday-papers-834",
@@ -2999,10 +2996,12 @@
   "https://www.pushsquare.com/#article-210549",
   "https://www.nintendolife.com/#article-210604",
   "https://www.gematsu.com/?p=1093396",
-  "https://www.gematsu.com/?p=1093382"
+  "https://www.gematsu.com/?p=1093382",
+  "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
+  "https://www.nintendolife.com/#article-210551",
+  "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable"
  ],
  "titles": [
-  "Чтиво на воскресенье от RPS",
   "Утечка в EVE Online: под угрозой тайны реальных игроков",
   "Неожиданный дуэт Джеймса Бонда и поп-звезды",
   "Осторожно, пацифист в деле!",
@@ -3021,7 +3020,8 @@
   "Заглядываем в далекое будущее PS5",
   "Самураи рубят капусту и рекорды",
   "Классика о роботах добралась до PC",
-  "Островной отдых с привкусом отчаяния"
+  "Островной отдых с привкусом отчаяния",
+  "Ведьмак возвращается, но меч снова в чужих руках"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/danganronpa-2x2-details-free-time-events-island-mode",
    "ts": "2026-12-15T08:15:38.999348+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Ведьмак возвращается, но меч снова в чужих руках</b>\n\nГеральт из Ривии заглянет на огонек в The Witcher 4, но поиграть за него на этот раз не дадут. CD Projekt RED делают ставку на Цири — именно она станет главной героиней новой трилогии.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
+   "ts": "2026-12-15T09:45:40.231631+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-15T09:30:51.879528+00:00",
  "published": [
-  {
-   "ts": "2026-12-07T09:30:56.733118+00:00",
-   "title": "Новая нить судьбы для тактиков",
-   "body": "Nintendo готовит масштабное обновление до версии 1.2.0 и второй набор DLC для тактической RPG Fire Emblem: Fortune's Weave на Switch 2. Долгожданные новинки поступят в продажу уже на следующей неделе, добавив в игру нема"
-  },
   {
    "ts": "2026-12-07T11:01:09.897446+00:00",
    "title": "Старые шрамы Halo",
