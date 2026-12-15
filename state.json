@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208501",
-  "https://www.eurogamer.net/sony-bend-studio-next-playstation-game-2027",
-  "https://www.rockpapershotgun.com/as-if-the-injury-descriptions-werent-already-ghastly-enough-in-dwarf-fortress-the-legendary-outpost-builder-is-getting-a-meat-biome",
-  "https://www.pushsquare.com/#article-208442",
-  "https://www.pushsquare.com/#article-208443",
-  "https://www.nintendolife.com/#article-208453",
-  "https://www.nintendolife.com/#article-208448",
   "https://www.pushsquare.com/#article-208504",
   "veSvhc49CzwLHsUhSvMEqk",
   "https://www.eurogamer.net/id-software-doing-great-losing-half-the-studio",
@@ -2999,10 +2992,16 @@
   "https://www.pushsquare.com/#article-210389",
   "https://www.nintendolife.com/#article-210587",
   "https://news.xbox.com/en-us/?p=229397",
-  "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive"
+  "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+  "5hUjJR8yqpiWY5Wf49grpg",
+  "N68ppmw7Z8R4VjEcHaD6q",
+  "D86NT2ys57WWNCYwqZvbLa",
+  "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+  "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
+  "https://www.nintendolife.com/#article-210388",
+  "https://www.gematsu.com/?p=1093561"
  ],
  "titles": [
-  "Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров",
   "Студия nWay закрывается",
   "ИИ на страже морали и глупости",
   "Halo: Campaign Evolved получила шанс на искупление",
@@ -3021,7 +3020,8 @@
   "Легендарному портативу — флагманский кремний",
   "Даже у радиоуправляемых машинок бывают большие приключения",
   "Г",
-  "Четверть терабайта под одну игру"
+  "Четверть терабайта под одну игру",
+  "Ксеноморфы заглянут на наследника гибридной консоли Nintendo"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
    "ts": "2026-12-15T17:15:42.376954+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Ксеноморфы заглянут на наследника гибридной консоли Nintendo</b>\n\nКооперативный экшен Aliens: Fireteam Elite 2 доберется до преемника Nintendo Switch 9 марта 2027 года. Вместе с цифровым релизом фанатов ждут и полноценные физические издания на картриджах.\n\n#релиз #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
+   "ts": "2026-12-15T18:45:40.566733+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-15T18:30:53.271015+00:00",
  "published": [
-  {
-   "ts": "2026-12-07T18:31:01.164165+00:00",
-   "title": "Возвращение дракона откладывается",
-   "body": "По данным надежного инсайдера Billbil-Kun, долгожданный анонс Spyro: A Realm Beyond состоится уже на этой неделе на The Game Awards. Сразу после шоу откроются предзаказы, а полноценный релиз игры запланирован лишь на мар"
-  },
   {
    "ts": "2026-12-07T20:01:04.984603+00:00",
    "title": "Машина времени в мире RPG",
