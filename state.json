@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Классика о роботах добралась до PC</b>\n\nСборник Medabots Classics Plus неожиданно заглянул на персональные компьютеры в Японии. На выбор доступны обе традиционные версии — Kabuto и Kuwagata.\n\n#релиз\n\n🎮 Первый игровой",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Medabots-Classics-PC_12-14-26.jpg",
-   "link": "https://www.gematsu.com/2026/12/medabots-classics-plus-for-pc-now-available-in-japan",
-   "ts": "2026-12-15T06:45:49.874273+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Островной отдых с привкусом отчаяния</b>\n\nSpike Chunsoft и Gemdrops поделились порцией свежих деталей о Danganronpa 2×2. Авторы подробно рассказали о том, как будут работать полюбившиеся фанатам Free Time Events и курортный режим Island Mode.\n\n#новости\n\n🎮 Первый игровой",
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Danganronpa-2x2_2026_12-14-26_007.jpg",
    "link": "https://www.gematsu.com/2026/12/danganronpa-2x2-details-free-time-events-island-mode",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-15T09:30:51.879528+00:00",
+ "last_post": "2026-12-15T11:01:07.618251+00:00",
  "published": [
   {
    "ts": "2026-12-07T11:01:09.897446+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-15T09:30:51.879528+00:00",
    "title": "Самураи рубят капусту и рекорды",
    "body": "Capcom решила отпраздновать впечатляющий рубеж: продажи Onimusha: Way Of The Sword по всему миру перешагнули отметку в два миллиона копий. В честь этого разработчики дарят всем игрокам крутые внутриигровые бонусы, включа"
+  },
+  {
+   "ts": "2026-12-15T11:01:07.618251+00:00",
+   "title": "Классика о роботах добралась до PC",
+   "body": "Сборник Medabots Classics Plus неожиданно заглянул на персональные компьютеры в Японии. На выбор доступны обе традиционные версии — Kabuto и Kuwagata."
   }
  ],
  "last_digest": "2026-W50"
