@@ -1,17 +1,5 @@
 {
  "ids": [
-  "4Qfu9HAvpneB5KXLQbHqwX",
-  "https://www.gematsu.com/?p=1087075",
-  "https://www.gematsu.com/?p=1087121",
-  "1409e676-dda6-4e45-87c9-9d7cebe1252f",
-  "TWYXfaPgdqEhqgpS9xpMmE",
-  "qCRFcah5a5J55S8MviV2Bn",
-  "gVauvFh355j7oXgC97aGyP",
-  "kzGubLrePqZNL37YGhPeSi",
-  "https://www.eurogamer.net/persona-1-remake-be-your-true-mind-leak",
-  "https://www.gematsu.com/?p=1087051",
-  "GFQK7C644XqEhCekagCvGT",
-  "KN3Zi6WJWYE995gtvt4YfT",
   "qqZ5UzENKaJyu2PYkhGo5D",
   "https://www.eurogamer.net/at-dead-of-night-2-the-great-hugo-sequel-announced",
   "https://www.eurogamer.net/modern-warfare-4-switch-2-input-lag-digital-foundry",
@@ -2999,10 +2987,21 @@
   "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
   "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
   "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved",
-  "ZqBZoy8CZJkznDjscn6XFX"
+  "ZqBZoy8CZJkznDjscn6XFX",
+  "AMHMHnegnKRuQJEaofy9Yg",
+  "nxg6Szvgkf4a4qWLdEKsS",
+  "DKfFfV7FVBa7vwifyBTxAE",
+  "RthMpopm4hnj3ivAuWHFr3",
+  "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
+  "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
+  "https://www.gematsu.com/?p=1093321",
+  "https://www.gematsu.com/?p=1076195",
+  "https://www.pushsquare.com/#article-210560",
+  "https://www.nintendolife.com/#article-210467",
+  "https://news.xbox.com/en-us/?p=229071",
+  "https://www.gematsu.com/?p=1093327"
  ],
  "titles": [
-  "Осторожно, пацифист в деле!",
   "Компас, которого так не хватало",
   "Doom был трехмерным или все-таки «2.5D»?",
   "Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров",
@@ -3021,7 +3020,8 @@
   "Островной отдых с привкусом отчаяния",
   "Ведьмак возвращается, но меч снова в чужих руках",
   "Как правильно говорить: Nvidia или Nvidia?",
-  "Легендарному портативу — флагманский кремний"
+  "Легендарному портативу — флагманский кремний",
+  "Даже у радиоуправляемых машинок бывают большие приключения"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
    "ts": "2026-12-15T12:45:39.054912+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Даже у радиоуправляемых машинок бывают большие приключения</b>\n\nКооперативный экшен WheelMates до\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wheel-Mates-Consoles_12-14-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/wheelmates-for-ps5-xbox-series-launches-february-17-2027-alongside-dlc-the-attic-trials",
+   "ts": "2026-12-15T14:15:44.357467+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-15T14:01:06.888680+00:00",
  "published": [
-  {
-   "ts": "2026-12-07T14:01:09.851763+00:00",
-   "title": "Дикие места вместо тихой рыбалки",
-   "body": "Авторы расслабленного симулятора Cast n Chill анонсировали сиквел с говорящим названием Wild n Chill. Разработчики из Wombat Brawler сменили удочки на выживание в пиксельном лесу, где можно охотиться, собирать ресурсы и "
-  },
   {
    "ts": "2026-12-07T15:30:57.595506+00:00",
    "title": "Чуть не отменили ради Switch 2",
