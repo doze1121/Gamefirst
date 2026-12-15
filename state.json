@@ -1,10 +1,5 @@
 {
  "ids": [
-  "de509aec-c32c-467e-8591-c8174cbbfb0c",
-  "https://www.eurogamer.net/phantom-blade-zero-4-million-copies-steam-biggest-launch",
-  "https://www.rockpapershotgun.com/the-sunday-papers-834",
-  "https://www.nintendolife.com/#article-208376",
-  "https://www.pushsquare.com/#article-208447",
   "e001e8fb-ebc7-44e8-9c40-a365a019fbb4",
   "https://www.rockpapershotgun.com/delve-into-a-deep-underground-facility-full-of-secrets-and-horrors-in-the-latest-fallout-4-quest-mod-from-the-commonwealth-story-expansion-project",
   "50271e53-382d-475e-a3fd-4bce2a39cd76",
@@ -2999,10 +2994,14 @@
   "https://www.gematsu.com/?p=1093382",
   "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
   "https://www.nintendolife.com/#article-210551",
-  "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable"
+  "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
+  "JzFfxkABMvgnWMb2cBg2wY",
+  "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+  "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
+  "https://www.gematsu.com/?p=1093315",
+  "Y56u5yvt2MRVnpbNW9ziAn"
  ],
  "titles": [
-  "Утечка в EVE Online: под угрозой тайны реальных игроков",
   "Неожиданный дуэт Джеймса Бонда и поп-звезды",
   "Осторожно, пацифист в деле!",
   "Компас, которого так не хватало",
@@ -3021,7 +3020,8 @@
   "Самураи рубят капусту и рекорды",
   "Классика о роботах добралась до PC",
   "Островной отдых с привкусом отчаяния",
-  "Ведьмак возвращается, но меч снова в чужих руках"
+  "Ведьмак возвращается, но меч снова в чужих руках",
+  "Как правильно говорить: Nvidia или Nvidia?"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
    "ts": "2026-12-15T09:45:40.231631+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Как правильно говорить: Nvidia или Nvidia?</b>\n\nКомпания официально разъяснила правильное произношение своего бренда. Поводом стали американские конгрессмены, которые постоянно путались в названиях во время выступлений Дженсена Хуанга.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/tnVBJSEsdRiz5SYJ6bjDAL-1690-80.png",
+   "link": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
+   "ts": "2026-12-15T11:15:43.534935+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-15T11:01:07.618251+00:00",
  "published": [
-  {
-   "ts": "2026-12-07T11:01:09.897446+00:00",
-   "title": "Старые шрамы Halo",
-   "body": "Один из создателей серии Halo Маркус Лехто заявил, что готов помочь студии Methodical Games с разработкой новой части, если авторы позовут. Напомним, сейчас за франшизу отвечают Xbox и новое подразделение, так что ветера"
-  },
   {
    "ts": "2026-12-07T12:30:55.134071+00:00",
    "title": "Гоити Суда возвращается к корням",
