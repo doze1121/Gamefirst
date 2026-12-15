@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Ведьмак возвращается, но меч снова в чужих руках</b>\n\nГеральт из Ривии заглянет на огонек в The Witcher 4, но поиграть за него на этот раз не дадут. CD Projekt RED делают ставку на Цири — именно она станет главной героиней новой трилогии.\n\n#анонс\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
-   "ts": "2026-12-15T09:45:40.231631+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Как правильно говорить: Nvidia или Nvidia?</b>\n\nКомпания официально разъяснила правильное произношение своего бренда. Поводом стали американские конгрессмены, которые постоянно путались в названиях во время выступлений Дженсена Хуанга.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/tnVBJSEsdRiz5SYJ6bjDAL-1690-80.png",
    "link": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-15T12:31:03.503945+00:00",
+ "last_post": "2026-12-15T14:01:06.888680+00:00",
  "published": [
   {
    "ts": "2026-12-07T14:01:09.851763+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-15T12:31:03.503945+00:00",
    "title": "Островной отдых с привкусом отчаяния",
    "body": "Spike Chunsoft и Gemdrops поделились порцией свежих деталей о Danganronpa 2×2. Авторы подробно рассказали о том, как будут работать полюбившиеся фанатам Free Time Events и курортный режим Island Mode."
+  },
+  {
+   "ts": "2026-12-15T14:01:06.888680+00:00",
+   "title": "Ведьмак возвращается, но меч снова в чужих руках",
+   "body": "Геральт из Ривии заглянет на огонек в The Witcher 4, но поиграть за него на этот раз не дадут. CD Projekt RED делают ставку на Цири — именно она станет главной героиней новой трилогии."
   }
  ],
  "last_digest": "2026-W50"
