@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Как правильно говорить: Nvidia или Nvidia?</b>\n\nКомпания официально разъяснила правильное произношение своего бренда. Поводом стали американские конгрессмены, которые постоянно путались в названиях во время выступлений Дженсена Хуанга.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/tnVBJSEsdRiz5SYJ6bjDAL-1690-80.png",
-   "link": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
-   "ts": "2026-12-15T11:15:43.534935+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Легендарному портативу — флагманский кремний</b>\n\nПо слухам, Lenovo Legion Go второго поколения получит топовый мобильный процессор от Intel. Железо обещает быть мощным, но главный вопрос упирается в ценник, который может сильно расстроить фанатов.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/Mtd9KE9GGKAYgcADYHEt2L-1920-80.jpg",
    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-15T14:01:06.888680+00:00",
+ "last_post": "2026-12-15T15:30:53.530963+00:00",
  "published": [
   {
    "ts": "2026-12-07T15:30:57.595506+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-15T14:01:06.888680+00:00",
    "title": "Ведьмак возвращается, но меч снова в чужих руках",
    "body": "Геральт из Ривии заглянет на огонек в The Witcher 4, но поиграть за него на этот раз не дадут. CD Projekt RED делают ставку на Цири — именно она станет главной героиней новой трилогии."
+  },
+  {
+   "ts": "2026-12-15T15:30:53.530963+00:00",
+   "title": "Как правильно говорить: Nvidia или Nvidia?",
+   "body": "Компания официально разъяснила правильное произношение своего бренда. Поводом стали американские конгрессмены, которые постоянно путались в названиях во время выступлений Дженсена Хуанга."
   }
  ],
  "last_digest": "2026-W50"
