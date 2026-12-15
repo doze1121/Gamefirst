@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-18 21:35",
   "вручную 2026-11-19 09:53",
   "2026-11-19 12:00",
   "2026-11-19 19:00",
@@ -59,7 +58,8 @@
   "2026-12-13 19:00",
   "2026-12-14 12:00",
   "вручную 2026-12-14 14:52",
-  "2026-12-14 19:00"
+  "2026-12-14 19:00",
+  "2026-12-15 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -172,15 +172,10 @@
   "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
   "https://www.nintendolife.com/#article-210436",
   "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-  "https://news.xbox.com/en-us/?p=229397"
+  "https://news.xbox.com/en-us/?p=229397",
+  "06f513b1-53b3-480b-89d8-621716646158"
  ],
  "topics": [
-  {
-   "ts": "2026-11-27T16:01:25.709583+00:00",
-   "game": "Hollow Knight: Silksong",
-   "title": "Silksong получает DLC Sea of Sorrow!",
-   "src": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\""
-  },
   {
    "ts": "2026-11-28T09:01:33.073819+00:00",
    "game": "Skate.",
@@ -414,6 +409,12 @@
    "game": "Star Wars: Knights of the Old Republic",
    "title": "Возвращение KOTOR: ремейк легенды!",
    "src": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake"
+  },
+  {
+   "ts": "2026-12-15T09:01:23.961368+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 за пару месяцев с ИИ?",
+   "src": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI"
   }
  ]
 }
