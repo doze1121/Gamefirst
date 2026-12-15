@@ -1,6 +1,5 @@
 {
  "ids": [
-  "cafaecab-0ca4-43e1-bf03-78bcf9869995",
   "gwidcaqSkGnVwRY9kimzMJ",
   "https://www.pushsquare.com/#article-208431",
   "BTcJPWzkes3swYwUb7spSC",
@@ -2999,10 +2998,10 @@
   "xYuyJTfqLtkwVHyrXdEMqY",
   "qSZRT8a7RtttyQvS8FbKUh",
   "https://www.pushsquare.com/#article-210549",
-  "https://www.nintendolife.com/#article-210604"
+  "https://www.nintendolife.com/#article-210604",
+  "https://www.gematsu.com/?p=1093396"
  ],
  "titles": [
-  "Историческая стратегия уходит в юбилейный отрыв",
   "Паутина в стиле Marvel доберется до NTE",
   "Чтиво на воскресенье от RPS",
   "Утечка в EVE Online: под угрозой тайны реальных игроков",
@@ -3021,7 +3020,8 @@
   "Чистка eShop от цифрового мусора",
   "Мечтать не вредно, но амбиции впечатляют",
   "Заглядываем в далекое будущее PS5",
-  "Самураи рубят капусту и рекорды"
+  "Самураи рубят капусту и рекорды",
+  "Классика о роботах добралась до PC"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/43fdc056542fc/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items",
    "ts": "2026-12-15T05:15:46.860219+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Классика о роботах добралась до PC</b>\n\nСборник Medabots Classics Plus неожиданно заглянул на персональные компьютеры в Японии. На выбор доступны обе традиционные версии — Kabuto и Kuwagata.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Medabots-Classics-PC_12-14-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/medabots-classics-plus-for-pc-now-available-in-japan",
+   "ts": "2026-12-15T06:45:49.874273+00:00",
    "tries": 0
   }
  ],
