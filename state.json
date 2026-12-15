@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Даже у радиоуправляемых машинок бывают большие приключения</b>\n\nКооперативный экшен WheelMates до\n\n🎮 Первый игровой",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wheel-Mates-Consoles_12-14-26.jpg",
-   "link": "https://www.gematsu.com/2026/12/wheelmates-for-ps5-xbox-series-launches-february-17-2027-alongside-dlc-the-attic-trials",
-   "ts": "2026-12-15T14:15:44.357467+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Г\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-15T17:01:08.099826+00:00",
+ "last_post": "2026-12-15T18:30:53.271015+00:00",
  "published": [
   {
    "ts": "2026-12-07T18:31:01.164165+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-15T17:01:08.099826+00:00",
    "title": "Легендарному портативу — флагманский кремний",
    "body": "По слухам, Lenovo Legion Go второго поколения получит топовый мобильный процессор от Intel. Железо обещает быть мощным, но главный вопрос упирается в ценник, который может сильно расстроить фанатов."
+  },
+  {
+   "ts": "2026-12-15T18:30:53.271015+00:00",
+   "title": "Даже у радиоуправляемых машинок бывают большие приключения",
+   "body": "Кооперативный экшен WheelMates до"
   }
  ],
  "last_digest": "2026-W50"
