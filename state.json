@@ -1,14 +1,5 @@
 {
  "ids": [
-  "do4FxLxP76c4W7M8Q2wnuL",
-  "6RAnW2gg6Ev5Z5bH4LBwyn",
-  "https://www.rockpapershotgun.com/gag-order-is-a-co-op-scp-ish-horror-shooter-about-surviving-as-best-you-can-against-some-nasty-tentacle-covered-cephalopod-creatures",
-  "https://www.rockpapershotgun.com/dune-awakenings-seasonally-appropriate-blood-and-ice-expansion-gets-a-december-release-date-and-in-a-plus-for-preservation-an-offline-mode-this-month",
-  "https://www.gematsu.com/?p=1086998",
-  "https://www.gematsu.com/?p=1087083",
-  "https://www.pushsquare.com/#article-208440",
-  "https://www.nintendolife.com/#article-208500",
-  "https://www.nintendolife.com/#article-208502",
   "https://www.nintendolife.com/#article-208501",
   "https://www.eurogamer.net/sony-bend-studio-next-playstation-game-2027",
   "https://www.rockpapershotgun.com/as-if-the-injury-descriptions-werent-already-ghastly-enough-in-dwarf-fortress-the-legendary-outpost-builder-is-getting-a-meat-biome",
@@ -2999,10 +2990,18 @@
   "https://www.gematsu.com/?p=1093334",
   "https://www.pushsquare.com/#article-210570",
   "https://www.nintendolife.com/#article-210571",
-  "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes"
+  "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+  "44Wycx7nhTcghGZABW9vQ9",
+  "XgQvbJ4fzKMXUPeKqvVW8P",
+  "https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
+  "https://www.rockpapershotgun.com/sea-of-sorrow-is-an-excitingly-unorthodox-side-voyage-for-hollow-knight-silksong-despite-serving-the-tyranny-of-fishing-minigames",
+  "https://www.pushsquare.com/#article-210584",
+  "https://www.pushsquare.com/#article-210389",
+  "https://www.nintendolife.com/#article-210587",
+  "https://news.xbox.com/en-us/?p=229397",
+  "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive"
  ],
  "titles": [
-  "Doom был трехмерным или все-таки «2.5D»?",
   "Стимпанк без романтики: почему технологии в Thief пугают сильнее монстров",
   "Студия nWay закрывается",
   "ИИ на страже морали и глупости",
@@ -3021,7 +3020,8 @@
   "Как правильно говорить: Nvidia или Nvidia?",
   "Легендарному портативу — флагманский кремний",
   "Даже у радиоуправляемых машинок бывают большие приключения",
-  "Г"
+  "Г",
+  "Четверть терабайта под одну игру"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
    "ts": "2026-12-15T15:45:43.354792+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Четверть терабайта под одну игру</b>\n\nФинал трилогии Final Fantasy VII с подзаголовком Revelation потребует аж 250 GB на SSD — это больше, чем у GTA 6. На фоне постоянного роста цен на память такое требование выглядит настоящим издевательством со стороны «современных Шинра».\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Cloud_8PlOAkd.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+   "ts": "2026-12-15T17:15:42.376954+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-15T17:01:08.099826+00:00",
  "published": [
-  {
-   "ts": "2026-12-07T17:01:08.992800+00:00",
-   "title": "Кассетные монстры переезжают в Лондон",
-   "body": "Сиквел пиксельной RPG Cassette Beasts с подзаголовком 2002 заглянет на Switch 2 уже 4 марта 2027 года. Полноценное продолжение сменит тропический Нью-Виррал на мрачный британский Ноднол, добавит свежих"
-  },
   {
    "ts": "2026-12-07T18:31:01.164165+00:00",
    "title": "Возвращение дракона откладывается",
