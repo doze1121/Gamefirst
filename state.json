@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Г\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
-   "ts": "2026-12-15T15:45:43.354792+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Четверть терабайта под одну игру</b>\n\nФинал трилогии Final Fantasy VII с подзаголовком Revelation потребует аж 250 GB на SSD — это больше, чем у GTA 6. На фоне постоянного роста цен на память такое требование выглядит настоящим издевательством со стороны «современных Шинра».\n\n#новости\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/Cloud_8PlOAkd.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-15T18:30:53.271015+00:00",
+ "last_post": "2026-12-15T20:01:03.524232+00:00",
  "published": [
   {
    "ts": "2026-12-07T20:01:04.984603+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-15T18:30:53.271015+00:00",
    "title": "Даже у радиоуправляемых машинок бывают большие приключения",
    "body": "Кооперативный экшен WheelMates до"
+  },
+  {
+   "ts": "2026-12-15T20:01:03.524232+00:00",
+   "title": "Г",
+   "body": ""
   }
  ],
  "last_digest": "2026-W50"
