@@ -1,6 +1,5 @@
 {
  "ids": [
-  "gwidcaqSkGnVwRY9kimzMJ",
   "https://www.pushsquare.com/#article-208431",
   "BTcJPWzkes3swYwUb7spSC",
   "https://www.nintendolife.com/#article-208441",
@@ -2999,10 +2998,10 @@
   "qSZRT8a7RtttyQvS8FbKUh",
   "https://www.pushsquare.com/#article-210549",
   "https://www.nintendolife.com/#article-210604",
-  "https://www.gematsu.com/?p=1093396"
+  "https://www.gematsu.com/?p=1093396",
+  "https://www.gematsu.com/?p=1093382"
  ],
  "titles": [
-  "Паутина в стиле Marvel доберется до NTE",
   "Чтиво на воскресенье от RPS",
   "Утечка в EVE Online: под угрозой тайны реальных игроков",
   "Неожиданный дуэт Джеймса Бонда и поп-звезды",
@@ -3021,7 +3020,8 @@
   "Мечтать не вредно, но амбиции впечатляют",
   "Заглядываем в далекое будущее PS5",
   "Самураи рубят капусту и рекорды",
-  "Классика о роботах добралась до PC"
+  "Классика о роботах добралась до PC",
+  "Островной отдых с привкусом отчаяния"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/medabots-classics-plus-for-pc-now-available-in-japan",
    "ts": "2026-12-15T06:45:49.874273+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Островной отдых с привкусом отчаяния</b>\n\nSpike Chunsoft и Gemdrops поделились порцией свежих деталей о Danganronpa 2×2. Авторы подробно рассказали о том, как будут работать полюбившиеся фанатам Free Time Events и курортный режим Island Mode.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Danganronpa-2x2_2026_12-14-26_007.jpg",
+   "link": "https://www.gematsu.com/2026/12/danganronpa-2x2-details-free-time-events-island-mode",
+   "ts": "2026-12-15T08:15:38.999348+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-15T08:01:03.272283+00:00",
  "published": [
-  {
-   "ts": "2026-12-07T08:01:07.658201+00:00",
-   "title": "Тень GTA 6 и цифровая засуха",
-   "body": "Ноябрь в Steam впервые уступил прошлогоднему — геймеры явно приберегли силы и деньги. Пока 83 процента новинок не смогли собрать даже десяток игроков одновременно, сама платформа уверенно идет к новому абсолютному рекорд"
-  },
   {
    "ts": "2026-12-07T09:30:56.733118+00:00",
    "title": "Новая нить судьбы для тактиков",
