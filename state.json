@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Бумеранг вернулся не туда</b>\n\nИнди-студия Cranky Watermelon сняла с продажи в Xbox store свою популярную игру Boomerang Fu. Разработчики пошли на этот шаг из солидарности с движением BDS и призывом бойкотировать продукцию Microsoft из-за связей компании с военными контрактами в Израиле.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/Cranky-Watermelon.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
-   "ts": "2026-12-16T14:15:40.521871+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Долгая дорога к звездной роли</b>\n\nМэттью Мерсер рассказал, что его дебют в Warframe состоялся благодаря долгому знакомству и общению с креативным директором Ребеккой Форд. Актер признался, что сразу захотел стать частью этого проекта, как только познакомился с командой.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/p3wSvbTG6GrZHFzmGs7Vvc-1920-80.png",
    "link": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-16T17:01:11.863306+00:00",
+ "last_post": "2026-12-16T18:30:57.907871+00:00",
  "published": [
   {
    "ts": "2026-12-08T18:30:59.626027+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-16T17:01:11.863306+00:00",
    "title": "Работы над ошибками в PoE 2",
    "body": "Прошло меньше недели с релиза версии 1.0 Path of Exile 2, а Grinding Gear Games уже готовят первый крупный патч. Разработчики подкрутят баланс классов Shadow и Duelist, а также изменят специфичный режим Conqueror's Leagu"
+  },
+  {
+   "ts": "2026-12-16T18:30:57.907871+00:00",
+   "title": "Бумеранг вернулся не туда",
+   "body": "Инди-студия Cranky Watermelon сняла с продажи в Xbox store свою популярную игру Boomerang Fu. Разработчики пошли на этот шаг из солидарности с движением BDS и призывом бойкотировать продукцию Microsoft из-за связей компа"
   }
  ],
  "last_digest": "2026-W50"
