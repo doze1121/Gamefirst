@@ -1,13 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208581",
-  "https://www.nintendolife.com/#article-208583",
-  "https://www.pushsquare.com/#article-208471",
-  "https://www.eurogamer.net/arkane-studios-ubisoft-interested-buyers",
-  "Fpu2zhkMsU5kEX6bHC4o7A",
-  "https://www.eurogamer.net/control-resonant-remedy-revenue-leaps",
-  "https://www.rockpapershotgun.com/itchio-will-soon-let-you-filter-games-with-genai-disclosures-out-of-your-search-results-on-the-site-after-admitting-it-was-previously-critically-lacking",
-  "https://www.gematsu.com/?p=1087188",
   "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-remake-review",
   "https://www.rockpapershotgun.com/smash-hit-cyberpunk-storekeeper-probably-stolen-was-originally-a-different-non-cyberpunk-game-that-seemed-destined-to-sink-without-trace",
   "iLU4z2HoXnLyFMB67GTJNK",
@@ -2999,10 +2991,17 @@
   "https://www.nintendolife.com/#article-210650",
   "https://www.nintendolife.com/#article-210589",
   "https://news.xbox.com/en-us/?p=228691",
-  "https://www.pushsquare.com/#article-210682"
+  "https://www.pushsquare.com/#article-210682",
+  "vuyzDveW3KR4fobMAhcup3",
+  "K6HwM5TtWbjDEGaQ9SWYM3",
+  "dw5REKMPoHXwfdvZ8Dg9kN",
+  "CoBbKcJim6yJueoEumAEr7",
+  "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia",
+  "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
+  "https://www.nintendolife.com/#article-210652",
+  "https://www.gematsu.com/?p=1093699"
  ],
  "titles": [
-  "Самураи рубят капусту и рекорды",
   "Классика о роботах добралась до PC",
   "Островной отдых с привкусом отчаяния",
   "Ведьмак возвращается, но меч снова в чужих руках",
@@ -3021,7 +3020,8 @@
   "Работы над ошибками в PoE 2",
   "Бумеранг вернулся не туда",
   "Долгая дорога к звездной роли",
-  "Профессор Лейтон впервые заглянул на PlayStation"
+  "Профессор Лейтон впервые заглянул на PlayStation",
+  "Bungie решила дать игрокам шанс оценить Marathon бесплатно"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
    "ts": "2026-12-16T17:15:49.723628+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Bungie решила дать игрокам шанс оценить Marathon бесплатно</b>\n\nАвторы готовят специальное издание Free Starter Edition, которое станет доступно одновременно с релизом шутера. Похоже, студия надеется привлечь максимум внимания к своему новому проекту\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marathon-F2P_12-16-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
+   "ts": "2026-12-16T18:45:41.242478+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-16T18:30:57.907871+00:00",
  "published": [
-  {
-   "ts": "2026-12-08T18:30:59.626027+00:00",
-   "title": "Знакомые лица на утечке",
-   "body": "В сети появились якобы скриншоты многострадального ремейка KOTOR от студии Aspyr. Судя по утечке, фанатов ждет аккуратное возвращение к истокам: на кадрах уже заметили культовых Бастилу и дроида HK-47."
-  },
   {
    "ts": "2026-12-08T20:01:03.918846+00:00",
    "title": "Грандиозный финал — это только начало",
