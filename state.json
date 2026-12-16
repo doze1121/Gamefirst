@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208489",
-  "https://www.nintendolife.com/#article-208140",
-  "https://news.xbox.com/en-us/?p=227885",
-  "btigCHfLYryvRSw6WZSwy",
-  "qdvc8rYX4qH7qtD2grgwK",
-  "n3sDD4NvYxu5cohy25Fqdn",
-  "https://www.eurogamer.net/nintendo-fast-travel-legend-of-zelda-ocarina-of-time-remake",
   "https://www.rockpapershotgun.com/fix-up-towering-robots-while-battle-rages-outside-in-bay-12-mech-repair-a-first-person-job-sim-with-some-handsome-heavy-duty-analog-tech",
   "https://www.gematsu.com/?p=1087068",
   "https://www.gematsu.com/?p=1087067",
@@ -2999,10 +2992,16 @@
   "https://www.pushsquare.com/#article-210626",
   "https://www.pushsquare.com/#article-210623",
   "https://www.nintendolife.com/#article-210311",
-  "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode"
+  "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
+  "hmRgYGAieys7RwKJuxRHwm",
+  "bkSMHLaZWqbuXhQVKv2qcT",
+  "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
+  "https://www.nintendolife.com/#article-92127",
+  "https://www.nintendolife.com/#article-210631",
+  "SQoQ85rpcmuFrsaCMBrg3E",
+  "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games"
  ],
  "titles": [
-  "Чистка eShop от цифрового мусора",
   "Мечтать не вредно, но амбиции впечатляют",
   "Заглядываем в далекое будущее PS5",
   "Самураи рубят капусту и рекорды",
@@ -3021,7 +3020,8 @@
   "Меха-драки доберутся до PS5 к концу года",
   "Боги с характером и подвохом",
   "Могучие рейнджеры остались без своей студии",
-  "Работы над ошибками в PoE 2"
+  "Работы над ошибками в PoE 2",
+  "Бумеранг вернулся не туда"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/path-of-exile-2-release-date.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
    "ts": "2026-12-16T12:45:38.008944+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Бумеранг вернулся не туда</b>\n\nИнди-студия Cranky Watermelon сняла с продажи в Xbox store свою популярную игру Boomerang Fu. Разработчики пошли на этот шаг из солидарности с движением BDS и призывом бойкотировать продукцию Microsoft из-за связей компании с военными контрактами в Израиле.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Cranky-Watermelon.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
+   "ts": "2026-12-16T14:15:40.521871+00:00",
    "tries": 0
   }
  ],
