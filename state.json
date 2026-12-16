@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208466",
-  "https://www.pushsquare.com/#article-208467",
-  "https://www.nintendolife.com/#article-207986",
   "kfhMkcuVjUU3k2auQz8kNi",
   "https://www.eurogamer.net/world-of-warcraft-forever-first-person-mod-rpg",
   "https://www.eurogamer.net/anthropic-claude-generative-ai-game-clones-update",
@@ -2999,10 +2996,12 @@
   "https://news.xbox.com/en-us/?p=229423",
   "https://www.gematsu.com/?p=1093514",
   "https://www.nintendolife.com/#article-210661",
-  "https://www.gematsu.com/?p=1089913"
+  "https://www.gematsu.com/?p=1089913",
+  "https://www.pushsquare.com/#article-167762",
+  "https://www.nintendolife.com/#article-210610",
+  "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions"
  ],
  "titles": [
-  "Sapphire готовит кошельки к худшему",
   "Учим японский прямо в подземельях",
   "Доктор Дум готовится к премьере «Мстителей»",
   "Чистка eShop от цифрового мусора",
@@ -3021,7 +3020,8 @@
   "Ирония судьбы от создателя Garry's Mod",
   "Кооперативный мозг на двоих",
   "Pragmata берет новые вершины",
-  "Меха-драки доберутся до PS5 к концу года"
+  "Меха-драки доберутся до PS5 к концу года",
+  "Боги с характером и подвохом"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/iron-saga-vs-for-ps5-launches-december-18",
    "ts": "2026-12-16T08:15:43.820331+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Боги с характером и подвохом</b>\n\nВ Fire Emblem: Fortunes Weave стартовало второе обновление сезонного пропуска. Оно добавляет в игру трех мощных божеств — Аврору, Смирноса и Юру, которых теперь можно брать в бой. Правда, разработчики приготовили для игроков неприятный сюрприз, меняющий правила найма.\n\n#релиз #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
+   "ts": "2026-12-16T09:45:50.981136+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-16T09:30:54.490478+00:00",
  "published": [
-  {
-   "ts": "2026-12-08T09:30:55.086238+00:00",
-   "title": "Сек",
-   "body": ""
-  },
   {
    "ts": "2026-12-08T11:01:09.098975+00:00",
    "title": "Охота за бонусами открыта",
