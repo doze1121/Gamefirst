@@ -1,16 +1,5 @@
 {
  "ids": [
-  "kfhMkcuVjUU3k2auQz8kNi",
-  "https://www.eurogamer.net/world-of-warcraft-forever-first-person-mod-rpg",
-  "https://www.eurogamer.net/anthropic-claude-generative-ai-game-clones-update",
-  "https://www.gematsu.com/?p=1087104",
-  "https://www.gematsu.com/?p=1087100",
-  "https://www.gematsu.com/?p=1087095",
-  "https://www.pushsquare.com/#article-208473",
-  "https://www.nintendolife.com/#article-208479",
-  "https://www.nintendolife.com/#article-208475",
-  "pzHWeSYvtNNTeyiD3kdKYB",
-  "https://www.eurogamer.net/grand-theft-auto-6-pre-load-date",
   "HzPQU4Tteiw3wvwxhJDYfA",
   "zZTmrCiK6zVbPRjPVzXiz3",
   "pQqmVpTJg6RryrZJqgBdCT",
@@ -2999,10 +2988,20 @@
   "https://www.gematsu.com/?p=1089913",
   "https://www.pushsquare.com/#article-167762",
   "https://www.nintendolife.com/#article-210610",
-  "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions"
+  "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
+  "4phFTcuTvySCkCCnNxVbxH",
+  "JCyphpAJbg8uouTXQVWN6U",
+  "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+  "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
+  "https://www.gematsu.com/?p=1093435",
+  "https://www.gematsu.com/?p=1093344",
+  "https://www.gematsu.com/?p=1093370",
+  "https://www.gematsu.com/?p=1093448",
+  "https://www.pushsquare.com/#article-210562",
+  "https://www.nintendolife.com/#article-210612",
+  "https://www.rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them"
  ],
  "titles": [
-  "Учим японский прямо в подземельях",
   "Доктор Дум готовится к премьере «Мстителей»",
   "Чистка eShop от цифрового мусора",
   "Мечтать не вредно, но амбиции впечатляют",
@@ -3021,7 +3020,8 @@
   "Кооперативный мозг на двоих",
   "Pragmata берет новые вершины",
   "Меха-драки доберутся до PS5 к концу года",
-  "Боги с характером и подвохом"
+  "Боги с характером и подвохом",
+  "Могучие рейнджеры остались без своей студии"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
    "ts": "2026-12-16T09:45:50.981136+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Могучие рейнджеры остались без своей студии</b>\n\nСтудия nWay закрывается после 15 лет работы. Разработчики известны по файтингам Power Rangers: Battle for the Grid и Legacy Wars. Вместе со студией прекратят работу и все их мультиплеерные проекты.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Battle-for-the-Grid.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them",
+   "ts": "2026-12-16T11:15:43.410912+00:00",
    "tries": 0
   }
  ],
