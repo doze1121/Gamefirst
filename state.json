@@ -1,15 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/fix-up-towering-robots-while-battle-rages-outside-in-bay-12-mech-repair-a-first-person-job-sim-with-some-handsome-heavy-duty-analog-tech",
-  "https://www.gematsu.com/?p=1087068",
-  "https://www.gematsu.com/?p=1087067",
-  "https://www.gematsu.com/?p=1087041",
-  "https://www.gematsu.com/?p=1087058",
-  "https://www.gematsu.com/?p=1087062",
-  "https://www.gematsu.com/?p=1087023",
-  "https://www.gematsu.com/?p=1087066",
-  "https://www.gematsu.com/?p=1087044",
-  "https://www.gematsu.com/?p=1087015",
   "https://www.pushsquare.com/#article-207812",
   "https://news.xbox.com/en-us/?p=227812",
   "https://www.rockpapershotgun.com/have-you-played-atuel",
@@ -2999,10 +2989,19 @@
   "https://www.nintendolife.com/#article-92127",
   "https://www.nintendolife.com/#article-210631",
   "SQoQ85rpcmuFrsaCMBrg3E",
-  "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games"
+  "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
+  "g9rCwMWzqtY5ah852zVStd",
+  "https://www.rockpapershotgun.com/street-fighter-v-is-back-online-after-a-month-of-its-online-functionality-being-knocked-out-with-the-game-available-for-purchase-and-online-matchmaking-once-more",
+  "https://www.rockpapershotgun.com/build-a-weapons-factory-on-a-mechs-back-to-fend-off-hordes-of-space-bugs-in-crawlers-a-game-of-frenzied-optimisation",
+  "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
+  "https://www.gematsu.com/?p=1093500",
+  "https://www.pushsquare.com/#article-210563",
+  "https://www.pushsquare.com/#article-210632",
+  "https://www.nintendolife.com/#article-210634",
+  "https://news.xbox.com/en-us/?p=228956",
+  "n4N8esooypSdW6A5NREjk9"
  ],
  "titles": [
-  "Мечтать не вредно, но амбиции впечатляют",
   "Заглядываем в далекое будущее PS5",
   "Самураи рубят капусту и рекорды",
   "Классика о роботах добралась до PC",
@@ -3021,7 +3020,8 @@
   "Боги с характером и подвохом",
   "Могучие рейнджеры остались без своей студии",
   "Работы над ошибками в PoE 2",
-  "Бумеранг вернулся не туда"
+  "Бумеранг вернулся не туда",
+  "Долгая дорога к звездной роли"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
    "ts": "2026-12-16T14:15:40.521871+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Долгая дорога к звездной роли</b>\n\nМэттью Мерсер рассказал, что его дебют в Warframe состоялся благодаря долгому знакомству и общению с креативным директором Ребеккой Форд. Актер признался, что сразу захотел стать частью этого проекта, как только познакомился с командой.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/p3wSvbTG6GrZHFzmGs7Vvc-1920-80.png",
+   "link": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
+   "ts": "2026-12-16T15:45:36.967567+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-16T15:30:58.852352+00:00",
  "published": [
-  {
-   "ts": "2026-12-08T15:31:03.558147+00:00",
-   "title": "Новая порция зомби-апокалипсиса уже на подходе",
-   "body": "Turtle Rock Studios, похоже, вовсю готовится к анонсу Back 4 Blood 2. В базе данных SteamDB заметили закрытый бета-тест сиквела с полноценным ключевым артом, так что утечка выглядит максимально правдоподобно. Полноценный"
-  },
   {
    "ts": "2026-12-08T17:01:08.643050+00:00",
    "title": "Дыра в старом движке",
