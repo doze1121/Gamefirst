@@ -1,18 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/id-software-doing-great-losing-half-the-studio",
-  "https://www.eurogamer.net/soulframe-open-prelude-date-verse-of-the-veillands",
-  "https://www.rockpapershotgun.com/skyblivion-modders-reveal-a-former-volunteer-is-threatening-to-sue-for-damages-upwards-of-30000-over-work-on-the-unofficial-oblivion-remake-project",
-  "https://www.pushsquare.com/#article-208465",
-  "https://www.pushsquare.com/#article-208457",
-  "https://www.pushsquare.com/#article-208452",
-  "https://www.pushsquare.com/#article-207929",
-  "https://www.nintendolife.com/#article-208461",
-  "https://www.nintendolife.com/#article-208459",
-  "https://www.rockpapershotgun.com/arc-raiders-devs-embark-insist-that-using-genai-for-voice-lines-was-necessary-as-actors-would-just-go-crazy-if-they-had-to-read-all-of-that",
-  "7GyakBgVqwCLCmeZDCuA5N",
-  "mYdhqJyRQ9bQA4JB78pQMb",
-  "7jQHp4eCig2a3vVzD4Vz2D",
   "https://www.eurogamer.net/bloodborne-251-000-sales-in-2016-ps4",
   "https://www.rockpapershotgun.com/this-week-in-pc-games-go-helldiving-in-gravhounds-wreck-a-hoverbike-in-airframe-ultra-or-feed-humans-to-a-cutaway-spaceship-in-hull-rupture",
   "https://www.pushsquare.com/#article-208466",
@@ -2999,10 +2986,22 @@
   "https://www.nintendolife.com/#article-210388",
   "https://www.gematsu.com/?p=1093561",
   "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
-  "pWV6NXMApUy9AVHvWMQWkX"
+  "pWV6NXMApUy9AVHvWMQWkX",
+  "jMAEDHKYKLbYXApJCHtWiU",
+  "qmXCNB23G9X7WLnTS7arUW",
+  "Ms8fybdkvoWsfepBs4NBrX",
+  "MdPyQ9Nqoh6SjxsDEB4cVk",
+  "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+  "https://www.pushsquare.com/#article-210561",
+  "https://www.pushsquare.com/#article-210601",
+  "https://www.pushsquare.com/#article-210600",
+  "https://www.nintendolife.com/#article-210603",
+  "https://www.nintendolife.com/#article-210602",
+  "https://www.nintendolife.com/#article-210599",
+  "https://news.xbox.com/en-us/?p=229423",
+  "https://www.gematsu.com/?p=1093514"
  ],
  "titles": [
-  "ИИ на страже морали и глупости",
   "Halo: Campaign Evolved получила шанс на искупление",
   "Утечка в EVE Online: личные данные под ударом",
   "Sapphire готовит кошельки к худшему",
@@ -3021,7 +3020,8 @@
   "Г",
   "Четверть терабайта под одну игру",
   "Ксеноморфы заглянут на наследника гибридной консоли Nintendo",
-  "Ирония судьбы от создателя Garry's Mod"
+  "Ирония судьбы от создателя Garry's Mod",
+  "Кооперативный мозг на двоих"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-2560-80.jpg",
    "link": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
    "ts": "2026-12-15T20:15:41.824710+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Кооперативный мозг на двоих</b>\n\nЭмоциональный головоломный платформер BOKURA наконец-то добрался до консолей PlayStation 5 и PlayStation 4. Игра предлагает пройти уникальное приключение вместе с другом, где для победы потребуется постоянно общаться и смотреть на мир под совершенно разными углами.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/BOKURA-PS5-PS4_12-15-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/bokura-for-ps5-ps4-now-available",
+   "ts": "2026-12-16T05:15:38.482247+00:00",
    "tries": 0
   }
  ],
