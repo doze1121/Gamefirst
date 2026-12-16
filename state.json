@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/bloodborne-251-000-sales-in-2016-ps4",
   "https://www.rockpapershotgun.com/this-week-in-pc-games-go-helldiving-in-gravhounds-wreck-a-hoverbike-in-airframe-ultra-or-feed-humans-to-a-cutaway-spaceship-in-hull-rupture",
   "https://www.pushsquare.com/#article-208466",
   "https://www.pushsquare.com/#article-208467",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210602",
   "https://www.nintendolife.com/#article-210599",
   "https://news.xbox.com/en-us/?p=229423",
-  "https://www.gematsu.com/?p=1093514"
+  "https://www.gematsu.com/?p=1093514",
+  "https://www.nintendolife.com/#article-210661"
  ],
  "titles": [
-  "Halo: Campaign Evolved получила шанс на искупление",
   "Утечка в EVE Online: личные данные под ударом",
   "Sapphire готовит кошельки к худшему",
   "Учим японский прямо в подземельях",
@@ -3021,7 +3020,8 @@
   "Четверть терабайта под одну игру",
   "Ксеноморфы заглянут на наследника гибридной консоли Nintendo",
   "Ирония судьбы от создателя Garry's Mod",
-  "Кооперативный мозг на двоих"
+  "Кооперативный мозг на двоих",
+  "Pragmata берет новые вершины"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/bokura-for-ps5-ps4-now-available",
    "ts": "2026-12-16T05:15:38.482247+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Pragmata берет новые вершины</b>\n\nНовый IP от Capcom продолжает триумфальное шествие. Общие продажи игры уже перешагнули отметку в три миллиона копий, став одним из главных сюрпризов этого года.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/2cf45122337e6/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
+   "ts": "2026-12-16T06:45:38.694238+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-16T06:30:52.762642+00:00",
  "published": [
-  {
-   "ts": "2026-12-08T06:30:56.276229+00:00",
-   "title": "Захват вашего рабочего стола",
-   "body": "Производители железа всё сильнее захламляют наши столы странными и бесполезными аксессуарами для ПК. Горы ненужных проводов и сомнительных девайсов растут с каждым годом, превращая игровое пространство в склад излишеств."
-  },
   {
    "ts": "2026-12-08T08:01:10.486452+00:00",
    "title": "Отец Мастера Чифа готов вернуться к Halo",
