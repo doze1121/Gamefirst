@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-remake-review",
   "https://www.rockpapershotgun.com/smash-hit-cyberpunk-storekeeper-probably-stolen-was-originally-a-different-non-cyberpunk-game-that-seemed-destined-to-sink-without-trace",
   "iLU4z2HoXnLyFMB67GTJNK",
   "https://www.eurogamer.net/itchio-generative-ai-filters-slop",
@@ -2999,10 +2998,10 @@
   "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia",
   "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
   "https://www.nintendolife.com/#article-210652",
-  "https://www.gematsu.com/?p=1093699"
+  "https://www.gematsu.com/?p=1093699",
+  "3oY5t7ycNsdJMpv3cyTFJg"
  ],
  "titles": [
-  "Классика о роботах добралась до PC",
   "Островной отдых с привкусом отчаяния",
   "Ведьмак возвращается, но меч снова в чужих руках",
   "Как правильно говорить: Nvidia или Nvidia?",
@@ -3021,7 +3020,8 @@
   "Бумеранг вернулся не туда",
   "Долгая дорога к звездной роли",
   "Профессор Лейтон впервые заглянул на PlayStation",
-  "Bungie решила дать игрокам шанс оценить Marathon бесплатно"
+  "Bungie решила дать игрокам шанс оценить Marathon бесплатно",
+  "Корпорация сдалась под давлением регуляторов"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marathon-F2P_12-16-26.jpg",
    "link": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
    "ts": "2026-12-16T18:45:41.242478+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Корпорация сдалась под давлением регуляторов</b>\n\nGoogle передумала отключать поисковик в школах, которые отказываются внедрять её ИИ-инструменты. Меры пришлось срочно свернуть после того, как FTC выписала гиганту штраф в миллиард долларов.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/uyEje6YtnET6euVcPGbG3P-2560-80.jpg",
+   "link": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
+   "ts": "2026-12-16T20:15:43.362858+00:00",
    "tries": 0
   }
  ],
