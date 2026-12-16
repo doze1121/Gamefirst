@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-19 19:00",
   "2026-11-20 12:00",
   "2026-11-20 19:00",
   "2026-11-21 12:00",
@@ -59,7 +58,8 @@
   "2026-12-14 19:00",
   "2026-12-15 12:00",
   "2026-12-15 19:00",
-  "2026-12-16 12:00"
+  "2026-12-16 12:00",
+  "2026-12-16 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -175,15 +175,10 @@
   "https://news.xbox.com/en-us/?p=229397",
   "06f513b1-53b3-480b-89d8-621716646158",
   "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
-  "https://www.pushsquare.com/#article-210657"
+  "https://www.pushsquare.com/#article-210657",
+  "https://www.gematsu.com/?p=1093673"
  ],
  "topics": [
-  {
-   "ts": "2026-11-28T16:01:22.166047+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "GTA 6: Криминальный профиль — это RPG?",
-   "src": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System"
-  },
   {
    "ts": "2026-11-29T09:02:19.606821+00:00",
    "game": "Alien: Isolation 2",
@@ -417,6 +412,12 @@
    "game": "Ratchet & Clank",
    "title": "Цензура в Ratchet & Clank",
    "src": "Ratchet & Clank PS5 Inexplicably Axes Boob Enlarging Easter Egg"
+  },
+  {
+   "ts": "2026-12-16T16:02:14.361373+00:00",
+   "game": "DokeV",
+   "title": "DokeV выйдет в 2028 году!",
+   "src": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer"
   }
  ]
 }
