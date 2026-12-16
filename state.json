@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Могучие рейнджеры остались без своей студии</b>\n\nСтудия nWay закрывается после 15 лет работы. Разработчики известны по файтингам Power Rangers: Battle for the Grid и Legacy Wars. Вместе со студией прекратят работу и все их мультиплеерные проекты.\n\n#новости #индустрия\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/Battle-for-the-Grid.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them",
-   "ts": "2026-12-16T11:15:43.410912+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Работы над ошибками в PoE 2</b>\n\nПрошло меньше недели с релиза версии 1.0 Path of Exile 2, а Grinding Gear Games уже готовят первый крупный патч. Разработчики подкрутят баланс классов Shadow и Duelist, а также изменят специфичный режим Conqueror's League, на который жаловались игроки.\n\n#новости\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/path-of-exile-2-release-date.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-16T14:01:10.431315+00:00",
+ "last_post": "2026-12-16T15:30:58.852352+00:00",
  "published": [
   {
    "ts": "2026-12-08T15:31:03.558147+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-16T14:01:10.431315+00:00",
    "title": "Боги с характером и подвохом",
    "body": "В Fire Emblem: Fortunes Weave стартовало второе обновление сезонного пропуска. Оно добавляет в игру трех мощных божеств — Аврору, Смирноса и Юру, которых теперь можно брать в бой. Правда, разработчики приготовили для игр"
+  },
+  {
+   "ts": "2026-12-16T15:30:58.852352+00:00",
+   "title": "Могучие рейнджеры остались без своей студии",
+   "body": "Студия nWay закрывается после 15 лет работы. Разработчики известны по файтингам Power Rangers: Battle for the Grid и Legacy Wars. Вместе со студией прекратят работу и все их мультиплеерные проекты."
   }
  ],
  "last_digest": "2026-W50"
