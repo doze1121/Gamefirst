@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/this-week-in-pc-games-go-helldiving-in-gravhounds-wreck-a-hoverbike-in-airframe-ultra-or-feed-humans-to-a-cutaway-spaceship-in-hull-rupture",
   "https://www.pushsquare.com/#article-208466",
   "https://www.pushsquare.com/#article-208467",
   "https://www.nintendolife.com/#article-207986",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210599",
   "https://news.xbox.com/en-us/?p=229423",
   "https://www.gematsu.com/?p=1093514",
-  "https://www.nintendolife.com/#article-210661"
+  "https://www.nintendolife.com/#article-210661",
+  "https://www.gematsu.com/?p=1089913"
  ],
  "titles": [
-  "Утечка в EVE Online: личные данные под ударом",
   "Sapphire готовит кошельки к худшему",
   "Учим японский прямо в подземельях",
   "Доктор Дум готовится к премьере «Мстителей»",
@@ -3021,7 +3020,8 @@
   "Ксеноморфы заглянут на наследника гибридной консоли Nintendo",
   "Ирония судьбы от создателя Garry's Mod",
   "Кооперативный мозг на двоих",
-  "Pragmata берет новые вершины"
+  "Pragmata берет новые вершины",
+  "Меха-драки доберутся до PS5 к концу года"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
    "ts": "2026-12-16T06:45:38.694238+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Меха-драки доберутся до PS5 к концу года</b>\n\nФайтинг Iron Saga VS обзавелся точной датой релиза на актуальной консоли от Sony. Сражения стальных роботов ворвутся на платформу уже 18 декабря.\n\n#релиз #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Iron-Saga-VS-PS5-Date_11-30-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/iron-saga-vs-for-ps5-launches-december-18",
+   "ts": "2026-12-16T08:15:43.820331+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-16T08:01:04.548407+00:00",
  "published": [
-  {
-   "ts": "2026-12-08T08:01:10.486452+00:00",
-   "title": "Отец Мастера Чифа готов вернуться к Halo",
-   "body": "Один из создателей оригинальной трилогии и дизайнер культового шлема Маркус Лейто заявил, что не против обсудить сотрудничество с новой командой Microsoft, занимающейся серией. Сам разработчик сейчас свободен и открыт к "
-  },
   {
    "ts": "2026-12-08T09:30:55.086238+00:00",
    "title": "Сек",
