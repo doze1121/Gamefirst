@@ -1,18 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-207812",
-  "https://news.xbox.com/en-us/?p=227812",
-  "https://www.rockpapershotgun.com/have-you-played-atuel",
-  "https://www.rockpapershotgun.com/the-citadel-project-is-a-thief-inspired-dark-fantasy-survival-horror-lite-stealth-em-up-with-some-lovely-shadows-set-in-a-medieval-megastructure",
-  "m77Npv6NDCQzZcCasBGmpg",
-  "X7bA3tM9jPZgrewEHBUocU",
-  "VC444DsQCKMEUxH8bqxfeT",
-  "https://www.eurogamer.net/yakuza-creator-new-studio-closed-netease",
-  "https://www.gematsu.com/?p=1087160",
-  "https://www.pushsquare.com/#article-208496",
-  "https://www.nintendolife.com/#article-208499",
-  "https://www.nintendolife.com/#article-208267",
-  "https://www.nintendolife.com/#article-208582",
   "https://www.nintendolife.com/#article-208581",
   "https://www.nintendolife.com/#article-208583",
   "https://www.pushsquare.com/#article-208471",
@@ -2999,10 +2986,22 @@
   "https://www.pushsquare.com/#article-210632",
   "https://www.nintendolife.com/#article-210634",
   "https://news.xbox.com/en-us/?p=228956",
-  "n4N8esooypSdW6A5NREjk9"
+  "n4N8esooypSdW6A5NREjk9",
+  "BG3QNchbksvcckVQ4CkXXa",
+  "V8GScNM9LCxxijBXMQ7TNS",
+  "YZGpUS83RzDHzipY2viPx6",
+  "u93ycXetF2aB3iRJzFTL8c",
+  "https://www.gematsu.com/?p=1093544",
+  "https://www.gematsu.com/?p=1093523",
+  "https://www.gematsu.com/?p=1092054",
+  "https://www.pushsquare.com/#article-210630",
+  "https://www.pushsquare.com/#article-210643",
+  "https://www.nintendolife.com/#article-210650",
+  "https://www.nintendolife.com/#article-210589",
+  "https://news.xbox.com/en-us/?p=228691",
+  "https://www.pushsquare.com/#article-210682"
  ],
  "titles": [
-  "Заглядываем в далекое будущее PS5",
   "Самураи рубят капусту и рекорды",
   "Классика о роботах добралась до PC",
   "Островной отдых с привкусом отчаяния",
@@ -3021,7 +3020,8 @@
   "Могучие рейнджеры остались без своей студии",
   "Работы над ошибками в PoE 2",
   "Бумеранг вернулся не туда",
-  "Долгая дорога к звездной роли"
+  "Долгая дорога к звездной роли",
+  "Профессор Лейтон впервые заглянул на PlayStation"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/p3wSvbTG6GrZHFzmGs7Vvc-1920-80.png",
    "link": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
    "ts": "2026-12-16T15:45:36.967567+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Профессор Лейтон впервые заглянул на PlayStation</b>\n\nСпустя более чем десять лет культовая серия головоломок вернулась с\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam/1280x720.jpg",
+   "link": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
+   "ts": "2026-12-16T17:15:49.723628+00:00",
    "tries": 0
   }
  ],
