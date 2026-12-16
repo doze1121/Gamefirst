@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Работы над ошибками в PoE 2</b>\n\nПрошло меньше недели с релиза версии 1.0 Path of Exile 2, а Grinding Gear Games уже готовят первый крупный патч. Разработчики подкрутят баланс классов Shadow и Duelist, а также изменят специфичный режим Conqueror's League, на который жаловались игроки.\n\n#новости\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/path-of-exile-2-release-date.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
-   "ts": "2026-12-16T12:45:38.008944+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Бумеранг вернулся не туда</b>\n\nИнди-студия Cranky Watermelon сняла с продажи в Xbox store свою популярную игру Boomerang Fu. Разработчики пошли на этот шаг из солидарности с движением BDS и призывом бойкотировать продукцию Microsoft из-за связей компании с военными контрактами в Израиле.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/Cranky-Watermelon.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
@@ -3046,13 +3039,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-16T15:30:58.852352+00:00",
+ "last_post": "2026-12-16T17:01:11.863306+00:00",
  "published": [
-  {
-   "ts": "2026-12-08T17:01:08.643050+00:00",
-   "title": "Дыра в старом движке",
-   "body": "Valve экстренно отключила кооперативный режим в Portal 2 и затронула другие мультиплеерные игры на Source 1. Причиной стал опасный баг удаленного выполнения кода, через который злоумышленники могли заражать ПК игроков. П"
-  },
   {
    "ts": "2026-12-08T18:30:59.626027+00:00",
    "title": "Знакомые лица на утечке",
@@ -3482,6 +3470,11 @@
    "ts": "2026-12-16T15:30:58.852352+00:00",
    "title": "Могучие рейнджеры остались без своей студии",
    "body": "Студия nWay закрывается после 15 лет работы. Разработчики известны по файтингам Power Rangers: Battle for the Grid и Legacy Wars. Вместе со студией прекратят работу и все их мультиплеерные проекты."
+  },
+  {
+   "ts": "2026-12-16T17:01:11.863306+00:00",
+   "title": "Работы над ошибками в PoE 2",
+   "body": "Прошло меньше недели с релиза версии 1.0 Path of Exile 2, а Grinding Gear Games уже готовят первый крупный патч. Разработчики подкрутят баланс классов Shadow и Duelist, а также изменят специфичный режим Conqueror's Leagu"
   }
  ],
  "last_digest": "2026-W50"
