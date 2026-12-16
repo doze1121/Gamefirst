@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-19 12:00",
   "2026-11-19 19:00",
   "2026-11-20 12:00",
   "2026-11-20 19:00",
@@ -59,7 +58,8 @@
   "вручную 2026-12-14 14:52",
   "2026-12-14 19:00",
   "2026-12-15 12:00",
-  "2026-12-15 19:00"
+  "2026-12-15 19:00",
+  "2026-12-16 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -174,15 +174,10 @@
   "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
   "https://news.xbox.com/en-us/?p=229397",
   "06f513b1-53b3-480b-89d8-621716646158",
-  "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way"
+  "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
+  "https://www.pushsquare.com/#article-210657"
  ],
  "topics": [
-  {
-   "ts": "2026-11-28T09:05:14.260914+00:00",
-   "game": "Tomodachi Life",
-   "title": "Tomodachi Life в Nintendo Music!",
-   "src": "Tomodachi Life: Living The Dream Soundtrack Added To Nintendo Music, Here's Every Song Included"
-  },
   {
    "ts": "2026-11-28T16:01:22.166047+00:00",
    "game": "Grand Theft Auto VI",
@@ -416,6 +411,12 @@
    "game": "The Witcher 4",
    "title": "Ведьмак 4 без Геральта?",
    "src": "Ciri is replacing Geralt in The Witcher 4, but the White Wolf isn't quite out of the picture just yet: \"We want to say that his story has ended in a way\""
+  },
+  {
+   "ts": "2026-12-16T09:01:21.991961+00:00",
+   "game": "Ratchet & Clank",
+   "title": "Цензура в Ratchet & Clank",
+   "src": "Ratchet & Clank PS5 Inexplicably Axes Boob Enlarging Easter Egg"
   }
  ]
 }
