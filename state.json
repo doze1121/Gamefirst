@@ -1,10 +1,5 @@
 {
  "ids": [
-  "uS5zQGnxbQfG3qV9oFdyVK",
-  "https://www.eurogamer.net/arc-raiders-ai-voice-acting-would-go-crazy",
-  "https://www.eurogamer.net/the-elder-scrolls-6-sentinel-revealed-bethesda-xbox",
-  "https://www.rockpapershotgun.com/im-sad-that-the-like-a-dragon-creators-new-studio-is-closing-but-i-wish-their-now-cancelled-debut-gang-of-dragon-wasnt-just-lad-again",
-  "https://www.gematsu.com/?p=1087225",
   "https://www.pushsquare.com/#article-208548",
   "https://www.pushsquare.com/#article-208542",
   "https://www.pushsquare.com/#article-208538",
@@ -2999,10 +2994,14 @@
   "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
   "https://www.gematsu.com/?p=1093350",
   "https://www.nintendolife.com/#article-210666",
-  "https://www.gematsu.com/?p=1093572"
+  "https://www.gematsu.com/?p=1093572",
+  "https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small",
+  "https://www.gematsu.com/?p=1093642",
+  "https://www.gematsu.com/?p=1093404",
+  "https://www.nintendolife.com/#article-210670",
+  "kYSAaydyByDeF3GCD3FrzY"
  ],
  "titles": [
-  "Даже у радиоуправляемых машинок бывают большие приключения",
   "Г",
   "Четверть терабайта под одну игру",
   "Ксеноморфы заглянут на наследника гибридной консоли Nintendo",
@@ -3021,7 +3020,8 @@
   "Небесные тропы снова в строю",
   "Сколько часов ушло на Switch и Switch 2?",
   "Вторая попытка для культового экшена",
-  "Продолжение приключений не заставит себя ждать"
+  "Продолжение приключений не заставит себя ждать",
+  "GameMaker затягивает пояса"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-Beyond-Horizon-2-Ann_12-17-26.jpg",
    "link": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
    "ts": "2026-12-17T09:45:46.391459+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>GameMaker затягивает пояса</b>\n\nСоздатели популярного игрового движка GameMaker объявили о сокращении штата. Компания вынуждена пойти на радикальную реструктуризацию и сменить бизнес-модель ради выживания на рынке.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/9fdcac4b56f642b31b2b4cb17fdd63f6-610-80.jpg",
+   "link": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+   "ts": "2026-12-17T11:15:50.393835+00:00",
    "tries": 0
   }
  ],
