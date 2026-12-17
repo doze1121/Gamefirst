@@ -1,19 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/smash-hit-cyberpunk-storekeeper-probably-stolen-was-originally-a-different-non-cyberpunk-game-that-seemed-destined-to-sink-without-trace",
-  "iLU4z2HoXnLyFMB67GTJNK",
-  "https://www.eurogamer.net/itchio-generative-ai-filters-slop",
-  "https://www.eurogamer.net/call-of-duty-modern-warfare-4-player-engagement-black-ops-7",
-  "https://www.rockpapershotgun.com/theres-always-a-night-when-rome-burns-south-of-midnight-director-says-that-xbox-funding-it-was-unsustainable-at-least-in-hindsight",
-  "https://www.pushsquare.com/#article-208524",
-  "https://www.pushsquare.com/#article-208505",
-  "https://www.nintendolife.com/#article-208525",
-  "https://www.nintendolife.com/#article-208362",
-  "https://www.nintendolife.com/#article-208529",
-  "https://www.pushsquare.com/#article-208606",
-  "qhrZZob9Q7uP2cCPBxDakR",
-  "Ye2RLJ4k89hNhpYmSrqoom",
-  "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-uav-tower-nerf",
   "https://www.rockpapershotgun.com/workers-resources-soviet-republics-next-dlc-is-set-to-expand-the-city-building-sim-into-the-one-place-not-corrupted-by-capitalism-space",
   "https://www.pushsquare.com/#article-208532",
   "https://www.nintendolife.com/#article-208239",
@@ -2999,10 +2985,23 @@
   "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
   "https://www.nintendolife.com/#article-210652",
   "https://www.gematsu.com/?p=1093699",
-  "3oY5t7ycNsdJMpv3cyTFJg"
+  "3oY5t7ycNsdJMpv3cyTFJg",
+  "Zt8UgPYPn5zs37y9U3LYJT",
+  "rYbxjMyXUWAaugzN8mVLCd",
+  "nzn82ibQUZqMbeHeagTpsG",
+  "https://www.rockpapershotgun.com/craft-the-visage-of-your-victims-friend-by-stealing-bits-of-bystanders-faces-in-skinface-a-horror-thriller-hitman-game-thats-due-out-next-month",
+  "https://www.rockpapershotgun.com/half-grip-is-a-roguelike-racer-shooter-hybrid-that-only-lets-you-use-one-hand-to-drive-shoot-and-flip-off-your-competitors",
+  "https://www.rockpapershotgun.com/as-sbox-goes-free-to-play-its-creator-garry-newman-is-yet-to-figure-out-how-to-properly-monetise-it-but-hes-okay-with-that-im-happy-to-just-break-even",
+  "https://www.pushsquare.com/#article-210659",
+  "https://www.pushsquare.com/#article-210657",
+  "https://www.pushsquare.com/#article-210593",
+  "https://www.nintendolife.com/#article-210660",
+  "https://www.nintendolife.com/#article-210658",
+  "https://www.nintendolife.com/#article-210656",
+  "https://news.xbox.com/en-us/?p=229484",
+  "https://www.gematsu.com/?p=1093567"
  ],
  "titles": [
-  "Островной отдых с привкусом отчаяния",
   "Ведьмак возвращается, но меч снова в чужих руках",
   "Как правильно говорить: Nvidia или Nvidia?",
   "Легендарному портативу — флагманский кремний",
@@ -3021,7 +3020,8 @@
   "Долгая дорога к звездной роли",
   "Профессор Лейтон впервые заглянул на PlayStation",
   "Bungie решила дать игрокам шанс оценить Marathon бесплатно",
-  "Корпорация сдалась под давлением регуляторов"
+  "Корпорация сдалась под давлением регуляторов",
+  "Небесные тропы снова в строю"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
    "ts": "2026-12-16T20:15:43.362858+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Небесные тропы снова в строю</b>\n\nFalcom решила дать вторую жизнь классике и анонсировала полноценные ремейки The Legend of Heroes: Trails in the Sky the 3rd и Trails from Zero. Фанатов масштабных JRPG ждут полностью переосвоенные приключения любимых героев с современной графикой.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-3rd-Zero-Remakes-Ann_12-17-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
+   "ts": "2026-12-17T05:15:38.446035+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-17T05:01:03.756275+00:00",
  "published": [
-  {
-   "ts": "2026-12-09T05:01:06.279700+00:00",
-   "title": "При",
-   "body": ""
-  },
   {
    "ts": "2026-12-09T06:30:55.481701+00:00",
    "title": "Зомби-возвращение по расписанию",
