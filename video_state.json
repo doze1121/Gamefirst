@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-20 12:00",
   "2026-11-20 19:00",
   "2026-11-21 12:00",
   "2026-11-21 19:00",
@@ -59,7 +58,8 @@
   "2026-12-15 12:00",
   "2026-12-15 19:00",
   "2026-12-16 12:00",
-  "2026-12-16 19:00"
+  "2026-12-16 19:00",
+  "2026-12-17 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -176,15 +176,10 @@
   "06f513b1-53b3-480b-89d8-621716646158",
   "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
   "https://www.pushsquare.com/#article-210657",
-  "https://www.gematsu.com/?p=1093673"
+  "https://www.gematsu.com/?p=1093673",
+  "https://news.xbox.com/en-us/?p=229507"
  ],
  "topics": [
-  {
-   "ts": "2026-11-29T09:02:19.606821+00:00",
-   "game": "Alien: Isolation 2",
-   "title": "Alien Isolation 2: чужого не убить!",
-   "src": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'"
-  },
   {
    "ts": "2026-11-29T16:01:19.985471+00:00",
    "game": "Assassin's Creed IV: Black Flag",
@@ -418,6 +413,12 @@
    "game": "DokeV",
    "title": "DokeV выйдет в 2028 году!",
    "src": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer"
+  },
+  {
+   "ts": "2026-12-17T09:01:25.604691+00:00",
+   "game": "Mega Man: Dual Override",
+   "title": "Mega Man: Dual Override — Дата выхода!",
+   "src": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S"
   }
  ]
 }
