@@ -1,17 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208548",
-  "https://www.pushsquare.com/#article-208542",
-  "https://www.pushsquare.com/#article-208538",
-  "https://www.nintendolife.com/#article-208547",
-  "https://www.nintendolife.com/#article-208539",
-  "https://news.xbox.com/en-us/?p=227896",
-  "https://news.xbox.com/en-us/?p=227895",
-  "https://www.pushsquare.com/#article-208619",
-  "https://www.eurogamer.net/elder-scrolls-6-sentinel-bethesda-recapture-the-magic",
-  "5xrGxskjvzZXw54MfpL2MV",
-  "https://www.rockpapershotgun.com/mobile-suit-gundam-battle-operation-3-has-been-announced-marking-another-attempt-at-a-free-to-play-team-game-after-gundam-evolutions-unfortunate-fate",
-  "https://www.rockpapershotgun.com/the-elder-scrolls-6-sentinel-teaser-all-but-confirms-hammerfell-setting-and-means-we-can-finally-stop-using-that-eight-year-old-header-image-with-the-hills",
   "https://www.gematsu.com/?p=1087264",
   "https://www.gematsu.com/?p=1087253",
   "https://www.gematsu.com/?p=1087247",
@@ -2999,10 +2987,21 @@
   "https://www.gematsu.com/?p=1093642",
   "https://www.gematsu.com/?p=1093404",
   "https://www.nintendolife.com/#article-210670",
-  "kYSAaydyByDeF3GCD3FrzY"
+  "kYSAaydyByDeF3GCD3FrzY",
+  "AfWLhnLHyf7MSochbxjGj4",
+  "tN9xkBAtrqkFiYTGvAFw74",
+  "tPPuehVPiZX9TyfZibpp8P",
+  "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+  "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
+  "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
+  "https://www.rockpapershotgun.com/i-loved-mewgenics-so-much-i-made-a-feline-family-tree-that-crashed-my-computer",
+  "https://www.gematsu.com/?p=1093645",
+  "https://www.pushsquare.com/#article-210675",
+  "https://www.pushsquare.com/#article-210664",
+  "https://www.nintendolife.com/#article-210678",
+  "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red"
  ],
  "titles": [
-  "Г",
   "Четверть терабайта под одну игру",
   "Ксеноморфы заглянут на наследника гибридной консоли Nintendo",
   "Ирония судьбы от создателя Garry's Mod",
@@ -3021,7 +3020,8 @@
   "Сколько часов ушло на Switch и Switch 2?",
   "Вторая попытка для культового экшена",
   "Продолжение приключений не заставит себя ждать",
-  "GameMaker затягивает пояса"
+  "GameMaker затягивает пояса",
+  "Возвращение эльфийского бунтаря"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
    "ts": "2026-12-17T11:15:50.393835+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Возвращение эльфийского бунтаря</b>\n\nПожалуй, главным сюрпризом для фанатов на The Game Awards 2026 стал анонс полноценного возвращения Йорвета в The Witcher 4. Эльфийский лидер, неожиданно пропавший из The Witcher 3, теперь получит одну из ключевых ролей в новой игре от CD Projekt Red.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+   "ts": "2026-12-17T12:45:48.299015+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-17T12:30:53.502307+00:00",
  "published": [
-  {
-   "ts": "2026-12-09T12:30:58.395711+00:00",
-   "title": "Ледяной апокалипсис в кубическом мире",
-   "body": "В Minecraft вышло обновление Deep Freeze, которое добавило на Switch 2 поддержку режима мыши и увеличило лимит памяти для сохранения миров. Теперь выживать в ледяных пещерах среди морозных зомби станет еще комфортнее."
-  },
   {
    "ts": "2026-12-09T14:01:09.901897+00:00",
    "title": "Эпоха дисков для PlayStation подходит к концу?",
