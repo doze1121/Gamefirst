@@ -1,16 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087264",
-  "https://www.gematsu.com/?p=1087253",
-  "https://www.gematsu.com/?p=1087247",
-  "https://www.pushsquare.com/#article-208356",
-  "https://www.pushsquare.com/#article-208540",
-  "https://www.pushsquare.com/#article-208536",
-  "https://www.nintendolife.com/#article-208318",
-  "https://www.nintendolife.com/#article-208544",
-  "https://news.xbox.com/en-us/?p=227909",
-  "https://www.pushsquare.com/#article-208638",
-  "J9ExC8JixviZm3f9ipcCfD",
   "NPr6AAdmHfv2UN5ySsgvHV",
   "https://www.rockpapershotgun.com/frostpunk-2s-the-surge-dlc-keeps-the-wintery-apocalypse-and-adds-in-faction-clash-inducing-electricity-and-sets-a-seasonally-appropriate-december-release-date",
   "https://www.rockpapershotgun.com/venom-toothed-noxious-terminids-are-soon-to-infest-helldivers-2-and-its-your-noble-job-to-sterilise-the-galaxy-for-super-earth",
@@ -2999,10 +2988,20 @@
   "https://www.pushsquare.com/#article-210675",
   "https://www.pushsquare.com/#article-210664",
   "https://www.nintendolife.com/#article-210678",
-  "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red"
+  "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+  "bGJpAX6dDUuZKomzVcFjRD",
+  "EZGfRo6mDjmyjyzknTWARQ",
+  "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
+  "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
+  "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
+  "https://www.pushsquare.com/#article-210685",
+  "https://www.pushsquare.com/#article-210683",
+  "https://www.pushsquare.com/#article-210550",
+  "https://www.nintendolife.com/#article-210680",
+  "https://www.nintendolife.com/#article-210147",
+  "https://www.gematsu.com/?p=1093480"
  ],
  "titles": [
-  "Четверть терабайта под одну игру",
   "Ксеноморфы заглянут на наследника гибридной консоли Nintendo",
   "Ирония судьбы от создателя Garry's Mod",
   "Кооперативный мозг на двоих",
@@ -3021,7 +3020,8 @@
   "Вторая попытка для культового экшена",
   "Продолжение приключений не заставит себя ждать",
   "GameMaker затягивает пояса",
-  "Возвращение эльфийского бунтаря"
+  "Возвращение эльфийского бунтаря",
+  "Кровавый готический мир снова в деле"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
    "ts": "2026-12-17T12:45:48.299015+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Кровавый готический мир снова в деле</b>\n\nИздательство 505 Games и студия ArtPlay выкатили первый эпизод дневников разработчиков Bloodstained: The Scarlet Engagement. Видео посвятили сюжету и ключевым персонажам мрачного экшена, приоткрыв завесу тайны над новым проектом.\n\n#трейлер #анонс\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Bloodstained-2_12-17-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video",
+   "ts": "2026-12-17T14:15:42.895237+00:00",
    "tries": 0
   }
  ],
