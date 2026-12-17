@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208616",
-  "VVmF6DApZUERMD5RdybhxL",
-  "dEsjZ9XvtUZ4r78V3yHicM",
-  "VbgwaVWaUbrhTvWw9x4ZKm",
   "uS5zQGnxbQfG3qV9oFdyVK",
   "https://www.eurogamer.net/arc-raiders-ai-voice-acting-would-go-crazy",
   "https://www.eurogamer.net/the-elder-scrolls-6-sentinel-revealed-bethesda-xbox",
@@ -2999,10 +2995,13 @@
   "https://www.nintendolife.com/#article-210719",
   "https://www.gematsu.com/?p=1093403",
   "https://www.gematsu.com/?p=1092117",
-  "https://www.gematsu.com/?p=1093955"
+  "https://www.gematsu.com/?p=1093955",
+  "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
+  "https://www.gematsu.com/?p=1093350",
+  "https://www.nintendolife.com/#article-210666",
+  "https://www.gematsu.com/?p=1093572"
  ],
  "titles": [
-  "Легендарному портативу — флагманский кремний",
   "Даже у радиоуправляемых машинок бывают большие приключения",
   "Г",
   "Четверть терабайта под одну игру",
@@ -3021,7 +3020,8 @@
   "Корпорация сдалась под давлением регуляторов",
   "Небесные тропы снова в строю",
   "Сколько часов ушло на Switch и Switch 2?",
-  "Вторая попытка для культового экшена"
+  "Вторая попытка для культового экшена",
+  "Продолжение приключений не заставит себя ждать"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
    "ts": "2026-12-17T08:15:36.918743+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Продолжение приключений не заставит себя ждать</b>\n\nСтудия Falcom официально анонсировала The Legend of Heroes: Trails beyond the Horizon II. Новая JRPG создается для PlayStation 5, PC и преемника ги\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-Beyond-Horizon-2-Ann_12-17-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
+   "ts": "2026-12-17T09:45:46.391459+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-17T09:30:48.297870+00:00",
  "published": [
-  {
-   "ts": "2026-12-09T09:30:54.899867+00:00",
-   "title": "Секрет фирменного апскейла Switch 2",
-   "body": "Датамайнеры добрались до секретов технологии NDSR,"
-  },
   {
    "ts": "2026-12-09T11:01:07.493066+00:00",
    "title": "Игры на ПК — это скучно. Пора играть на рабочем столе",
