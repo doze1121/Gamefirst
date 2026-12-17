@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/workers-resources-soviet-republics-next-dlc-is-set-to-expand-the-city-building-sim-into-the-one-place-not-corrupted-by-capitalism-space",
   "https://www.pushsquare.com/#article-208532",
   "https://www.nintendolife.com/#article-208239",
   "https://news.xbox.com/en-us/?p=227723",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210658",
   "https://www.nintendolife.com/#article-210656",
   "https://news.xbox.com/en-us/?p=229484",
-  "https://www.gematsu.com/?p=1093567"
+  "https://www.gematsu.com/?p=1093567",
+  "https://www.nintendolife.com/#article-210719"
  ],
  "titles": [
-  "Ведьмак возвращается, но меч снова в чужих руках",
   "Как правильно говорить: Nvidia или Nvidia?",
   "Легендарному портативу — флагманский кремний",
   "Даже у радиоуправляемых машинок бывают большие приключения",
@@ -3021,7 +3020,8 @@
   "Профессор Лейтон впервые заглянул на PlayStation",
   "Bungie решила дать игрокам шанс оценить Marathon бесплатно",
   "Корпорация сдалась под давлением регуляторов",
-  "Небесные тропы снова в строю"
+  "Небесные тропы снова в строю",
+  "Сколько часов ушло на Switch и Switch 2?"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-3rd-Zero-Remakes-Ann_12-17-26.jpg",
    "link": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
    "ts": "2026-12-17T05:15:38.446035+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Сколько часов ушло на Switch и Switch 2?</b>\n\nNintendo пообещала уже в следующем месяце выпустить традиционный отчет Year In Review за 2026 год. Игроки смогут узнать свою личную статистику и вспомнить самые заигранные хиты уходящего года.\n\n#Nintendo #индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/3e61520fcef36/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
+   "ts": "2026-12-17T06:30:50.832301+00:00",
    "tries": 0
   }
  ],
