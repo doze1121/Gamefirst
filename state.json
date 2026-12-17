@@ -1,19 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/ubisoft-are-reportedly-tapped-as-one-potential-company-that-could-acquire-arkane-though-the-dishonored-studios-own-management-may-be-in-the-running-too",
-  "https://www.rockpapershotgun.com/steams-review-queue-is-clogged-up-by-ai-slop-salacious-fire-emblem-ish-food-devils-gets-a-delay-because-its-devs-think-valve-is-inundated-with-genai-games",
-  "https://www.gematsu.com/?p=1087326",
-  "https://www.gematsu.com/?p=1087309",
-  "https://www.gematsu.com/?p=1087317",
-  "https://www.pushsquare.com/#article-208579",
-  "https://www.pushsquare.com/#article-208519",
-  "https://www.pushsquare.com/#article-208577",
-  "https://www.pushsquare.com/#article-208570",
-  "https://www.nintendolife.com/#article-208580",
-  "https://www.nintendolife.com/#article-208497",
-  "https://www.nintendolife.com/#article-208248",
-  "https://www.nintendolife.com/#article-208518",
-  "https://www.nintendolife.com/#article-208650",
   "https://www.gematsu.com/?p=1087175",
   "https://www.gematsu.com/?p=1087259",
   "https://www.gematsu.com/?p=1087422",
@@ -2999,10 +2985,23 @@
   "https://www.nintendolife.com/#article-210702",
   "https://www.nintendolife.com/#article-210692",
   "https://news.xbox.com/en-us/?p=229465",
-  "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch"
+  "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+  "QXmThBGMPgS2nhLbdg4fy9",
+  "bMceyzfusX95eA7BSFYqHT",
+  "3hVVFAHRgXMkURosUhpUjA",
+  "aWVoiNkZ9XCWeDHFmxM26n",
+  "EtbzBmG44QZesehMfcp7x4",
+  "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+  "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
+  "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+  "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
+  "https://www.pushsquare.com/#article-210709",
+  "https://www.pushsquare.com/#article-210708",
+  "https://www.nintendolife.com/#article-210501",
+  "https://news.xbox.com/en-us/?p=229450",
+  "https://www.pushsquare.com/#article-210770"
  ],
  "titles": [
-  "Кооперативный мозг на двоих",
   "Pragmata берет новые вершины",
   "Меха-драки доберутся до PS5 к концу года",
   "Боги с характером и подвохом",
@@ -3021,7 +3020,8 @@
   "Возвращение эльфийского бунтаря",
   "Кровавый готический мир снова в деле",
   "Полмиллиона за полтора месяца",
-  "Консольщикам демо, а ПК — релиз"
+  "Консольщикам демо, а ПК — релиз",
+  "Душа художника против кремния"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/stranger-than-heaven-xbox-showcase-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
    "ts": "2026-12-17T17:15:38.338572+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Душа художника против кремния</b>\n\nГлава Sony Hiroki Totoki поделился мыслями об искусственном интеллекте в индустрии. Руководитель признает потенциал технологий, но остается скептиком и напоминает, что игроков привлекают прежде всего истории живых авторов.\n\n#индустрия #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/ca758accf613b/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+   "ts": "2026-12-17T18:39:40.202132+00:00",
    "tries": 0
   }
  ],
