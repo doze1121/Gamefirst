@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/nexus-mods-gen-ai-disclosure-rules",
   "https://www.rockpapershotgun.com/keep-talking-about-it-raw-power-games-call-for-wishlist-aid-as-they-and-their-historical-strategy-sandbox-chronicles-medieval-lose-funding",
   "https://www.rockpapershotgun.com/the-elder-scrolls-6-sentinel-already-has-a-nexus-mods-page-so-now-all-we-have-to-do-is-wait",
   "https://www.pushsquare.com/#article-208602",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210714",
   "https://www.nintendolife.com/#article-210712",
   "https://news.xbox.com/en-us/?p=229507",
-  "https://www.nintendolife.com/#article-210776"
+  "https://www.nintendolife.com/#article-210776",
+  "https://www.gematsu.com/?p=1094097"
  ],
  "titles": [
-  "Боги с характером и подвохом",
   "Могучие рейнджеры остались без своей студии",
   "Работы над ошибками в PoE 2",
   "Бумеранг вернулся не туда",
@@ -3021,7 +3020,8 @@
   "Консольщикам демо, а ПК — релиз",
   "Душа художника против кремния",
   "Сила личных связей Sony",
-  "Мозаичные мелодии Марио в кармане"
+  "Мозаичные мелодии Марио в кармане",
+  "Четыре в одном на новой консоли от Nintendo"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
    "ts": "2026-12-18T05:15:40.126824+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Четыре в одном на новой консоли от Nintendo</b>\n\nRabi x Laby: The Forgotten Story получила точную дату релиза в Японии. Полномасштабный ремейк сразу четырех частей серии выйдет на Switch 2 уже 22 апреля 2027 года.\n\n#релиз #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
+   "ts": "2026-12-18T06:45:52.102729+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-18T06:30:50.722296+00:00",
  "published": [
-  {
-   "ts": "2026-12-10T06:30:58.420311+00:00",
-   "title": "Инди-тишина перед бурей The Game Awards",
-   "body": "Прошедшая презентация Day of the Devs показала многообещающие новинки грядущего года. Среди них — необычные игры с пернатыми, ретро-проект по мотивам Twin Peaks и новое приключение от создателей Monument Valley из студии"
-  },
   {
    "ts": "2026-12-10T08:01:07.882894+00:00",
    "title": "Майкл Джордан от мира видеоигр",
