@@ -1,17 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/oblivion-and-skyrims-gap-was-bridged-by-forward-looking-books-about-a-murderous-floating-island-so-why-is-the-elder-scrolls-6-stuck-reanimating-a-world-thats-stood-still-since-2011",
-  "https://www.rockpapershotgun.com/rimworld-inspired-colony-sim-stardeus-gets-a-huge-update-representing-a-years-worth-of-expansion-and-revision-with-new-tools-for-evil-ai-overlords",
-  "https://www.gematsu.com/?p=1087353",
-  "https://www.gematsu.com/?p=1087349",
-  "https://www.pushsquare.com/#article-208498",
-  "https://www.nintendolife.com/#article-208567",
-  "https://news.xbox.com/en-us/?p=227802",
-  "https://www.rockpapershotgun.com/after-a-16-year-long-dev-period-faraway-a-shooting-star-arcade-game-about-siphoning-the-energy-of-other-stars-is-out-now",
-  "xuev5D6jtVJrBhFEHLqyCb",
-  "https://www.eurogamer.net/nintendo-cast-navi-actor-zelda-ocarina-of-time",
-  "https://www.pushsquare.com/#article-208642",
-  "https://www.pushsquare.com/#article-208472",
   "https://news.xbox.com/en-us/?p=227881",
   "Sp5TH5osZo8kkevi7rt5tY",
   "dz6SrsUvoohfbUDwcWhkaV",
@@ -2999,10 +2987,21 @@
   "https://www.gematsu.com/?p=1093910",
   "https://www.pushsquare.com/#article-210744",
   "https://www.nintendolife.com/#article-210739",
-  "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom"
+  "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
+  "LpSiPXrPjZN7JREsjvAPxY",
+  "f8sa4SLGnn8sAtuy6HPwQ",
+  "https://www.gematsu.com/?p=1093762",
+  "https://www.gematsu.com/?p=1091193",
+  "https://www.gematsu.com/?p=1094011",
+  "https://www.gematsu.com/?p=1093795",
+  "https://www.gematsu.com/?p=993020",
+  "https://www.pushsquare.com/#article-210757",
+  "https://www.pushsquare.com/#article-210742",
+  "https://www.nintendolife.com/#article-210752",
+  "https://news.xbox.com/en-us/?p=228968",
+  "X23WduuEW2jE4ArPT4nnQf"
  ],
  "titles": [
-  "Bungie решила дать игрокам шанс оценить Marathon бесплатно",
   "Корпорация сдалась под давлением регуляторов",
   "Небесные тропы снова в строю",
   "Сколько часов ушло на Switch и Switch 2?",
@@ -3021,7 +3020,8 @@
   "Вторая попытка для культового экшена",
   "Браузер для Steam Deck прямо на Steam Deck",
   "Добровольный финал для фанатской истории",
-  "Глава RGG Studio ошеломил фанатов странным заявлением"
+  "Глава RGG Studio ошеломил фанатов странным заявлением",
+  "Новая жизнь для First Light"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
    "ts": "2026-12-18T14:01:03.731474+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Новая жизнь для First Light</b>\n\nСерия First Light получит продолжение, причем разработкой занимается IO Interactive. Анонс развеял слухи о том, что франшизу под свое крыло может забрать Amazon.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/DoTAkfcg3KWfvEgNRNGcQS-1923-80.jpg",
+   "link": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+   "ts": "2026-12-18T15:46:05.819946+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-18T15:30:55.164017+00:00",
  "published": [
-  {
-   "ts": "2026-12-10T15:30:57.716229+00:00",
-   "title": "Microsoft Store снова всё испортил",
-   "body": "Релизный повторный анонс Star Wars KOTOR Remake неожиданно утёк в сеть прямо через магазин Microsoft. Пользователи успели рассмотреть свежие скриншоты и даже найти упоминания трейлера аккурат перед церемонией The Game Aw"
-  },
   {
    "ts": "2026-12-10T17:01:11.223557+00:00",
    "title": "Технологический прыжок Intel",
