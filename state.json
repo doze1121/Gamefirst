@@ -1,10 +1,5 @@
 {
  "ids": [
-  "672e00f2-04b8-4959-965d-e5d82f676b87",
-  "https://www.eurogamer.net/playstation-6-sony-financials-2026-hardware",
-  "https://www.eurogamer.net/steam-games-approvals-delayed-valve-response",
-  "https://www.pushsquare.com/#article-208651",
-  "https://www.nintendolife.com/#article-208655",
   "https://www.nintendolife.com/#article-208653",
   "https://www.nintendolife.com/#article-208652",
   "https://www.eurogamer.net/remakes-and-new-games-both-have-a-place-in-the-stable-says-nintendo-boss-buoyed-by-the-success-of-star-fox-and-ocarina-of-time",
@@ -2999,10 +2994,14 @@
   "https://www.nintendolife.com/#article-210766",
   "https://www.nintendolife.com/#article-210763",
   "https://news.xbox.com/en-us/?p=229534",
-  "https://www.eurogamer.net/vampire-survivors-party-game-free"
+  "https://www.eurogamer.net/vampire-survivors-party-game-free",
+  "9DpCLj49CXGpW7vN3SxaFL",
+  "https://www.gematsu.com/?p=1093706",
+  "https://www.nintendolife.com/#article-210573",
+  "https://news.xbox.com/en-us/?p=229544",
+  "6yB6BpaSMTdPLCbmTLV3NJ"
  ],
  "titles": [
-  "Сколько часов ушло на Switch и Switch 2?",
   "Вторая попытка для культового экшена",
   "Продолжение приключений не заставит себя ждать",
   "GameMaker затягивает пояса",
@@ -3021,7 +3020,8 @@
   "Глава RGG Studio ошеломил фанатов странным заявлением",
   "Новая жизнь для First Light",
   "Ужастик Outlast получит экранизацию",
-  "Праздничный сюрприз от авторов Vampire Survivors"
+  "Праздничный сюрприз от авторов Vampire Survivors",
+  "Прокатитесь с ветерком бесплатно"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/vampire-survivors-party-game-free",
    "ts": "2026-12-18T18:41:28.457683+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Прокатитесь с ветерком бесплатно</b>\n\nСерия аркадных авиасимуляторов готовится покорить новые высоты, а ПК-игроки теперь могут опробовать игру до покупки. В Steam неожиданно появилась бесплатная демоверсия Ace Combat 8: Wings of Theve.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-2560-80.png",
+   "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+   "ts": "2026-12-18T20:15:53.417664+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-18T20:01:05.490118+00:00",
  "published": [
-  {
-   "ts": "2026-12-10T20:01:15.943887+00:00",
-   "title": "Бюджеты игр стали слишком опасными",
-   "body": "Технический директор PlayStation Studios Луис Вильегас заявил, что раздутые бюджеты AAA-хитов угрожают всей индустрии. По его словам, разработчики уже пересматривают масштабы проектов, но реальным спасением в будущем дол"
-  },
   {
    "ts": "2026-12-11T05:01:05.621459+00:00",
    "title": "Dawn of War 4 наводит порядок в сети",
