@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/keep-talking-about-it-raw-power-games-call-for-wishlist-aid-as-they-and-their-historical-strategy-sandbox-chronicles-medieval-lose-funding",
   "https://www.rockpapershotgun.com/the-elder-scrolls-6-sentinel-already-has-a-nexus-mods-page-so-now-all-we-have-to-do-is-wait",
   "https://www.pushsquare.com/#article-208602",
   "https://www.nintendolife.com/#article-208607",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210712",
   "https://news.xbox.com/en-us/?p=229507",
   "https://www.nintendolife.com/#article-210776",
-  "https://www.gematsu.com/?p=1094097"
+  "https://www.gematsu.com/?p=1094097",
+  "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month"
  ],
  "titles": [
-  "Могучие рейнджеры остались без своей студии",
   "Работы над ошибками в PoE 2",
   "Бумеранг вернулся не туда",
   "Долгая дорога к звездной роли",
@@ -3021,7 +3020,8 @@
   "Душа художника против кремния",
   "Сила личных связей Sony",
   "Мозаичные мелодии Марио в кармане",
-  "Четыре в одном на новой консоли от Nintendo"
+  "Четыре в одном на новой консоли от Nintendo",
+  "Официальные моды для Dave the Diver"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg",
    "link": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
    "ts": "2026-12-18T06:45:52.102729+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Официальные моды для Dave the Diver</b>\n\nРазработчики Dave the Diver объявили, что в 2027 году в игре появится официальная поддержка модов, созданная совместно с CurseForge. Правда, не обошлось без потерь: уже в этом месяце из продажи пропадут кроссоверные DLC с Godzilla и Like a Dragon из-за истечения лицензий.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Dave-the-Diver-(Godzilla).png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
+   "ts": "2026-12-18T08:15:46.253616+00:00",
    "tries": 0
   }
  ],
