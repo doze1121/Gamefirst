@@ -1,15 +1,5 @@
 {
  "ids": [
-  "https://news.xbox.com/en-us/?p=227881",
-  "Sp5TH5osZo8kkevi7rt5tY",
-  "dz6SrsUvoohfbUDwcWhkaV",
-  "cymr7r2U8pDvNwk2pQ3s5M",
-  "cmSR4dyRJRnK8gT7Mk692W",
-  "kiVXTBD5kaUHFSZTMRaHBF",
-  "KALmWYPaur3Qicwf5RQPR3",
-  "https://www.eurogamer.net/arkane-union-xbox-more-expensive-marvels-blade",
-  "https://www.gematsu.com/?p=1087394",
-  "https://www.gematsu.com/?p=1087376",
   "https://www.pushsquare.com/#article-208644",
   "https://www.nintendolife.com/#article-208649",
   "https://www.nintendolife.com/#article-208648",
@@ -2999,10 +2989,19 @@
   "https://www.pushsquare.com/#article-210742",
   "https://www.nintendolife.com/#article-210752",
   "https://news.xbox.com/en-us/?p=228968",
-  "X23WduuEW2jE4ArPT4nnQf"
+  "X23WduuEW2jE4ArPT4nnQf",
+  "zKC9buPEKsHWFTkaV6acJE",
+  "Yeq7kYBWwv5tZnyZQEXg7f",
+  "RZcJiaaxCAFAvRiukBu7YZ",
+  "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+  "https://www.pushsquare.com/#article-210246",
+  "https://www.nintendolife.com/#article-210701",
+  "https://www.nintendolife.com/#article-210715",
+  "https://news.xbox.com/en-us/?p=229145",
+  "https://news.xbox.com/en-us/?p=229497",
+  "Qiqs9c3Uwq9bFoQBLcQeUW"
  ],
  "titles": [
-  "Корпорация сдалась под давлением регуляторов",
   "Небесные тропы снова в строю",
   "Сколько часов ушло на Switch и Switch 2?",
   "Вторая попытка для культового экшена",
@@ -3021,7 +3020,8 @@
   "Браузер для Steam Deck прямо на Steam Deck",
   "Добровольный финал для фанатской истории",
   "Глава RGG Studio ошеломил фанатов странным заявлением",
-  "Новая жизнь для First Light"
+  "Новая жизнь для First Light",
+  "Ужастик Outlast получит экранизацию"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
    "ts": "2026-12-18T15:46:05.819946+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Ужастик Outlast получит экранизацию</b>\n\nФраншиза Outlast официально перебирается на большие экраны. К созданию фильма приложит руку продюсер хоррора от Zach Cregger и дистрибьюторы хитовой The Exit 8, а помогать им будут сами авто\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/KGJFwuu7PbJazeNxXfWNNn-1920-80.jpg",
+   "link": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
+   "ts": "2026-12-18T17:15:43.956408+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-18T17:01:08.634362+00:00",
  "published": [
-  {
-   "ts": "2026-12-10T17:01:11.223557+00:00",
-   "title": "Технологический прыжок Intel",
-   "body": "Вице-президент Intel намекнул, что будущие процессоры Nova Lake получат передовые вычислительные тайлы на базе техпроцесса 18A-P. Ожидается, что новая архитектура обеспечит прирост производительности на 9% при том же эне"
-  },
   {
    "ts": "2026-12-10T18:30:58.774051+00:00",
    "title": "Четкая картинка без Pro-версии",
