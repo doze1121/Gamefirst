@@ -1,16 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/the-elder-scrolls-6-sentinel-story-speculation",
-  "https://www.pushsquare.com/#article-208627",
-  "https://www.pushsquare.com/#article-208578",
-  "https://www.nintendolife.com/#article-208630",
-  "https://www.nintendolife.com/#article-208623",
-  "https://news.xbox.com/en-us/?p=227932",
-  "https://news.xbox.com/en-us/?p=227577",
-  "HdL9xB8z2YNR6vUUaiGkqe",
-  "jUuGsmZFSvWXSgMRHPFH96",
-  "5adSYg4qPYDhpS7PDdTBVA",
-  "https://www.eurogamer.net/god-of-war-laufey-delayed-may-three-months",
   "https://www.rockpapershotgun.com/oblivion-and-skyrims-gap-was-bridged-by-forward-looking-books-about-a-murderous-floating-island-so-why-is-the-elder-scrolls-6-stuck-reanimating-a-world-thats-stood-still-since-2011",
   "https://www.rockpapershotgun.com/rimworld-inspired-colony-sim-stardeus-gets-a-huge-update-representing-a-years-worth-of-expansion-and-revision-with-new-tools-for-evil-ai-overlords",
   "https://www.gematsu.com/?p=1087353",
@@ -2999,10 +2988,20 @@
   "https://www.gematsu.com/?p=1093968",
   "https://www.pushsquare.com/#article-210732",
   "https://www.nintendolife.com/#article-210733",
-  "j2sUEu3vnvp7hGw7Q7KjtD"
+  "j2sUEu3vnvp7hGw7Q7KjtD",
+  "FQRxgDvLGVwD3oSVX5p9h",
+  "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+  "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
+  "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+  "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
+  "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
+  "https://www.gematsu.com/?p=1093674",
+  "https://www.gematsu.com/?p=1093910",
+  "https://www.pushsquare.com/#article-210744",
+  "https://www.nintendolife.com/#article-210739",
+  "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom"
  ],
  "titles": [
-  "Профессор Лейтон впервые заглянул на PlayStation",
   "Bungie решила дать игрокам шанс оценить Marathon бесплатно",
   "Корпорация сдалась под давлением регуляторов",
   "Небесные тропы снова в строю",
@@ -3021,7 +3020,8 @@
   "Официальные моды для Dave the Diver",
   "Вторая попытка для культового экшена",
   "Браузер для Steam Deck прямо на Steam Deck",
-  "Добровольный финал для фанатской истории"
+  "Добровольный финал для фанатской истории",
+  "Глава RGG Studio ошеломил фанатов странным заявлением"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
    "ts": "2026-12-18T12:45:45.303679+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Глава RGG Studio ошеломил фанатов странным заявлением</b>\n\nРуководитель студии Масаёси Йокояма выдал базу, от которой уши вянут. Он заявил, что спокойно переживет уход всех женщин-фанаток из серии Like A Dragon, лишь бы парней в фандоме оставалось достаточно для продаж.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/ss_a5dc2606f11a318044cff8b9d48270f9ed034f7a.1920x1080.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
+   "ts": "2026-12-18T14:01:03.731474+00:00",
    "tries": 0
   }
  ],
