@@ -1,18 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087358",
-  "https://www.pushsquare.com/#article-208614",
-  "https://www.pushsquare.com/#article-208517",
-  "https://www.nintendolife.com/#article-208610",
-  "https://www.nintendolife.com/#article-208609",
-  "https://www.gematsu.com/?p=1087430",
-  "https://www.gematsu.com/?p=1087178",
-  "https://www.nintendolife.com/#article-208621",
-  "https://www.rockpapershotgun.com/goddess-of-victory-nikkes-pc-launcher-suffers-potential-malware-infection-with-its-publishers-suggesting-folks-whove-booted-since-late-september-do-a-security-check",
-  "GcaaSuLZpsU8MyNaqVRJg8",
-  "QumTBcfEor67CExCXYqwvV",
-  "bbesAUNVGhJQfAAkQmDAHE",
-  "Pc5BFchMY6bwJofbv9cZzg",
   "https://www.eurogamer.net/the-elder-scrolls-6-sentinel-story-speculation",
   "https://www.pushsquare.com/#article-208627",
   "https://www.pushsquare.com/#article-208578",
@@ -2999,10 +2986,22 @@
   "https://www.gematsu.com/?p=1093703",
   "https://www.nintendolife.com/#article-210735",
   "https://www.nintendolife.com/#article-210730",
-  "46TWFqHH9A2bSDHvGeUJ6Y"
+  "46TWFqHH9A2bSDHvGeUJ6Y",
+  "6WtJ4uFZXmqKjnfei4jUUJ",
+  "YsZKE85h5R2gHpeseUdCtL",
+  "Lxti5nmNcaF8rD7hKtVBML",
+  "3VcWCcKPr7JFLLnoYP9JTd",
+  "LgodHTD752Dbg5Dj3McL4R",
+  "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
+  "https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack",
+  "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
+  "https://www.gematsu.com/?p=1093974",
+  "https://www.gematsu.com/?p=1093968",
+  "https://www.pushsquare.com/#article-210732",
+  "https://www.nintendolife.com/#article-210733",
+  "j2sUEu3vnvp7hGw7Q7KjtD"
  ],
  "titles": [
-  "Долгая дорога к звездной роли",
   "Профессор Лейтон впервые заглянул на PlayStation",
   "Bungie решила дать игрокам шанс оценить Marathon бесплатно",
   "Корпорация сдалась под давлением регуляторов",
@@ -3021,7 +3020,8 @@
   "Четыре в одном на новой консоли от Nintendo",
   "Официальные моды для Dave the Diver",
   "Вторая попытка для культового экшена",
-  "Браузер для Steam Deck прямо на Steam Deck"
+  "Браузер для Steam Deck прямо на Steam Deck",
+  "Добровольный финал для фанатской истории"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/THJSoi9B2op3Sv7eyzD5So-1920-80.jpg",
    "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
    "ts": "2026-12-18T11:15:45.973723+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Добровольный финал для фанатской истории</b>\n\nЭнтузиасты, занимавшиеся восстановлением старого контента Destiny 2, свернули свои проекты после беседы с Bungie. Авторы уверяют, что приняли это решение самостоятельно, и считают такой исход лучшим из возможных для будущего игры.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
+   "ts": "2026-12-18T12:45:45.303679+00:00",
    "tries": 0
   }
  ],
