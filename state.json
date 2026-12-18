@@ -1,18 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-164739",
-  "https://www.pushsquare.com/#article-208654",
-  "pUnfJRpx6td2WZrb7WUerB",
-  "https://www.eurogamer.net/dragons-dogma-2-dungeon-meshi-collaboration-out-now",
-  "https://www.eurogamer.net/guild-wars-1-afterlife-announced-20-years",
-  "https://www.rockpapershotgun.com/nexus-mods-rule-out-barring-ai-generated-creations-from-their-site",
-  "https://www.gematsu.com/?p=1087258",
-  "https://www.pushsquare.com/#article-208593",
-  "https://www.nintendolife.com/#article-207828",
-  "https://www.nintendolife.com/#article-208594",
-  "https://www.pushsquare.com/#article-208656",
-  "CfindVsX2c9eWBGzkuwFvU",
-  "iethVgnN8UFE2BvTHrw6iA",
   "https://www.eurogamer.net/nexus-mods-gen-ai-disclosure-rules",
   "https://www.rockpapershotgun.com/keep-talking-about-it-raw-power-games-call-for-wishlist-aid-as-they-and-their-historical-strategy-sandbox-chronicles-medieval-lose-funding",
   "https://www.rockpapershotgun.com/the-elder-scrolls-6-sentinel-already-has-a-nexus-mods-page-so-now-all-we-have-to-do-is-wait",
@@ -2999,10 +2986,22 @@
   "https://www.pushsquare.com/#article-210770",
   "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
   "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero",
-  "https://www.pushsquare.com/#article-210771"
+  "https://www.pushsquare.com/#article-210771",
+  "Buxy34i7GXgoKx5AjyiNgn",
+  "m2DehRPBuNvrmBRrnaTsiE",
+  "ZR7YMRPhrwbpRQRGTZXWxh",
+  "sdQdMSG8oKGWJdYu53XRAY",
+  "gNyVdoowPvnXsZCkRXvwAG",
+  "https://www.pushsquare.com/#article-210713",
+  "https://www.nintendolife.com/#article-210411",
+  "https://www.nintendolife.com/#article-210717",
+  "https://www.nintendolife.com/#article-210716",
+  "https://www.nintendolife.com/#article-210714",
+  "https://www.nintendolife.com/#article-210712",
+  "https://news.xbox.com/en-us/?p=229507",
+  "https://www.nintendolife.com/#article-210776"
  ],
  "titles": [
-  "Меха-драки доберутся до PS5 к концу года",
   "Боги с характером и подвохом",
   "Могучие рейнджеры остались без своей студии",
   "Работы над ошибками в PoE 2",
@@ -3021,7 +3020,8 @@
   "Полмиллиона за полтора месяца",
   "Консольщикам демо, а ПК — релиз",
   "Душа художника против кремния",
-  "Сила личных связей Sony"
+  "Сила личных связей Sony",
+  "Мозаичные мелодии Марио в кармане"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/fef43fa9c9df2/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
    "ts": "2026-12-17T20:15:39.274453+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Мозаичные мелодии Марио в кармане</b>\n\nПриложение Nintendo Music пополнилось саундтреками классических головоломок Mario's Super Picross для SNES и Mario's Picross для Game Boy. Библиотеку сервиса освежили расслабляющие композиции Тосиюки Уэно образца 1995 года.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/5bad6c75786f6/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
+   "ts": "2026-12-18T05:15:40.126824+00:00",
    "tries": 0
   }
  ],
