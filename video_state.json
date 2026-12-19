@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-22 12:00",
   "2026-11-22 19:00",
   "2026-11-23 12:00",
   "2026-11-23 19:00",
@@ -59,7 +58,8 @@
   "2026-12-17 12:00",
   "2026-12-17 19:00",
   "2026-12-18 12:00",
-  "2026-12-18 19:00"
+  "2026-12-18 19:00",
+  "2026-12-19 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -180,15 +180,10 @@
   "https://news.xbox.com/en-us/?p=229507",
   "8d41d600-b596-4081-8526-f27063ab3af5",
   "04c22aea-b45a-4c89-9c77-35b155e031ca",
-  "https://www.pushsquare.com/#article-210801"
+  "https://www.pushsquare.com/#article-210801",
+  "https://www.gematsu.com/?p=1094303"
  ],
  "topics": [
-  {
-   "ts": "2026-12-01T09:03:12.337919+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Карли Рэй Джепсен купила PS5 из-за GTA 6",
-   "src": "Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts"
-  },
   {
    "ts": "2026-12-01T16:01:32.202299+00:00",
    "game": "",
@@ -422,6 +417,12 @@
    "game": "The Witcher 4",
    "title": "В The Witcher 4 будет мощный упор на допквесты!",
    "src": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content"
+  },
+  {
+   "ts": "2026-12-19T09:01:44.080894+00:00",
+   "game": "Halo",
+   "title": "Экранизации Halo и Warcraft",
+   "src": "Xbox expands partnership with Skydance to develop Halo film, Warcraft TV series"
   }
  ]
 }
