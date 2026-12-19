@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208671",
-  "https://www.nintendolife.com/#article-208667",
   "https://www.pushsquare.com/#article-208741",
   "h4cGv4ewnKXXzdh3yrbwzg",
   "dGoVvD5qjbh7zq2ktdy2CG",
@@ -2999,10 +2997,11 @@
   "https://www.gematsu.com/?p=1094093",
   "https://www.nintendolife.com/#article-210777",
   "https://www.nintendolife.com/#article-210823",
-  "fbe3acb4-3ade-484b-8c5a-ef219b4edfbc"
+  "fbe3acb4-3ade-484b-8c5a-ef219b4edfbc",
+  "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
+  "https://www.gematsu.com/?p=1094295"
  ],
  "titles": [
-  "GameMaker затягивает пояса",
   "Возвращение эльфийского бунтаря",
   "Кровавый готический мир снова в деле",
   "Полмиллиона за полтора месяца",
@@ -3021,7 +3020,8 @@
   "Праздничный сюрприз от авторов Vampire Survivors",
   "Прокатитесь с ветерком бесплатно",
   "Бесплатный билет в зону боевых действий",
-  "Экранизации мечты для геймеров"
+  "Экранизации мечты для геймеров",
+  "Панда и Аои Тодо вступают в бой"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
    "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
    "ts": "2026-12-19T06:58:43.977601+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Панда и Аои Тодо вступают в бой</b>\n\nСписок бойцов многопользовательской выживалки Jujutsu Kaisen Rumble: Survivaton пополнился двумя новыми персонажами. К битве присоединятся колоритный студент Тодо и грозная Панда из популярного аниме-хита.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Jujutsu-Kaisen-PV_12-19-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+   "ts": "2026-12-19T08:30:57.640944+00:00",
    "tries": 0
   }
  ],
