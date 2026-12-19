@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-22 19:00",
   "2026-11-23 12:00",
   "2026-11-23 19:00",
   "2026-11-24 12:00",
@@ -59,7 +58,8 @@
   "2026-12-17 19:00",
   "2026-12-18 12:00",
   "2026-12-18 19:00",
-  "2026-12-19 12:00"
+  "2026-12-19 12:00",
+  "2026-12-19 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -181,15 +181,10 @@
   "8d41d600-b596-4081-8526-f27063ab3af5",
   "04c22aea-b45a-4c89-9c77-35b155e031ca",
   "https://www.pushsquare.com/#article-210801",
-  "https://www.gematsu.com/?p=1094303"
+  "https://www.gematsu.com/?p=1094303",
+  "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
  ],
  "topics": [
-  {
-   "ts": "2026-12-01T16:01:32.202299+00:00",
-   "game": "",
-   "title": "В школах будут учить делать игры!",
-   "src": "England's schools will get a game design GCSE from 2028, so \"young people can get started on building GTA 7, rather than just playing GTA 6\""
-  },
   {
    "ts": "2026-12-02T09:01:26.945967+00:00",
    "game": "BioShock",
@@ -423,6 +418,12 @@
    "game": "Halo",
    "title": "Экранизации Halo и Warcraft",
    "src": "Xbox expands partnership with Skydance to develop Halo film, Warcraft TV series"
+  },
+  {
+   "ts": "2026-12-19T16:01:50.463388+00:00",
+   "game": "Like a Dragon",
+   "title": "Скандал в RGG Studio!",
+   "src": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
   }
  ]
 }

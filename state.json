@@ -1,15 +1,5 @@
 {
  "ids": [
-  "jZusxSVTRiRAeXDxhVWbwA",
-  "https://www.eurogamer.net/grand-theft-auto-6-38-new-screenshots",
-  "https://www.rockpapershotgun.com/apex-legends-adds-a-grumpy-teamwiping-godzilla-to-its-growing-history-of-unappealing-crossovers",
-  "https://www.rockpapershotgun.com/nvidia-ensure-unboxing-a-ludicrously-expensive-new-graphics-card-isnt-limited-to-real-life-in-these-ram-crisis-times-by-releasing-a-geforce-8800-gtx-unpacking-sim",
-  "https://www.pushsquare.com/#article-208494",
-  "https://www.pushsquare.com/#article-208697",
-  "https://www.nintendolife.com/#article-208702",
-  "https://www.nintendolife.com/#article-208708",
-  "https://www.nintendolife.com/#article-208691",
-  "C9WBsccHmY4sEHNKez2dSJ",
   "khiUQemrxCFyyCyEdUTMbY",
   "J4kDsvmeatFDn6z2nTNBT5",
   "https://www.rockpapershotgun.com/ablahshikar-is-a-maximalist-sickos-only-salvage-survival-crpg-about-ripping-organs-out-of-warships-and-pawning-off-strange-goods-thats-now-out-in-early-access",
@@ -2999,10 +2989,19 @@
   "https://www.pushsquare.com/#article-210806",
   "https://www.pushsquare.com/#article-210801",
   "https://www.nintendolife.com/#article-210808",
-  "https://www.nintendolife.com/#article-210824"
+  "https://www.nintendolife.com/#article-210824",
+  "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+  "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+  "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
+  "https://www.gematsu.com/?p=1094160",
+  "https://www.pushsquare.com/#article-210798",
+  "https://www.pushsquare.com/#article-210811",
+  "https://www.nintendolife.com/#article-210800",
+  "https://www.nintendolife.com/#article-210810",
+  "https://news.xbox.com/en-us/?p=229539",
+  "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz"
  ],
  "titles": [
-  "Душа художника против кремния",
   "Сила личных связей Sony",
   "Мозаичные мелодии Марио в кармане",
   "Четыре в одном на новой консоли от Nintendo",
@@ -3021,7 +3020,8 @@
   "Кинобум от Microsoft",
   "Камни, дружба и хаос",
   "Первое большое приключение в океане",
-  "Работа над ошибками для Dragonwilds"
+  "Работа над ошибками для Dragonwilds",
+  "Временный пропуск в эпицентр перестрелок"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/a98d30a2e4b91/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
    "ts": "2026-12-19T14:30:57.014382+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Временный пропуск в эпицентр перестрелок</b>\n\nActivision открыла свободный доступ к Call of Duty: Modern Warfare 2019 до 21 декабря. Все желающие смогут опробовать не только мультиплеерные батареи, но и полноценный тактический режим DMZ абсолютно бесплатно.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+   "ts": "2026-12-19T16:01:14.854168+00:00",
    "tries": 0
   }
  ],
