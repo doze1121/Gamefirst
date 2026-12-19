@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Ужастик Outlast получит экранизацию</b>\n\nФраншиза Outlast официально перебирается на большие экраны. К созданию фильма приложит руку продюсер хоррора от Zach Cregger и дистрибьюторы хитовой The Exit 8, а помогать им будут сами авто\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/KGJFwuu7PbJazeNxXfWNNn-1920-80.jpg",
-   "link": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-   "ts": "2026-12-18T17:15:43.956408+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Праздничный сюрприз от авторов Vampire Survivors</b>\n\nСоздатели Vampire Survivors выпустили неожиданную праздничную новинку Vampire Party — аркаду, где можно кидаться камнями в друзей. Новую игру можно забрать бесплатно в течение ограниченного времени.\n\n#анонс\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/vampire-survivors-party-game-free",
@@ -3046,13 +3039,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-18T20:01:05.490118+00:00",
+ "last_post": "2026-12-19T05:15:43.492935+00:00",
  "published": [
-  {
-   "ts": "2026-12-11T05:01:05.621459+00:00",
-   "title": "Dawn of War 4 наводит порядок в сети",
-   "body": "Для стратегии вышел первый крупный патч, который заметно ускорил поиск матчей в мультиплеере. Разработчики также избавились от раздражающей задержки ввода, сделав сетевые батареи намного комфортнее."
-  },
   {
    "ts": "2026-12-11T06:31:04.578307+00:00",
    "title": "Точное время старта Path of Exile 2",
@@ -3482,6 +3470,11 @@
    "ts": "2026-12-18T20:01:05.490118+00:00",
    "title": "Новая жизнь для First Light",
    "body": "Серия First Light получит продолжение, причем разработкой занимается IO Interactive. Анонс развеял слухи о том, что франшизу под свое крыло может забрать Amazon."
+  },
+  {
+   "ts": "2026-12-19T05:15:43.492935+00:00",
+   "title": "Ужастик Outlast получит экранизацию",
+   "body": "Франшиза Outlast официально перебирается на большие экраны. К созданию фильма приложит руку продюсер хоррора от Zach Cregger и дистрибьюторы хитовой The Exit 8, а помогать им будут сами авто"
   }
  ],
  "last_digest": "2026-W50"
