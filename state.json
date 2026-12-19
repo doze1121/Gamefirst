@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208639",
-  "https://www.pushsquare.com/#article-208682",
-  "https://www.nintendolife.com/#article-208683",
-  "https://www.nintendolife.com/#article-208679",
   "https://news.xbox.com/en-us/?p=227948",
   "https://www.eurogamer.net/world-of-warcraft-forever-hotfix-flag-carrier-plainsrunning",
   "xPD5yxdFjTi7rddRqfjpmF",
@@ -2999,10 +2995,13 @@
   "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
   "https://www.gematsu.com/?p=1093352",
   "ac712b51-3c12-46bd-886e-17ff0050e5f3",
-  "https://www.gematsu.com/?p=1094303"
+  "https://www.gematsu.com/?p=1094303",
+  "https://www.pushsquare.com/#article-210783",
+  "https://www.nintendolife.com/#article-210791",
+  "https://www.nintendolife.com/#article-210784",
+  "Vse823qmFJ5HACY7SJLa7Z"
  ],
  "titles": [
-  "Кровавый готический мир снова в деле",
   "Полмиллиона за полтора месяца",
   "Консольщикам демо, а ПК — релиз",
   "Душа художника против кремния",
@@ -3021,7 +3020,8 @@
   "Бесплатный билет в зону боевых действий",
   "Экранизации мечты для геймеров",
   "Панда и Аои Тодо вступают в бой",
-  "Кинобум от Microsoft"
+  "Кинобум от Microsoft",
+  "Камни, дружба и хаос"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Skydance_12-18-26.jpg",
    "link": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
    "ts": "2026-12-19T10:01:01.059611+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Камни, дружба и хаос</b>\n\nСоздатели Vampire Survivors неожиданно выпустили аркадную тусовку Vampire Party, где игроки кидаются друг в друга камнями. Новинка уже доступна всем желающим совершенно бесплатно, но забрать ее нужно до конца недели.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/UEAAbV2C5EhTD7AMrgpUm6-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+   "ts": "2026-12-19T11:30:59.123726+00:00",
    "tries": 0
   }
  ],
