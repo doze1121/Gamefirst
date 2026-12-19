@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208716",
-  "https://www.nintendolife.com/#article-208768",
-  "MLVNJadhA53djPwD8EkdLQ",
-  "4e6875ea-3814-46d6-a5d2-42d97f0118b2",
   "https://www.eurogamer.net/what-weve-been-playing-vice-city-zelda-world-of-warcraft-forever",
   "https://www.gematsu.com/?p=1087524",
   "https://www.gematsu.com/?p=1087506",
@@ -2999,10 +2995,13 @@
   "https://www.gematsu.com/?p=1094276",
   "https://www.pushsquare.com/#article-210799",
   "https://www.nintendolife.com/#article-210819",
-  "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years"
+  "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+  "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+  "https://news.xbox.com/en-us/?p=229591",
+  "https://news.xbox.com/en-us/?p=229557",
+  "rLBJ3U58q9kqfbEhv4R42E"
  ],
  "titles": [
-  "Четыре в одном на новой консоли от Nintendo",
   "Официальные моды для Dave the Diver",
   "Вторая попытка для культового экшена",
   "Браузер для Steam Deck прямо на Steam Deck",
@@ -3021,7 +3020,8 @@
   "Работа над ошибками для Dragonwilds",
   "Временный пропуск в эпицентр перестрелок",
   "Предсказуемый триумф",
-  "Ностальгия по эпохе 3DS"
+  "Ностальгия по эпохе 3DS",
+  "Трагическое прошлое новой расы"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/moonblade.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
    "ts": "2026-12-19T19:01:20.631742+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Трагическое прошлое новой расы</b>\n\nРазработчики Guild Wars 3 раскрыли последние играбельные расы. Ими стали светящиеся эльфы с тяжелой историей, чья цивилизация угасла задолго до событий первых двух частей серии. Создатели обещают сделать их глубокими персонажами, а не просто красивыми модельками.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1280-80.png",
+   "link": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+   "ts": "2026-12-19T20:30:50.880622+00:00",
    "tries": 0
   }
  ],
