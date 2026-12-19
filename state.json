@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://news.xbox.com/en-us/?p=227948",
-  "https://www.eurogamer.net/world-of-warcraft-forever-hotfix-flag-carrier-plainsrunning",
-  "xPD5yxdFjTi7rddRqfjpmF",
-  "https://www.eurogamer.net/nintendo-switch-2-no-plans-for-more-price-hikes",
-  "https://www.eurogamer.net/world-of-warcraft-forever-launch-twitch-most-viewed",
-  "https://www.gematsu.com/?p=1087438",
-  "https://www.pushsquare.com/#article-208694",
   "https://www.pushsquare.com/#article-208693",
   "https://www.nintendolife.com/#article-208660",
   "https://www.nintendolife.com/#article-208686",
@@ -2999,10 +2992,16 @@
   "https://www.pushsquare.com/#article-210783",
   "https://www.nintendolife.com/#article-210791",
   "https://www.nintendolife.com/#article-210784",
-  "Vse823qmFJ5HACY7SJLa7Z"
+  "Vse823qmFJ5HACY7SJLa7Z",
+  "kxc6jAzMmrCF2oKmaDSewB",
+  "obo6WEHhF4GP2bVN5gntZ7",
+  "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
+  "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps",
+  "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
+  "https://www.nintendolife.com/#article-210790",
+  "aVqTmBBKsotcQTLMckXCUH"
  ],
  "titles": [
-  "Полмиллиона за полтора месяца",
   "Консольщикам демо, а ПК — релиз",
   "Душа художника против кремния",
   "Сила личных связей Sony",
@@ -3021,7 +3020,8 @@
   "Экранизации мечты для геймеров",
   "Панда и Аои Тодо вступают в бой",
   "Кинобум от Microsoft",
-  "Камни, дружба и хаос"
+  "Камни, дружба и хаос",
+  "Первое крупное дополнении для Raft"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/UEAAbV2C5EhTD7AMrgpUm6-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
    "ts": "2026-12-19T11:30:59.123726+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Первое крупное дополнении для Raft</b>\n\nСпустя четыре года после выхода из раннего доступа популярный симулятор выживания в океане наконец получит масштабное сюжетное расширение. Разработчики из Redbeet Interactive зовут игроков исследовать неизвественные глубы уже в начале следующего года.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-2560-80.jpg",
+   "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+   "ts": "2026-12-19T13:01:05.721993+00:00",
    "tries": 0
   }
  ],
