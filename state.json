@@ -1,13 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208693",
-  "https://www.nintendolife.com/#article-208660",
-  "https://www.nintendolife.com/#article-208686",
-  "https://news.xbox.com/en-us/?p=227957",
-  "https://news.xbox.com/en-us/?p=227845",
-  "https://www.nintendolife.com/#article-208242",
-  "NHo8adJVihGEEKcvZUAqcn",
-  "WHTaLt43ccyMkqasjKA32m",
   "jZusxSVTRiRAeXDxhVWbwA",
   "https://www.eurogamer.net/grand-theft-auto-6-38-new-screenshots",
   "https://www.rockpapershotgun.com/apex-legends-adds-a-grumpy-teamwiping-godzilla-to-its-growing-history-of-unappealing-crossovers",
@@ -2999,10 +2991,17 @@
   "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps",
   "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
   "https://www.nintendolife.com/#article-210790",
-  "aVqTmBBKsotcQTLMckXCUH"
+  "aVqTmBBKsotcQTLMckXCUH",
+  "ufb76HY7AyVBxXLGNvHZPf",
+  "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
+  "https://www.gematsu.com/?p=1094149",
+  "https://www.gematsu.com/?p=1094144",
+  "https://www.pushsquare.com/#article-210806",
+  "https://www.pushsquare.com/#article-210801",
+  "https://www.nintendolife.com/#article-210808",
+  "https://www.nintendolife.com/#article-210824"
  ],
  "titles": [
-  "Консольщикам демо, а ПК — релиз",
   "Душа художника против кремния",
   "Сила личных связей Sony",
   "Мозаичные мелодии Марио в кармане",
@@ -3021,7 +3020,8 @@
   "Панда и Аои Тодо вступают в бой",
   "Кинобум от Microsoft",
   "Камни, дружба и хаос",
-  "Первое большое приключение в океане"
+  "Первое большое приключение в океане",
+  "Работа над ошибками для Dragonwilds"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-2560-80.jpg",
    "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
    "ts": "2026-12-19T13:01:35.666251+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Работа над ошибками для Dragonwilds</b>\n\nСтудия Jagex готовит патч 1.1.1 для выживача RuneScape: Dragonwilds на Switch 2, который выйдет уже в следующем месяце. Разработчики признали, что релизная версия работала не лучшим образом, поэтому готовящееся обновление целиком сосредоточено на улучшении производительности консольного порта.\n\n#Nintendo #новости\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/a98d30a2e4b91/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+   "ts": "2026-12-19T14:30:57.014382+00:00",
    "tries": 0
   }
  ],
