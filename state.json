@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208741",
-  "h4cGv4ewnKXXzdh3yrbwzg",
-  "dGoVvD5qjbh7zq2ktdy2CG",
-  "https://www.eurogamer.net/queens-domain-now-playing",
   "https://www.pushsquare.com/#article-208639",
   "https://www.pushsquare.com/#article-208682",
   "https://www.nintendolife.com/#article-208683",
@@ -2999,10 +2995,13 @@
   "https://www.nintendolife.com/#article-210823",
   "fbe3acb4-3ade-484b-8c5a-ef219b4edfbc",
   "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
-  "https://www.gematsu.com/?p=1094295"
+  "https://www.gematsu.com/?p=1094295",
+  "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+  "https://www.gematsu.com/?p=1093352",
+  "ac712b51-3c12-46bd-886e-17ff0050e5f3",
+  "https://www.gematsu.com/?p=1094303"
  ],
  "titles": [
-  "Возвращение эльфийского бунтаря",
   "Кровавый готический мир снова в деле",
   "Полмиллиона за полтора месяца",
   "Консольщикам демо, а ПК — релиз",
@@ -3021,7 +3020,8 @@
   "Прокатитесь с ветерком бесплатно",
   "Бесплатный билет в зону боевых действий",
   "Экранизации мечты для геймеров",
-  "Панда и Аои Тодо вступают в бой"
+  "Панда и Аои Тодо вступают в бой",
+  "Кинобум от Microsoft"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Jujutsu-Kaisen-PV_12-19-26.jpg",
    "link": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
    "ts": "2026-12-19T08:30:57.640944+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Кинобум от Microsoft</b>\n\nXbox расширяет сотрудничество со студией Skydance для переноса своих главных франшиз на экраны. В планах значится полноценный полнометражный фильм по вселенной Halo и сериал по мотивам леген\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Skydance_12-18-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
+   "ts": "2026-12-19T10:01:01.059611+00:00",
    "tries": 0
   }
  ],
