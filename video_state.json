@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-23 12:00",
   "2026-11-23 19:00",
   "2026-11-24 12:00",
   "2026-11-24 19:00",
@@ -59,7 +58,8 @@
   "2026-12-18 12:00",
   "2026-12-18 19:00",
   "2026-12-19 12:00",
-  "2026-12-19 19:00"
+  "2026-12-19 19:00",
+  "2026-12-20 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -182,15 +182,10 @@
   "04c22aea-b45a-4c89-9c77-35b155e031ca",
   "https://www.pushsquare.com/#article-210801",
   "https://www.gematsu.com/?p=1094303",
-  "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
+  "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+  "https://www.nintendolife.com/#article-210832"
  ],
  "topics": [
-  {
-   "ts": "2026-12-02T09:01:26.945967+00:00",
-   "game": "BioShock",
-   "title": "Bioshock в Xbox Game Pass",
-   "src": "Every BioShock Game Is Coming to Xbox Game Pass This Month"
-  },
   {
    "ts": "2026-12-02T16:08:52.834063+00:00",
    "game": "State of Decay 3",
@@ -424,6 +419,12 @@
    "game": "Like a Dragon",
    "title": "Скандал в RGG Studio!",
    "src": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
+  },
+  {
+   "ts": "2026-12-20T09:01:33.201157+00:00",
+   "game": "The Duskbloods",
+   "title": "Лимитка Switch 2 и The Duskbloods",
+   "src": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2"
   }
  ]
 }
