@@ -1,6 +1,5 @@
 {
  "ids": [
-  "TjiTqSTCUjUvNYtSvTzFwm",
   "4ixbQUcTwPzjvbXwGGDWuA",
   "https://www.eurogamer.net/crimson-desert-charting-the-unknown-now-playing",
   "https://www.eurogamer.net/square-enix-nier-automata-update-required-file-size-366gb",
@@ -2999,10 +2998,10 @@
   "https://news.xbox.com/en-us/?p=229627",
   "3ca7b70b-f353-49b0-b3bd-cef042934e47",
   "https://www.pushsquare.com/#article-210830",
-  "https://www.nintendolife.com/#article-210832"
+  "https://www.nintendolife.com/#article-210832",
+  "https://www.nintendolife.com/#article-210833"
  ],
  "titles": [
-  "Добровольный финал для фанатской истории",
   "Глава RGG Studio ошеломил фанатов странным заявлением",
   "Новая жизнь для First Light",
   "Ужастик Outlast получит экранизацию",
@@ -3021,7 +3020,8 @@
   "Трагическое прошлое новой расы",
   "Работа над ошибками для Riftbound",
   "Неприятный сюрприз для коллекционеров",
-  "Очередной удар по кошелькам коллекционеров"
+  "Очередной удар по кошелькам коллекционеров",
+  "Планы на ринг"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/3be3cf9267279/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
    "ts": "2026-12-20T08:15:54.971832+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Планы на ринг</b>\n\nПродюсер free-to-play баталий Pokémon Champions Масааки Хосино поделился с прессой планами по развитию проекта. После недавнего релиза крупного патча 1.3.0 авторы намерены и дальше расширять списки доступных карманных монстров и механик для соревновательных матчей.\n\n#Nintendo #новости\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/dd7f353aa28b6/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
+   "ts": "2026-12-20T09:45:38.987601+00:00",
    "tries": 0
   }
  ],
