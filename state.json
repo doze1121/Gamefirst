@@ -1,6 +1,5 @@
 {
  "ids": [
-  "2Zu5fZjhDNweaUrP9PYBWQ",
   "TjiTqSTCUjUvNYtSvTzFwm",
   "4ixbQUcTwPzjvbXwGGDWuA",
   "https://www.eurogamer.net/crimson-desert-charting-the-unknown-now-playing",
@@ -2999,10 +2998,10 @@
   "https://news.xbox.com/en-us/?p=229636",
   "https://news.xbox.com/en-us/?p=229627",
   "3ca7b70b-f353-49b0-b3bd-cef042934e47",
-  "https://www.pushsquare.com/#article-210830"
+  "https://www.pushsquare.com/#article-210830",
+  "https://www.nintendolife.com/#article-210832"
  ],
  "titles": [
-  "Браузер для Steam Deck прямо на Steam Deck",
   "Добровольный финал для фанатской истории",
   "Глава RGG Studio ошеломил фанатов странным заявлением",
   "Новая жизнь для First Light",
@@ -3021,7 +3020,8 @@
   "Ностальгия по эпохе 3DS",
   "Трагическое прошлое новой расы",
   "Работа над ошибками для Riftbound",
-  "Неприятный сюрприз для коллекционеров"
+  "Неприятный сюрприз для коллекционеров",
+  "Очередной удар по кошелькам коллекционеров"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/e7cb289ce9ab3/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
    "ts": "2026-12-20T06:45:40.873167+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Очередной удар по кошелькам коллекционеров</b>\n\nNintendo и FromSoftware показали лимитированную версию консоли Switch 2. Издание поступит в продажу вместе с релизом The Duskbloods в марте 2027 года.\n\n#Nintendo #релиз\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/3be3cf9267279/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+   "ts": "2026-12-20T08:15:54.971832+00:00",
    "tries": 0
   }
  ],
