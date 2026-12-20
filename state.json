@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/bioware-closure-documentary-release",
-  "https://www.eurogamer.net/grand-theft-auto-6-pc-sooner-than-you-expect-curb-ai-clone",
-  "https://www.rockpapershotgun.com/steam-gets-a-boatload-of-restored-wing-commanders-and-ultima-ports-after-ea-producer-stumbles-across-cupboard-of-old-tapes",
-  "https://www.gematsu.com/?p=1087498",
-  "https://www.eurogamer.net/xbox-cloud-gaming-phone-controller-smart-tv-nano-cloud-connect",
-  "d4p8XZsjNCfgcFjvicHSXj",
   "https://www.rockpapershotgun.com/airframe-ultras-ps1-cyberpunk-city-is-an-amazing-tribute-to-g-police-and-wipeout-and-i-wish-you-people-would-slow-down-to-appreciate-it",
   "https://www.pushsquare.com/#article-208746",
   "https://www.nintendolife.com/#article-208750",
@@ -2999,10 +2993,15 @@
   "https://www.nintendolife.com/#article-210833",
   "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
   "https://www.nintendolife.com/#article-210788",
-  "23TKEhcnhb4K2ft9eFwVB5"
+  "23TKEhcnhb4K2ft9eFwVB5",
+  "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+  "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+  "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
+  "https://www.pushsquare.com/#article-210797",
+  "https://www.nintendolife.com/#article-90848",
+  "tter4FkUbTemSNahC5cZZn"
  ],
  "titles": [
-  "Новая жизнь для First Light",
   "Ужастик Outlast получит экранизацию",
   "Праздничный сюрприз от авторов Vampire Survivors",
   "Прокатитесь с ветерком бесплатно",
@@ -3021,7 +3020,8 @@
   "Неприятный сюрприз для коллекционеров",
   "Очередной удар по кошелькам коллекционеров",
   "Планы на ринг",
-  "Спасение от кривых стратагем"
+  "Спасение от кривых стратагем",
+  "Секрет раскрыт"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-2560-80.jpg",
    "link": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
    "ts": "2026-12-20T11:15:43.966286+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Секрет раскрыт</b>\n\nПопулярный ютубер DaniDev оказался таинственным разработчиком хитового экшен-рогалиа Megabonk. Оказывается, он выпустил игру под псевдонимом, чтобы доказать: его проекты популярны благодаря качеству, а не из-за миллионной армии фанатов.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/48BpkAiiiMwcokqnQauHvN-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+   "ts": "2026-12-20T12:45:50.827358+00:00",
    "tries": 0
   }
  ],
