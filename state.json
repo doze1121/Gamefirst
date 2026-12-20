@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Предсказуемый триумф</b>\n\nПобеда The Blood of Dawnwalker в номинации «Лучшая RPG» на The Game Awards выглядит слишком очевидным выбором. Журналисты отмечают, что из-за этого жюри снова проигнорировало куда более смелые и яркие инди-хиты.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/DcXuqGA5nFsLVHWEtHP64d-1920-80.jpg",
-   "link": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-   "ts": "2026-12-19T17:30:58.828398+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Ностальгия по эпохе 3DS</b>\n\nАнонсирована Moonblade: The Goddess of the Abyss — метроидвания с визуальным стилем в духе портативной консоли Nintendo. Авторы вдохновлялись аппаратными ограничениями системы, которые заставляли художников делать дизайн моделей максимально читаемым на небольших экранах.\n\n#анонс #Nintendo\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/moonblade.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
@@ -3046,13 +3039,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-19T20:15:43.305138+00:00",
+ "last_post": "2026-12-20T05:01:07.889174+00:00",
  "published": [
-  {
-   "ts": "2026-12-12T05:01:03.161986+00:00",
-   "title": "Ждать ремастера придется еще долго",
-   "body": "Activision неожиданно подтвердила разработку The Simpsons: Hit & Run Remaster для PS5, но фанатам запаситесь терпением. Следующую порцию подробностей о культовой игре нам раскроют только 19 апреля 2027 года в День Симпсо"
-  },
   {
    "ts": "2026-12-12T06:30:52.181021+00:00",
    "title": "Какой анонс для PS5 на TGA 2026 стал лучшим?",
@@ -3482,6 +3470,11 @@
    "ts": "2026-12-19T20:15:43.305138+00:00",
    "title": "Временный пропуск в эпицентр перестрелок",
    "body": "Activision открыла свободный доступ к Call of Duty: Modern Warfare 2019 до 21 декабря. Все желающие смогут опробовать не только мультиплеерные батареи, но и полноценный тактический режим DMZ абсолютно бесплатно."
+  },
+  {
+   "ts": "2026-12-20T05:01:07.889174+00:00",
+   "title": "Предсказуемый триумф",
+   "body": "Победа The Blood of Dawnwalker в номинации «Лучшая RPG» на The Game Awards выглядит слишком очевидным выбором. Журналисты отмечают, что из-за этого жюри снова проигнорировало куда более смелые и яркие инди-хиты."
   }
  ],
  "last_digest": "2026-W50"
