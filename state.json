@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208763",
-  "https://news.xbox.com/en-us/?p=228041",
-  "uyAfUswLapyVH8AWfkq7jN",
   "https://www.eurogamer.net/updated-xbox-pc-app-faster-asha-sharma",
   "https://www.gematsu.com/?p=1087556",
   "https://www.eurogamer.net/star-wars-zero-company-bit-reactor-layoffs",
@@ -2999,10 +2996,12 @@
   "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
   "https://www.pushsquare.com/#article-210827",
   "https://www.pushsquare.com/#article-210825",
-  "QjK8jCgADR8dr3XLPEwXUS"
+  "QjK8jCgADR8dr3XLPEwXUS",
+  "96fbb57a-3901-47fe-b535-12e4b6912b1f",
+  "https://www.pushsquare.com/#article-210792",
+  "emGwimBBUSoJsuSqRpWNK3"
  ],
  "titles": [
-  "Бесплатный билет в зону боевых действий",
   "Экранизации мечты для геймеров",
   "Панда и Аои Тодо вступают в бой",
   "Кинобум от Microsoft",
@@ -3021,7 +3020,8 @@
   "Секрет раскрыт",
   "Война алгоритмов продолжается",
   "Легкая прогулка по морскому дну",
-  "Ведьмак: с чего всё начиналось"
+  "Ведьмак: с чего всё начиналось",
+  "Секреты Рыси в тизере The Witcher 4"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/HJErskwbKEc8e6RrTBRmcH-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
    "ts": "2026-12-20T18:45:42.225023+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Секреты Рыси в тизере The Witcher 4</b>\n\nРежиссер игры намекнул, что в недавнем ролике спрятаны детали о таинственной Школе Рыси. По его словам, чтобы заметить эти пасхалки, видео придется пересмотреть не меньше двадцати раз.\n\n#новости #трейлер\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+   "ts": "2026-12-20T20:15:47.643505+00:00",
    "tries": 0
   }
  ],
