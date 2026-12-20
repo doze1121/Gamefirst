@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208736",
   "2Zu5fZjhDNweaUrP9PYBWQ",
   "TjiTqSTCUjUvNYtSvTzFwm",
   "4ixbQUcTwPzjvbXwGGDWuA",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210821",
   "https://news.xbox.com/en-us/?p=229636",
   "https://news.xbox.com/en-us/?p=229627",
-  "3ca7b70b-f353-49b0-b3bd-cef042934e47"
+  "3ca7b70b-f353-49b0-b3bd-cef042934e47",
+  "https://www.pushsquare.com/#article-210830"
  ],
  "titles": [
-  "Вторая попытка для культового экшена",
   "Браузер для Steam Deck прямо на Steam Deck",
   "Добровольный финал для фанатской истории",
   "Глава RGG Studio ошеломил фанатов странным заявлением",
@@ -3021,7 +3020,8 @@
   "Предсказуемый триумф",
   "Ностальгия по эпохе 3DS",
   "Трагическое прошлое новой расы",
-  "Работа над ошибками для Riftbound"
+  "Работа над ошибками для Riftbound",
+  "Неприятный сюрприз для коллекционеров"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png",
    "link": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
    "ts": "2026-12-20T05:15:48.936342+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Неприятный сюрприз для коллекционеров</b>\n\nSony пообещала запустить «улучшенный опыт покупок» на PS Direct, но фанатам пришлось столкнуться с массовой отменой предзаказов. Под удар попали коллекционное издание God of War Laufey и многострадальный аркадный стик FlexStrike.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/e7cb289ce9ab3/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+   "ts": "2026-12-20T06:45:40.873167+00:00",
    "tries": 0
   }
  ],
