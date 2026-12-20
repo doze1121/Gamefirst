@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/airframe-ultras-ps1-cyberpunk-city-is-an-amazing-tribute-to-g-police-and-wipeout-and-i-wish-you-people-would-slow-down-to-appreciate-it",
-  "https://www.pushsquare.com/#article-208746",
-  "https://www.nintendolife.com/#article-208750",
-  "https://www.nintendolife.com/#article-208740",
-  "g9PRAh66PZb83qUWhy6VxY",
-  "https://www.rockpapershotgun.com/i-just-found-out-you-can-use-your-steam-wishlist-to-search-for-deals-on-games-outside-of-steam-saving-my-nephew-more-than-40-on-total-war-warhammer-3",
   "https://www.rockpapershotgun.com/terrific-fantasy-rpg-queens-blade-gets-first-proper-update-adding-a-new-throwing-weapon-and-options-to-make-puzzles-less-frustrating",
   "https://www.gematsu.com/?p=1087514",
   "https://www.pushsquare.com/#article-208735",
@@ -2999,10 +2993,15 @@
   "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
   "https://www.pushsquare.com/#article-210797",
   "https://www.nintendolife.com/#article-90848",
-  "tter4FkUbTemSNahC5cZZn"
+  "tter4FkUbTemSNahC5cZZn",
+  "59f6b1e1-631c-4884-a901-413cd38bd8e8",
+  "f55c7d2a-59a6-4d5c-931d-d9e90d8ab9ac",
+  "ox9fsBQEgaGSWMGk6AjFEZ",
+  "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+  "https://www.nintendolife.com/#article-210671",
+  "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq"
  ],
  "titles": [
-  "Ужастик Outlast получит экранизацию",
   "Праздничный сюрприз от авторов Vampire Survivors",
   "Прокатитесь с ветерком бесплатно",
   "Бесплатный билет в зону боевых действий",
@@ -3021,7 +3020,8 @@
   "Очередной удар по кошелькам коллекционеров",
   "Планы на ринг",
   "Спасение от кривых стратагем",
-  "Секрет раскрыт"
+  "Секрет раскрыт",
+  "Война алгоритмов продолжается"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/48BpkAiiiMwcokqnQauHvN-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
    "ts": "2026-12-20T12:45:50.827358+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Война алгоритмов продолжается</b>\n\nГлава Epic Games Тим Суинни раскритиковал издание Kotaku за советы по использованию ИИ в разработке игр, назвав их путь прямой дорогой к краху. Ранее другой экс-сотрудник компании резко высказался против критиков руководства, назвав их глупцами.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+   "ts": "2026-12-20T14:16:03.129216+00:00",
    "tries": 0
   }
  ],
