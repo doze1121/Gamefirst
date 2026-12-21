@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208678",
-  "9fef7e5a-880f-47e6-bb85-b7e745c52d82",
-  "09fa47bc-6d3b-45ae-82a8-56a8f29f63e6",
-  "aaff742c-ad7c-42c5-b3da-d3804d1565b8",
-  "TD5CKrRs72e7zEHK7yAAG6",
   "3CgR8RNMV2SLBmZccNbUbS",
   "jJZMZZ89P86ZBdgTx6Mcpk",
   "https://www.eurogamer.net/wardogs-season-3-release-date-limited-mode-ban-wave",
@@ -2999,10 +2994,14 @@
   "https://www.pushsquare.com/#article-210837",
   "https://www.gematsu.com/?p=1094328",
   "https://www.nintendolife.com/#article-210613",
-  "jjRBry9mXVMswhWdxAs2xW"
+  "jjRBry9mXVMswhWdxAs2xW",
+  "f47d6ZZXpZZ7w85GjzSd6A",
+  "qyNwXLBm9em8yegybqcNMG",
+  "AVXyXkZDxwkrkiD6nRgVTn",
+  "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+  "https://www.eurogamer.net/mass-effect-universe-gameplay-leak"
  ],
  "titles": [
-  "Трагическое прошлое новой расы",
   "Работа над ошибками для Riftbound",
   "Неприятный сюрприз для коллекционеров",
   "Очередной удар по кошелькам коллекционеров",
@@ -3021,7 +3020,8 @@
   "Агент 007 без Паттинсона",
   "Главная новогодняя традиция RPS",
   "Ностальгия по японским нулевым",
-  "Настоящая любовь по-японски"
+  "Настоящая любовь по-японски",
+  "Призраки отмененной BioWare"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
    "ts": "2026-12-21T17:14:29.016624+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Призраки отмененной BioWare</b>\n\nСпустя два месяца после внезапного закрытия BioWare в сети продолжают всплывать кадры отмененной Mass Effect Universe. На этот раз энтузиасты получили возможность взглянуть на ранние и незакон\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+   "ts": "2026-12-21T18:45:45.040783+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-21T18:30:59.500835+00:00",
  "published": [
-  {
-   "ts": "2026-12-13T18:31:02.108837+00:00",
-   "title": "Утечка в EVE Online: под угрозой тайны реальных игроков",
-   "body": "Разработчики EVE Online столкнулись с утечкой персональных данных пользователей, но уверяют, что пароли и платежи в безопасности. Сообщество встревожено сильнее: слитая информация может раскрыть связи между альтами и пос"
-  },
   {
    "ts": "2026-12-13T20:01:00.258858+00:00",
    "title": "Неожиданный дуэт Джеймса Бонда и поп-звезды",
