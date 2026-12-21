@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/the-sunday-papers-835",
-  "1d409194-e6f6-414d-95e0-058f2a9a8317",
-  "a44b2d61-7a21-4bac-8603-7dc882008604",
-  "VD87k3KEDBwJtFRwacVW8J",
-  "https://www.pushsquare.com/#article-208477",
   "mB6KbGYY2SofzHpC2fkbHK",
   "WUXbaovYKNTCyWMwwhijDj",
   "https://www.pushsquare.com/#article-208678",
@@ -2999,10 +2994,14 @@
   "ZoW8ngppgmhAbrYzoTt2D7",
   "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
   "https://www.pushsquare.com/#article-210836",
-  "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now"
+  "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now",
+  "fRyusWGvH3cfp83My9eQf5",
+  "teXxZn3ySa7ivXTitFTLzc",
+  "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+  "https://www.pushsquare.com/#article-210837",
+  "https://www.gematsu.com/?p=1094328"
  ],
  "titles": [
-  "Предсказуемый триумф",
   "Ностальгия по эпохе 3DS",
   "Трагическое прошлое новой расы",
   "Работа над ошибками для Riftbound",
@@ -3021,7 +3020,8 @@
   "Отказ в компенсации для игроков",
   "Когда пора есть команду?",
   "Агент 007 без Паттинсона",
-  "Главная новогодняя традиция RPS"
+  "Главная новогодняя традиция RPS",
+  "Ностальгия по японским нулевым"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/Skeal-2026.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now",
    "ts": "2026-12-21T14:15:44.869642+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Ностальгия по японским нулевым</b>\n\nМобильные геймеры теперь могут попробовать ReStory — симулятор мастера по ремонту электроники в антураже Японии эпохи Y2K. Игрокам предстоит восстанавливать раритетные гаджеты и погружаться в уютную атмосферу прошлого прямо на смартфонах.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ReStory-iOS-Android_12-21-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/restory-now-available-for-ios-android",
+   "ts": "2026-12-21T15:45:47.604784+00:00",
    "tries": 0
   }
  ],
