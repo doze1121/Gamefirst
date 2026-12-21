@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208767",
-  "uZaq2eh4b4MtV5Vuhv3UAg",
-  "https://www.nintendolife.com/#article-208789",
-  "https://www.nintendolife.com/#article-208790",
-  "https://www.gematsu.com/?p=1087572",
   "https://www.nintendolife.com/#article-208791",
   "9CaFQHs8DwnwD6xpWh9FNa",
   "https://www.rockpapershotgun.com/the-sunday-papers-835",
@@ -2999,10 +2994,14 @@
   "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
   "https://www.rockpapershotgun.com/the-sunday-papers-841",
   "https://www.nintendolife.com/#article-210778",
-  "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew"
+  "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
+  "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+  "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+  "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+  "ZoW8ngppgmhAbrYzoTt2D7",
+  "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
  ],
  "titles": [
-  "Работа над ошибками для Dragonwilds",
   "Временный пропуск в эпицентр перестрелок",
   "Предсказуемый триумф",
   "Ностальгия по эпохе 3DS",
@@ -3021,7 +3020,8 @@
   "Удар по физическим копиям",
   "Будущее за пределами одной игры",
   "Отказ в компенсации для игроков",
-  "Когда пора есть команду?"
+  "Когда пора есть команду?",
+  "Агент 007 без Паттинсона"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/terror-endless-night-ship-in-ice.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
    "ts": "2026-12-21T11:15:45.056948+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Агент 007 без Паттинсона</b>\n\nГлава IO Interactive Хакан Абрак заявил, что грядущая игра Project 007 никак не будет связана с будущими фильмами о Джеймсе Бонде, где главную роль якобы может исполнить Роберт Паттинсон. По словам студии, киновселенная и игровая адап\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+   "ts": "2026-12-21T12:45:46.277572+00:00",
    "tries": 0
   }
  ],
