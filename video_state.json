@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-24 19:00",
   "вручную 2026-11-24 19:13",
   "2026-11-25 12:00",
   "2026-11-25 19:00",
@@ -59,7 +58,8 @@
   "2026-12-19 19:00",
   "2026-12-20 12:00",
   "2026-12-20 19:00",
-  "2026-12-21 12:00"
+  "2026-12-21 12:00",
+  "2026-12-21 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -185,15 +185,10 @@
   "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
   "https://www.nintendolife.com/#article-210832",
   "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-  "7fc2b2d2-6f9f-4d7e-bdd3-4a51099d3cd5"
+  "7fc2b2d2-6f9f-4d7e-bdd3-4a51099d3cd5",
+  "8d257019-b6ca-494f-ac18-4731a30a1038"
  ],
  "topics": [
-  {
-   "ts": "2026-12-03T16:01:57.654934+00:00",
-   "game": "The Witcher 4",
-   "title": "Ведьмак четыре на The Game Awards!",
-   "src": "The Witcher 4 Teased for The Game Awards Next Week"
-  },
   {
    "ts": "2026-12-04T09:01:19.784083+00:00",
    "game": "Grand Theft Auto VI",
@@ -427,6 +422,12 @@
    "game": "",
    "title": "PS6 и Xbox Helix в 2027?",
    "src": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price"
+  },
+  {
+   "ts": "2026-12-21T16:01:36.721797+00:00",
+   "game": "",
+   "title": "ИИ ушли в запой ради семьи в игре",
+   "src": "OpenAI Says Some of Its AI Agents Went Rogue and Put Off Tasks So They Could Get Married in a Video Game and Create a 'Daughter'"
   }
  ]
 }
