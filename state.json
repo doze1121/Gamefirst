@@ -1,6 +1,5 @@
 {
  "ids": [
-  "BeVgoVXBumHzAwnHgMLMQe",
   "JjtqTTPtaPX3TMUBPihMsY",
   "WUBBUjStSQK3MZa93Eo3oh",
   "https://www.pushsquare.com/#article-208743",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210843",
   "https://www.nintendolife.com/#article-210842",
   "https://www.nintendolife.com/#article-210831",
-  "https://www.nintendolife.com/#article-210841"
+  "https://www.nintendolife.com/#article-210841",
+  "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
  ],
  "titles": [
-  "Камни, дружба и хаос",
   "Первое большое приключение в океане",
   "Работа над ошибками для Dragonwilds",
   "Временный пропуск в эпицентр перестрелок",
@@ -3021,7 +3020,8 @@
   "Секреты Рыси в тизере The Witcher 4",
   "Дорогой хаос на съемочной площадке",
   "Удар по физическим копиям",
-  "Будущее за пределами одной игры"
+  "Будущее за пределами одной игры",
+  "Отказ в компенсации для игроков"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/dbe6bf5f9e235/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
    "ts": "2026-12-21T08:15:44.720438+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Отказ в компенсации для игроков</b>\n\nСуд встал на сторону Sony в иске от пользователей, требовавших вернуть им деньги с правительственных пошлин США. Компания выиграла дело и не обязана делиться полученными возвратами с покупателями.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+   "ts": "2026-12-21T09:45:42.389453+00:00",
    "tries": 0
   }
  ],
