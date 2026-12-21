@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208791",
-  "9CaFQHs8DwnwD6xpWh9FNa",
   "https://www.rockpapershotgun.com/the-sunday-papers-835",
   "1d409194-e6f6-414d-95e0-058f2a9a8317",
   "a44b2d61-7a21-4bac-8603-7dc882008604",
@@ -2999,10 +2997,11 @@
   "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
   "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
   "ZoW8ngppgmhAbrYzoTt2D7",
-  "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
+  "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+  "https://www.pushsquare.com/#article-210836",
+  "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now"
  ],
  "titles": [
-  "Временный пропуск в эпицентр перестрелок",
   "Предсказуемый триумф",
   "Ностальгия по эпохе 3DS",
   "Трагическое прошлое новой расы",
@@ -3021,7 +3020,8 @@
   "Будущее за пределами одной игры",
   "Отказ в компенсации для игроков",
   "Когда пора есть команду?",
-  "Агент 007 без Паттинсона"
+  "Агент 007 без Паттинсона",
+  "Главная новогодняя традиция RPS"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
    "ts": "2026-12-21T12:45:46.277572+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Главная новогодняя традиция RPS</b>\n\nКаждый декабрь редакция издания ненадолго отвлекается от праздничной суеты, чтобы напомнить игрокам про уникальный браузерный проект Skeal. Эта абсурдная и уморительная вещица проходится всего за четыре минуты, гарантированно поднимая настроение перед праздниками.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Skeal-2026.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now",
+   "ts": "2026-12-21T14:15:44.869642+00:00",
    "tries": 0
   }
  ],
