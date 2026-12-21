@@ -1,7 +1,5 @@
 {
  "ids": [
-  "XdETHCHF826hPvffjnbMX8",
-  "CWD4isG52NWFygPpKhDKd9",
   "BeVgoVXBumHzAwnHgMLMQe",
   "JjtqTTPtaPX3TMUBPihMsY",
   "WUBBUjStSQK3MZa93Eo3oh",
@@ -2999,10 +2997,11 @@
   "https://www.pushsquare.com/#article-210828",
   "680bd688-915b-4ccf-afac-93fb89ba378c",
   "https://www.nintendolife.com/#article-210843",
-  "https://www.nintendolife.com/#article-210842"
+  "https://www.nintendolife.com/#article-210842",
+  "https://www.nintendolife.com/#article-210831",
+  "https://www.nintendolife.com/#article-210841"
  ],
  "titles": [
-  "Кинобум от Microsoft",
   "Камни, дружба и хаос",
   "Первое большое приключение в океане",
   "Работа над ошибками для Dragonwilds",
@@ -3021,7 +3020,8 @@
   "Ведьмак: с чего всё начиналось",
   "Секреты Рыси в тизере The Witcher 4",
   "Дорогой хаос на съемочной площадке",
-  "Удар по физическим копиям"
+  "Удар по физическим копиям",
+  "Будущее за пределами одной игры"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/b711167396ee0/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
    "ts": "2026-12-21T06:45:44.958362+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Будущее за пределами одной игры</b>\n\nТираж Pragmata превысил три миллиона копий по всему миру, и Capcom снова заговорила о потенциале нового IP. Продюсер Наото Ояма намекнул, что франшиза вполне может выйти за рамки одной части, хотя прямой анонс сиквела делать пока рано.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/dbe6bf5f9e235/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
+   "ts": "2026-12-21T08:15:44.720438+00:00",
    "tries": 0
   }
  ],
