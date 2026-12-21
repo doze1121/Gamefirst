@@ -1,6 +1,5 @@
 {
  "ids": [
-  "3CgR8RNMV2SLBmZccNbUbS",
   "jJZMZZ89P86ZBdgTx6Mcpk",
   "https://www.eurogamer.net/wardogs-season-3-release-date-limited-mode-ban-wave",
   "https://www.rockpapershotgun.com/after-star-wars-zero-company-dev-bit-reactor-brought-back-an-unspecified-number-of-furloughed-devs-some-of-those-who-werent-have-seemingly-been-laid-off",
@@ -2999,10 +2998,10 @@
   "qyNwXLBm9em8yegybqcNMG",
   "AVXyXkZDxwkrkiD6nRgVTn",
   "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-  "https://www.eurogamer.net/mass-effect-universe-gameplay-leak"
+  "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+  "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
  ],
  "titles": [
-  "Работа над ошибками для Riftbound",
   "Неприятный сюрприз для коллекционеров",
   "Очередной удар по кошелькам коллекционеров",
   "Планы на ринг",
@@ -3021,7 +3020,8 @@
   "Главная новогодняя традиция RPS",
   "Ностальгия по японским нулевым",
   "Настоящая любовь по-японски",
-  "Призраки отмененной BioWare"
+  "Призраки отмененной BioWare",
+  "Секреты отцов Doom"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/Untitled-2_81p0NEm.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
    "ts": "2026-12-21T18:45:45.040783+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Секреты отцов Doom</b>\n\nГлава id Software Марти Страттон развеял слухи о разработке шутера по вселенной Fallout силами студии. Зато разработчики подтвердили, что в прошлом экспериментировали с концептом новой части Perfect Dark.\n\n#индустрия #Xbox\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/close-up-of-Joanna-Dark-from-Perfect-Dark.jfif?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+   "ts": "2026-12-21T20:16:05.941602+00:00",
    "tries": 0
   }
  ],
