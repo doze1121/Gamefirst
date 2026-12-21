@@ -1,7 +1,5 @@
 {
  "ids": [
-  "c2459021-79e2-405c-93c3-65f4872b8e10",
-  "Jzra83RYFH5xSYrb8MtWxa",
   "XdETHCHF826hPvffjnbMX8",
   "CWD4isG52NWFygPpKhDKd9",
   "BeVgoVXBumHzAwnHgMLMQe",
@@ -2999,10 +2997,11 @@
   "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
   "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
   "https://www.pushsquare.com/#article-210828",
-  "680bd688-915b-4ccf-afac-93fb89ba378c"
+  "680bd688-915b-4ccf-afac-93fb89ba378c",
+  "https://www.nintendolife.com/#article-210843",
+  "https://www.nintendolife.com/#article-210842"
  ],
  "titles": [
-  "Панда и Аои Тодо вступают в бой",
   "Кинобум от Microsoft",
   "Камни, дружба и хаос",
   "Первое большое приключение в океане",
@@ -3021,7 +3020,8 @@
   "Легкая прогулка по морскому дну",
   "Ведьмак: с чего всё начиналось",
   "Секреты Рыси в тизере The Witcher 4",
-  "Дорогой хаос на съемочной площадке"
+  "Дорогой хаос на съемочной площадке",
+  "Удар по физическим копиям"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.ign.com/articles/avengers-doomsday-production-reportedly-suffered-pricey-weeks-long-pause-to-rework-unfinished-script",
    "ts": "2026-12-21T05:15:46.326405+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Удар по физическим копиям</b>\n\nВ сети показали дизайн коробочного издания Hyrule Warriors: Age Of Calamity - Definitive Edition для Switch 2. Как и ожидалось, игра выйдет на так называемой Game-Key Card, что наверняка огорчит любителей собирать картриджи на полках.\n\n#Nintendo #новости\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/b711167396ee0/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+   "ts": "2026-12-21T06:45:44.958362+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-21T06:30:55.509641+00:00",
  "published": [
-  {
-   "ts": "2026-12-13T06:30:57.984217+00:00",
-   "title": "Армия Серых Мантий и толпа гостей на свадьбе",
-   "body": "Для Crimson Desert вышел патч, который заметно расширяет социальные возможности в открытом мире. Теперь игроки смогут нанимать до ста наёмников из группировки Greymanes вместо прежних тридцати, а свадебная церемония нако"
-  },
   {
    "ts": "2026-12-13T08:01:08.025778+00:00",
    "title": "Чужой костюм Сорвиголовы не жмет",
