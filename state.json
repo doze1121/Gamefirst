@@ -1,8 +1,5 @@
 {
  "ids": [
-  "JjtqTTPtaPX3TMUBPihMsY",
-  "WUBBUjStSQK3MZa93Eo3oh",
-  "https://www.pushsquare.com/#article-208743",
   "https://www.nintendolife.com/#article-208767",
   "uZaq2eh4b4MtV5Vuhv3UAg",
   "https://www.nintendolife.com/#article-208789",
@@ -2999,10 +2996,12 @@
   "https://www.nintendolife.com/#article-210842",
   "https://www.nintendolife.com/#article-210831",
   "https://www.nintendolife.com/#article-210841",
-  "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
+  "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+  "https://www.rockpapershotgun.com/the-sunday-papers-841",
+  "https://www.nintendolife.com/#article-210778",
+  "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew"
  ],
  "titles": [
-  "Первое большое приключение в океане",
   "Работа над ошибками для Dragonwilds",
   "Временный пропуск в эпицентр перестрелок",
   "Предсказуемый триумф",
@@ -3021,7 +3020,8 @@
   "Дорогой хаос на съемочной площадке",
   "Удар по физическим копиям",
   "Будущее за пределами одной игры",
-  "Отказ в компенсации для игроков"
+  "Отказ в компенсации для игроков",
+  "Когда пора есть команду?"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
    "ts": "2026-12-21T09:45:42.389453+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Когда пора есть команду?</b>\n\nВ морской стратегии Terror: Endless Night игрокам предстоит решать самые мрачные дилеммы выживания. От вашего выбора зависит не только судьба экипажа, но и то, смогут ли голодающие моряки пережить бесконечную ночь.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/terror-endless-night-ship-in-ice.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
+   "ts": "2026-12-21T11:15:45.056948+00:00",
    "tries": 0
   }
  ],
