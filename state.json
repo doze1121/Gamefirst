@@ -1,16 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/updated-xbox-pc-app-faster-asha-sharma",
-  "https://www.gematsu.com/?p=1087556",
-  "https://www.eurogamer.net/star-wars-zero-company-bit-reactor-layoffs",
-  "923616f7-4885-4d4b-be7d-3ce7343b0c48",
-  "6aae0817-f470-4c10-991c-658dc8119688",
-  "03197983-ac7f-4e23-bdd9-23c4871470d9",
-  "27a54a58-9dbf-4ddc-94ae-012ce822d76f",
-  "25a570c5-5d8c-45d4-bb6a-18c8740259be",
-  "9e3ca62e-4e59-44e6-8f13-79a83a6bb7a9",
-  "0beface0-391e-41c1-955f-1b5875aae6e2",
-  "9639d948-b23d-4478-b464-20cf5825b52e",
   "c2459021-79e2-405c-93c3-65f4872b8e10",
   "Jzra83RYFH5xSYrb8MtWxa",
   "XdETHCHF826hPvffjnbMX8",
@@ -2999,10 +2988,20 @@
   "QjK8jCgADR8dr3XLPEwXUS",
   "96fbb57a-3901-47fe-b535-12e4b6912b1f",
   "https://www.pushsquare.com/#article-210792",
-  "emGwimBBUSoJsuSqRpWNK3"
+  "emGwimBBUSoJsuSqRpWNK3",
+  "e1add218-9346-4990-9fde-a65782a98b3c",
+  "da2043cb-5c6f-44c3-b608-f5e4354e0d0c",
+  "df80e29c-35af-428e-a99e-fabe39d86159",
+  "owYPSt2i7dXdBu7tNFqkaQ",
+  "96ktMJRpDNFtpxY5gXschH",
+  "ZEBVcb5CWKdWKbURN8LZ6F",
+  "KCE5DKEwvyJiwaU3UKmDz3",
+  "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+  "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+  "https://www.pushsquare.com/#article-210828",
+  "680bd688-915b-4ccf-afac-93fb89ba378c"
  ],
  "titles": [
-  "Экранизации мечты для геймеров",
   "Панда и Аои Тодо вступают в бой",
   "Кинобум от Microsoft",
   "Камни, дружба и хаос",
@@ -3021,7 +3020,8 @@
   "Война алгоритмов продолжается",
   "Легкая прогулка по морскому дну",
   "Ведьмак: с чего всё начиналось",
-  "Секреты Рыси в тизере The Witcher 4"
+  "Секреты Рыси в тизере The Witcher 4",
+  "Дорогой хаос на съемочной площадке"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
    "ts": "2026-12-20T20:15:47.643505+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Дорогой хаос на съемочной площадке</b>\n\nПроизводство ленты Avengers: Doomsday столкнулось с серьезными проблемами из-за сырого сценария. Создателям пришлось взять дорогую многонедельную паузу, чтобы срочно переписать сюжет прямо во время съемок.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/12/18/avengers-doomsday-cast-poster-thumb-1797621117088.jpg",
+   "link": "https://www.ign.com/articles/avengers-doomsday-production-reportedly-suffered-pricey-weeks-long-pause-to-rework-unfinished-script",
+   "ts": "2026-12-21T05:15:46.326405+00:00",
    "tries": 0
   }
  ],
