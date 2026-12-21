@@ -1,7 +1,5 @@
 {
  "ids": [
-  "mB6KbGYY2SofzHpC2fkbHK",
-  "WUXbaovYKNTCyWMwwhijDj",
   "https://www.pushsquare.com/#article-208678",
   "9fef7e5a-880f-47e6-bb85-b7e745c52d82",
   "09fa47bc-6d3b-45ae-82a8-56a8f29f63e6",
@@ -2999,10 +2997,11 @@
   "teXxZn3ySa7ivXTitFTLzc",
   "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
   "https://www.pushsquare.com/#article-210837",
-  "https://www.gematsu.com/?p=1094328"
+  "https://www.gematsu.com/?p=1094328",
+  "https://www.nintendolife.com/#article-210613",
+  "jjRBry9mXVMswhWdxAs2xW"
  ],
  "titles": [
-  "Ностальгия по эпохе 3DS",
   "Трагическое прошлое новой расы",
   "Работа над ошибками для Riftbound",
   "Неприятный сюрприз для коллекционеров",
@@ -3021,7 +3020,8 @@
   "Когда пора есть команду?",
   "Агент 007 без Паттинсона",
   "Главная новогодняя традиция RPS",
-  "Ностальгия по японским нулевым"
+  "Ностальгия по японским нулевым",
+  "Настоящая любовь по-японски"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ReStory-iOS-Android_12-21-26.jpg",
    "link": "https://www.gematsu.com/2026/12/restory-now-available-for-ios-android",
    "ts": "2026-12-21T15:45:47.604784+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Настоящая любовь по-японски</b>\n\nМужчина, официально женившийся на виртуальной поп-звезде Hatsune Miku, получил медаль почёта от императора Японии. Такой высокой награды фанат удостоился за крупное пожертвование родному городу компании Crypton Future Media, создавшей знаменитую маскот-певицу.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/hChAfx87bxHmFdadGnScTC-2560-80.jpg",
+   "link": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
+   "ts": "2026-12-21T17:14:29.016624+00:00",
    "tries": 0
   }
  ],
