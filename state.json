@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Разрыв из-за нейросетей</b>\n\nАвторы масштабной глобальной модификации Elder Kings 2 для Crusader Kings 3 объявили о прекращении официальной поддержки новых дополнений Paradox. Разработчики мода пошли на этот шаг в знак протеста против использования издателем генеративного искусственного интеллекта.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "link": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
-   "ts": "2026-12-22T16:01:08.006692+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Полная свобода выбора в The Witcher 4</b>\n\nСюжетные арки Ковира и Синтры в The Witcher 4 порадуют игроков высокой вариативностью. Разработчики обещают, что строгой последовательности заданий не будет — порядок прохождения во многом останется за вами.\n\n#новости #индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/SLjr6ocsKG2sr7BGPYqXwA-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-22T18:45:45.047431+00:00",
+ "last_post": "2026-12-22T20:16:03.645204+00:00",
  "published": [
   {
    "ts": "2026-12-15T05:01:07.479470+00:00",
@@ -3477,6 +3470,11 @@
    "ts": "2026-12-22T18:45:45.047431+00:00",
    "title": "Игры оживают на большом экране",
    "body": "Sony показала первый полноценный трейлер киноадаптации The Legend of Zelda. Ролик приятно удивляет: в кадре мелькают узнаваемые локации, Замок Хайрула, Великое Дерево Деку и сами гороны."
+  },
+  {
+   "ts": "2026-12-22T20:16:03.645204+00:00",
+   "title": "Разрыв из-за нейросетей",
+   "body": "Авторы масштабной глобальной модификации Elder Kings 2 для Crusader Kings 3 объявили о прекращении официальной поддержки новых дополнений Paradox. Разработчики мода пошли на этот шаг в знак протеста против использования "
   }
  ],
  "last_digest": "2026-W51"
