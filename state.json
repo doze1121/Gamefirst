@@ -1,14 +1,5 @@
 {
  "ids": [
-  "a3cf1875-b499-41c0-a95b-ab5513941cf8",
-  "f3411d86-ae1d-43d0-af9e-85e69df25fbc",
-  "https://www.eurogamer.net/gta-6-achievements-trophies-55",
-  "https://www.nintendolife.com/#article-208732",
-  "https://www.nintendolife.com/#article-208805",
-  "https://www.rockpapershotgun.com/rockstar-were-definitely-thinking-about-giving-a-japanese-studio-the-keys-to-gta-says-former-tech-director-i-have-a-name-but-im-not-gonna-say-it",
-  "kihPxqXZtuu5pMy8TWkUZ3",
-  "https://www.eurogamer.net/among-us-missing-teen-rescued-utah-oregon",
-  "https://www.eurogamer.net/wow-forever-biggest-launch-world-of-warcraft-history-concurrent-players",
   "https://www.pushsquare.com/#article-208792",
   "https://www.rockpapershotgun.com/this-week-in-pc-games-solve-the-disappearance-of-700-people-build-a-night-market-for-spirits-and-play-chess-on-a-board-that-disobeys-physics",
   "tXUJS5NZ3mP2FDbMSawDgR",
@@ -2999,10 +2990,18 @@
   "https://www.pushsquare.com/#article-210868",
   "https://www.nintendolife.com/#article-210851",
   "https://news.xbox.com/en-us/?p=229566",
-  "https://www.pushsquare.com/#article-210915"
+  "https://www.pushsquare.com/#article-210915",
+  "4LnDH9PMvZqgjfZpKmYKBo",
+  "PWy2GCjmCk8FaXpPVrrKpK",
+  "KRQJTvTCyWgzz77PHzunaQ",
+  "b6gUfCh2yjT7VPxYi3CKnC",
+  "epPPTshMbeEfXpieD8nrKS",
+  "https://www.rockpapershotgun.com/just-try-to-resist-pressing-the-button-in-seaside-physics-simulation-sandcastle-that-summons-up-a-tidal-wave-to-wipe-out-all-your-carefully-built-fortresses",
+  "https://www.nintendolife.com/#article-210876",
+  "https://www.nintendolife.com/#article-210873",
+  "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use"
  ],
  "titles": [
-  "Ведьмак: с чего всё начиналось",
   "Секреты Рыси в тизере The Witcher 4",
   "Дорогой хаос на съемочной площадке",
   "Удар по физическим копиям",
@@ -3021,7 +3020,8 @@
   "Вкусная кибернетика",
   "Двойные стандарты от Epic Games",
   "Лапшичный апокалипсис в Capcom",
-  "Игры оживают на большом экране"
+  "Игры оживают на большом экране",
+  "Разрыв из-за нейросетей"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/41a5e3a7c1764/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer",
    "ts": "2026-12-22T14:16:03.758140+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Разрыв из-за нейросетей</b>\n\nАвторы масштабной глобальной модификации Elder Kings 2 для Crusader Kings 3 объявили о прекращении официальной поддержки новых дополнений Paradox. Разработчики мода пошли на этот шаг в знак протеста против использования издателем генеративного искусственного интеллекта.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+   "ts": "2026-12-22T16:01:08.006692+00:00",
    "tries": 0
   }
  ],

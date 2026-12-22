@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-25 12:00",
   "2026-11-25 19:00",
   "2026-11-26 12:00",
   "2026-11-26 19:00",
@@ -59,7 +58,8 @@
   "2026-12-20 19:00",
   "2026-12-21 12:00",
   "2026-12-21 19:00",
-  "2026-12-22 12:00"
+  "2026-12-22 12:00",
+  "2026-12-22 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -187,15 +187,10 @@
   "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
   "7fc2b2d2-6f9f-4d7e-bdd3-4a51099d3cd5",
   "8d257019-b6ca-494f-ac18-4731a30a1038",
-  "iwKHFNuKB6ifL75SMWpi4Q"
+  "iwKHFNuKB6ifL75SMWpi4Q",
+  "2XYCtUSBuwWEzmfzmAPjh4"
  ],
  "topics": [
-  {
-   "ts": "2026-12-04T11:30:35.450618+00:00",
-   "game": "Divinity",
-   "title": "DIVINITY ОТ СОЗДАТЕЛЕЙ BG3!",
-   "src": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison"
-  },
   {
    "ts": "2026-12-04T16:02:28.133589+00:00",
    "game": "Professor Layton and the New World of Steam",
@@ -429,6 +424,12 @@
    "game": "Half-Life 3",
    "title": "Сабреддит Half-Life 3 сошел с ума!",
    "src": "The Half-Life 3 subreddit has gone feral"
+  },
+  {
+   "ts": "2026-12-22T16:01:41.642585+00:00",
+   "game": "Halo: Combat Evolved",
+   "title": "Сатирический фильм про Bungie и Halo!",
+   "src": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'"
   }
  ]
 }
