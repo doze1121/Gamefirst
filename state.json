@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087579",
-  "https://www.gematsu.com/?p=1087703",
-  "https://www.eurogamer.net/mass-effect-cast-save-bioware-n7-day",
   "mQj6SsBKTGjx4oDBHabHDb",
   "SZtJCYNbmnFyMcvnSW84Mn",
   "6hkPCoKATHGVu6EehVzkrA",
@@ -2999,10 +2996,12 @@
   "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
   "https://www.gematsu.com/?p=1094341",
   "https://news.xbox.com/en-us/?p=229675",
-  "https://www.pushsquare.com/#article-210932"
+  "https://www.pushsquare.com/#article-210932",
+  "https://www.gematsu.com/?p=1094339",
+  "https://www.pushsquare.com/#article-210700",
+  "Xwj4WiHzkEbjQeyBgDA5H"
  ],
  "titles": [
-  "Удар по физическим копиям",
   "Будущее за пределами одной игры",
   "Отказ в компенсации для игроков",
   "Когда пора есть команду?",
@@ -3021,7 +3020,8 @@
   "Игры оживают на большом экране",
   "Разрыв из-за нейросетей",
   "Полная свобода выбора в The Witcher 4",
-  "Миллиард иены для спасения района"
+  "Миллиард иены для спасения района",
+  "Пустые обещания детской безопасности"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/6d460c8bc43fa/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5",
    "ts": "2026-12-22T19:01:10.962218+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Пустые обещания детской безопасности</b>\n\nФедеральная торговая комиссия США подала в суд на Roblox. Регулятор считает, что руководство платформы сознательно ставило доходы выше защиты несовершеннолетних пользователей.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-2560-80.jpg",
+   "link": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+   "ts": "2026-12-22T20:31:00.797266+00:00",
    "tries": 0
   }
  ],
