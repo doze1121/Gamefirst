@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Игры оживают на большом экране</b>\n\nSony показала первый полноценный трейлер киноадаптации The Legend of Zelda. Ролик приятно удивляет: в кадре мелькают узнаваемые локации, Замок Хайрула, Великое Дерево Деку и сами гороны.\n\n#трейлер #Nintendo\n\n🎮 Первый игровой",
-   "image": "https://images.pushsquare.com/41a5e3a7c1764/1280x720.jpg",
-   "link": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer",
-   "ts": "2026-12-22T14:16:03.758140+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Разрыв из-за нейросетей</b>\n\nАвторы масштабной глобальной модификации Elder Kings 2 для Crusader Kings 3 объявили о прекращении официальной поддержки новых дополнений Paradox. Разработчики мода пошли на этот шаг в знак протеста против использования издателем генеративного искусственного интеллекта.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
    "link": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-22T17:15:44.418765+00:00",
+ "last_post": "2026-12-22T18:45:45.047431+00:00",
  "published": [
   {
    "ts": "2026-12-14T20:01:03.811626+00:00",
@@ -3477,6 +3470,11 @@
    "ts": "2026-12-22T17:15:44.418765+00:00",
    "title": "Лапшичный апокалипсис в Capcom",
    "body": "Кажется, звание самого абсурдного бесплатного DLC 2026 года уже нашло своего героя. Теперь главная героиня Pragmata по имени Diana может нарядиться в культовый стаканчик Nissin Cup Noodle прямо посреди футуристического э"
+  },
+  {
+   "ts": "2026-12-22T18:45:45.047431+00:00",
+   "title": "Игры оживают на большом экране",
+   "body": "Sony показала первый полноценный трейлер киноадаптации The Legend of Zelda. Ролик приятно удивляет: в кадре мелькают узнаваемые локации, Замок Хайрула, Великое Дерево Деку и сами гороны."
   }
  ],
  "last_digest": "2026-W51"
