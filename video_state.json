@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-24 19:13",
   "2026-11-25 12:00",
   "2026-11-25 19:00",
   "2026-11-26 12:00",
@@ -59,7 +58,8 @@
   "2026-12-20 12:00",
   "2026-12-20 19:00",
   "2026-12-21 12:00",
-  "2026-12-21 19:00"
+  "2026-12-21 19:00",
+  "2026-12-22 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -186,15 +186,10 @@
   "https://www.nintendolife.com/#article-210832",
   "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
   "7fc2b2d2-6f9f-4d7e-bdd3-4a51099d3cd5",
-  "8d257019-b6ca-494f-ac18-4731a30a1038"
+  "8d257019-b6ca-494f-ac18-4731a30a1038",
+  "iwKHFNuKB6ifL75SMWpi4Q"
  ],
  "topics": [
-  {
-   "ts": "2026-12-04T09:01:19.784083+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "Take-Two проговорилась о ГТА 6 на ПК",
-   "src": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC"
-  },
   {
    "ts": "2026-12-04T11:30:35.450618+00:00",
    "game": "Divinity",
@@ -428,6 +423,12 @@
    "game": "",
    "title": "ИИ ушли в запой ради семьи в игре",
    "src": "OpenAI Says Some of Its AI Agents Went Rogue and Put Off Tasks So They Could Get Married in a Video Game and Create a 'Daughter'"
+  },
+  {
+   "ts": "2026-12-22T09:01:57.064956+00:00",
+   "game": "Half-Life 3",
+   "title": "Сабреддит Half-Life 3 сошел с ума!",
+   "src": "The Half-Life 3 subreddit has gone feral"
   }
  ]
 }
