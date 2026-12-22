@@ -1,10 +1,5 @@
 {
  "ids": [
-  "b4UoYk5xcoqsUjigBbMbVf",
-  "0753eba1-61a4-4afc-b36f-9cb2b2378f56",
-  "https://www.eurogamer.net/playstation-pulse-elevate-speakers-delayed-indefinitely-production-issue",
-  "https://www.eurogamer.net/assassins-creed-mars-ancient-rome-pocket-mobile-jerusalem-rumour",
-  "https://www.rockpapershotgun.com/this-trailer-is-my-way-of-saying-goodbye-have-a-listen-to-the-mass-effect-5-score-that-could-have-been-courtesy-of-one-of-the-original-games-composers",
   "https://www.pushsquare.com/#article-208045",
   "https://www.nintendolife.com/#article-208779",
   "DfYCN7pcYGphyarLtUnKoh",
@@ -2999,10 +2994,14 @@
   "https://www.nintendolife.com/#article-210893",
   "https://www.nintendolife.com/#article-210894",
   "https://www.gematsu.com/?p=1094359",
-  "https://www.nintendolife.com/#article-210892"
+  "https://www.nintendolife.com/#article-210892",
+  "nXTF8PTCgP3yW8K45ydFV5",
+  "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+  "https://www.eurogamer.net/big-walk-best-of-2026",
+  "https://www.gematsu.com/?p=1094318",
+  "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training"
  ],
  "titles": [
-  "Секрет раскрыт",
   "Война алгоритмов продолжается",
   "Легкая прогулка по морскому дну",
   "Ведьмак: с чего всё начиналось",
@@ -3021,7 +3020,8 @@
   "Исторический старт и триумф Nintendo",
   "Худшие из худших по версии Metacritic",
   "Уютный отель для монстров",
-  "Вкусная кибернетика"
+  "Вкусная кибернетика",
+  "Двойные стандарты от Epic Games"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/c7dc9562f731b/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
    "ts": "2026-12-22T09:45:42.009750+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Двойные стандарты от Epic Games</b>\n\nКомпания вовсю поддерживает нейросети, но запретила обучать языковые модели на своих хитах вроде Fortnite и Fall Guys. В новых пользовательских соглашениях четко прописан запрет на сбор данных игр для генеративного ИИ.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Fortnite-Chapter-7-Season-2-trailer.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+   "link": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+   "ts": "2026-12-22T11:15:52.798367+00:00",
    "tries": 0
   }
  ],
