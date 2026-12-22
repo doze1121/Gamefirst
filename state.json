@@ -1,11 +1,5 @@
 {
  "ids": [
-  "jJZMZZ89P86ZBdgTx6Mcpk",
-  "https://www.eurogamer.net/wardogs-season-3-release-date-limited-mode-ban-wave",
-  "https://www.rockpapershotgun.com/after-star-wars-zero-company-dev-bit-reactor-brought-back-an-unspecified-number-of-furloughed-devs-some-of-those-who-werent-have-seemingly-been-laid-off",
-  "https://www.pushsquare.com/#article-208773",
-  "https://www.nintendolife.com/#article-208772",
-  "https://www.eurogamer.net/phasmophobia-ghost-hunts-for-hearts-230000-american-heart-association",
   "d4398d6b-2315-454c-a059-55f9ed529160",
   "RujCvcnvYJHvoMwyu5piM8",
   "https://www.rockpapershotgun.com/path-of-exile-2s-10-version-is-out-this-year-after-all-arriving-in-december-with-a-full-campaign-two-neat-new-classes-and-more",
@@ -2999,10 +2993,15 @@
   "AVXyXkZDxwkrkiD6nRgVTn",
   "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
   "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-  "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
+  "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+  "UsahMJX5Qeos4NHeGJmqem",
+  "ZV83xcHaNQZhjwnrYhiojd",
+  "jgQzD5Z5TqjQDgCBKH4gM7",
+  "YhCCFCShdau8K6QXEe3v3i",
+  "https://www.nintendolife.com/#article-210834",
+  "https://www.nintendolife.com/#article-210893"
  ],
  "titles": [
-  "Неприятный сюрприз для коллекционеров",
   "Очередной удар по кошелькам коллекционеров",
   "Планы на ринг",
   "Спасение от кривых стратагем",
@@ -3021,7 +3020,8 @@
   "Ностальгия по японским нулевым",
   "Настоящая любовь по-японски",
   "Призраки отмененной BioWare",
-  "Секреты отцов Doom"
+  "Секреты отцов Doom",
+  "Исторический старт и триумф Nintendo"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
    "ts": "2026-12-21T20:16:05.941602+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Исторический старт и триумф Nintendo</b>\n\nНоябрь в США вошел в историю видеоигр благодаря\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/e579e5955660a/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+   "ts": "2026-12-22T05:15:42.545462+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-22T05:01:09.849098+00:00",
  "published": [
-  {
-   "ts": "2026-12-14T05:01:11.397511+00:00",
-   "title": "Осторожно, пацифист в деле!",
-   "body": "Креативный директор Subnautica 2 Энтони Гальегос признался, що провел в Rainbow Six Siege уже 1200 часов. По его словам, игроки часто думают, что создатели подводного выживача должны быть пацифистами, но реальность оказа"
-  },
   {
    "ts": "2026-12-14T06:30:53.319835+00:00",
    "title": "Компас, которого так не хватало",
