@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/path-of-exile-2s-10-version-is-out-this-year-after-all-arriving-in-december-with-a-full-campaign-two-neat-new-classes-and-more",
   "b4UoYk5xcoqsUjigBbMbVf",
   "0753eba1-61a4-4afc-b36f-9cb2b2378f56",
   "https://www.eurogamer.net/playstation-pulse-elevate-speakers-delayed-indefinitely-production-issue",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210834",
   "https://www.nintendolife.com/#article-210893",
   "https://www.nintendolife.com/#article-210894",
-  "https://www.gematsu.com/?p=1094359"
+  "https://www.gematsu.com/?p=1094359",
+  "https://www.nintendolife.com/#article-210892"
  ],
  "titles": [
-  "Спасение от кривых стратагем",
   "Секрет раскрыт",
   "Война алгоритмов продолжается",
   "Легкая прогулка по морскому дну",
@@ -3021,7 +3020,8 @@
   "Секреты отцов Doom",
   "Исторический старт и триумф Nintendo",
   "Худшие из худших по версии Metacritic",
-  "Уютный отель для монстров"
+  "Уютный отель для монстров",
+  "Вкусная кибернетика"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Monsterest-Date-EA_12-21-26.jpg",
    "link": "https://www.gematsu.com/2026/12/monsterest-launches-in-early-access-on-february-16-2027",
    "ts": "2026-12-22T08:15:49.176703+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Вкусная кибернетика</b>\n\nCapcom показала необычный кроссовер Pragmata с брендом лапши быстрого приготовления Cup Noodle. Андроид Диана и ее напарник Хью примерили стильные тематические костюмы, превратившись в ходячую рекламу знаменитого супа.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/c7dc9562f731b/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+   "ts": "2026-12-22T09:45:42.009750+00:00",
    "tries": 0
   }
  ],
