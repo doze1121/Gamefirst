@@ -1,6 +1,5 @@
 {
  "ids": [
-  "d4398d6b-2315-454c-a059-55f9ed529160",
   "RujCvcnvYJHvoMwyu5piM8",
   "https://www.rockpapershotgun.com/path-of-exile-2s-10-version-is-out-this-year-after-all-arriving-in-december-with-a-full-campaign-two-neat-new-classes-and-more",
   "b4UoYk5xcoqsUjigBbMbVf",
@@ -2999,10 +2998,10 @@
   "jgQzD5Z5TqjQDgCBKH4gM7",
   "YhCCFCShdau8K6QXEe3v3i",
   "https://www.nintendolife.com/#article-210834",
-  "https://www.nintendolife.com/#article-210893"
+  "https://www.nintendolife.com/#article-210893",
+  "https://www.nintendolife.com/#article-210894"
  ],
  "titles": [
-  "Очередной удар по кошелькам коллекционеров",
   "Планы на ринг",
   "Спасение от кривых стратагем",
   "Секрет раскрыт",
@@ -3021,7 +3020,8 @@
   "Настоящая любовь по-японски",
   "Призраки отмененной BioWare",
   "Секреты отцов Doom",
-  "Исторический старт и триумф Nintendo"
+  "Исторический старт и триумф Nintendo",
+  "Худшие из худших по версии Metacritic"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/e579e5955660a/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
    "ts": "2026-12-22T05:15:42.545462+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Худшие из худших по версии Metacritic</b>\n\nАгрегатор рецензий традиционно подвел итоги года и опубликовал список самых провальных релизов. В антирейтинг попадают проекты, получившие разгромные оценки профессиональных критиков на основе как минимум четырех рецензий.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/f4a8efe8681d7/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
+   "ts": "2026-12-22T06:45:43.844463+00:00",
    "tries": 0
   }
  ],
