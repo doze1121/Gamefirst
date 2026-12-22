@@ -1,13 +1,5 @@
 {
  "ids": [
-  "Rar2KhnsCKBMdgQL4Cd5ta",
-  "z5m4auiz2ZaiBobYYnEFoW",
-  "6CqbmS4r99tEXk5SfvExw8",
-  "https://www.rockpapershotgun.com/echoes-of-mirrors-edge-dishonored-and-a-dream-set-in-italy-i-once-had-can-be-found-in-boars-in-rome-an-expressive-parkour-platformer-set-in-dystopian-rome",
-  "https://www.rockpapershotgun.com/county-of-fortune-now-out-in-early-access-is-a-medieval-city-builder-that-asks-why-limit-yourself-to-just-one-city",
-  "https://www.pushsquare.com/#article-208786",
-  "FFLaySGcpk3VrbFUVxJerY",
-  "2367aed3-8145-409e-9ba1-1bd385858e5f",
   "a3cf1875-b499-41c0-a95b-ab5513941cf8",
   "f3411d86-ae1d-43d0-af9e-85e69df25fbc",
   "https://www.eurogamer.net/gta-6-achievements-trophies-55",
@@ -2999,10 +2991,17 @@
   "y72RDvPKk3xD8UegBncM5R",
   "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
   "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
-  "https://www.pushsquare.com/#article-210912"
+  "https://www.pushsquare.com/#article-210912",
+  "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+  "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+  "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
+  "https://www.pushsquare.com/#article-210870",
+  "https://www.pushsquare.com/#article-210868",
+  "https://www.nintendolife.com/#article-210851",
+  "https://news.xbox.com/en-us/?p=229566",
+  "https://www.pushsquare.com/#article-210915"
  ],
  "titles": [
-  "Легкая прогулка по морскому дну",
   "Ведьмак: с чего всё начиналось",
   "Секреты Рыси в тизере The Witcher 4",
   "Дорогой хаос на съемочной площадке",
@@ -3021,7 +3020,8 @@
   "Уютный отель для монстров",
   "Вкусная кибернетика",
   "Двойные стандарты от Epic Games",
-  "Лапшичный апокалипсис в Capcom"
+  "Лапшичный апокалипсис в Capcom",
+  "Игры оживают на большом экране"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/ebc7dd6d950aa/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026",
    "ts": "2026-12-22T12:45:44.725175+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Игры оживают на большом экране</b>\n\nSony показала первый полноценный трейлер киноадаптации The Legend of Zelda. Ролик приятно удивляет: в кадре мелькают узнаваемые локации, Замок Хайрула, Великое Дерево Деку и сами гороны.\n\n#трейлер #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/41a5e3a7c1764/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer",
+   "ts": "2026-12-22T14:16:03.758140+00:00",
    "tries": 0
   }
  ],
