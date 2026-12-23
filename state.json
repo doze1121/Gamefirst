@@ -1,15 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-switch-2-best-week-sales",
-  "https://www.pushsquare.com/#article-208797",
-  "https://www.nintendolife.com/#article-208806",
-  "hzZqBwJuZSYvsvqpZQ7P59",
-  "AG6uK5ZiyEhAwnZZUK4ehe",
-  "nv9UJyUeBBccYWbapj9ybg",
-  "VtpALaKpx9vqpTLGPdZyrm",
-  "W4cXnkbUWXXGkdXcjrEe68",
-  "qbppVYZbT97N62nQCDGvsh",
-  "8m34h9LGYRRVjukVMW7NsK",
   "https://www.eurogamer.net/selfridges-gta-6-collab-takeover",
   "https://www.eurogamer.net/world-of-warcraft-forever-dungeon-mob-xp-rate-buff",
   "https://www.rockpapershotgun.com/ahead-of-the-witcher-3-songs-of-the-past-heres-a-lore-friendly-unofficial-expansion-to-geralts-life-in-toussaint-from-a-well-established-quest-modder",
@@ -2999,10 +2989,19 @@
   "https://www.nintendolife.com/#article-210942",
   "https://www.gematsu.com/?p=1094371",
   "https://www.pushsquare.com/#article-130617",
-  "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+  "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+  "https://www.eurogamer.net/marathon-best-of-2026",
+  "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+  "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+  "https://www.pushsquare.com/#article-210745",
+  "https://www.pushsquare.com/#article-210887",
+  "https://www.pushsquare.com/#article-210874",
+  "https://www.nintendolife.com/#article-210901",
+  "https://www.nintendolife.com/#article-210900",
+  "MSoxu8DJnFVDSPqzaE8iVe",
+  "pNA3TS6xJz7RfxKPQwboPB"
  ],
  "titles": [
-  "Главная новогодняя традиция RPS",
   "Ностальгия по японским нулевым",
   "Настоящая любовь по-японски",
   "Призраки отмененной BioWare",
@@ -3021,7 +3020,8 @@
   "Звонок из квантовой реальности",
   "Гиганты на паузе",
   "Бесконечная песнь Silksong",
-  "Призрачный Game Pass для KOTOR"
+  "Призрачный Game Pass для KOTOR",
+  "Небо зобет в Ace Combat 8"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp",
    "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
    "ts": "2026-12-23T09:45:45.400248+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Небо зобет в Ace Combat 8</b>\n\nПосле анонса новой части авиасимулятора от Bandai Namco журналисты PC Gamer всерьез задумались о том, как сильно не хватает качественных игр про воздушные бои. Возвращение в кабину истребителя обещает подарить те самые эмоции свободы, по которым так соскучились фанаты жанра.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/UhELVxjR8vBTzz2CKL6zzm-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
+   "ts": "2026-12-23T11:15:39.231749+00:00",
    "tries": 0
   }
  ],
