@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-26 19:00",
   "2026-11-27 12:00",
   "2026-11-27 19:00",
   "2026-11-28 12:00",
@@ -59,7 +58,8 @@
   "2026-12-22 12:00",
   "2026-12-22 19:00",
   "2026-12-23 12:00",
-  "2026-12-23 19:00"
+  "2026-12-23 19:00",
+  "вручную 2026-12-23 19:32"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -190,15 +190,10 @@
   "iwKHFNuKB6ifL75SMWpi4Q",
   "2XYCtUSBuwWEzmfzmAPjh4",
   "https://www.nintendolife.com/#article-210942",
-  "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
+  "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+  "https://www.pushsquare.com/#article-210962"
  ],
  "topics": [
-  {
-   "ts": "2026-12-05T16:01:23.847164+00:00",
-   "game": "Grand Theft Auto VI",
-   "title": "15 000 реплик для GTA 6!",
-   "src": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6"
-  },
   {
    "ts": "2026-12-06T09:01:31.222835+00:00",
    "game": "Fortnite",
@@ -432,6 +427,12 @@
    "game": "Roblox",
    "title": "Суд над Роблокс за детей!",
    "src": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation"
+  },
+  {
+   "ts": "2026-12-23T16:32:43.000331+00:00",
+   "game": "Resident Evil Requiem",
+   "title": "Resident Evil с Babymetal?!",
+   "src": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC"
   }
  ]
 }
