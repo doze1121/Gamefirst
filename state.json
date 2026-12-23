@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087614",
-  "https://www.pushsquare.com/#article-208829",
-  "https://www.pushsquare.com/#article-208828",
-  "https://news.xbox.com/en-us/?p=228072",
-  "https://www.pushsquare.com/#article-208893",
-  "xwqinsK2wnN7vFcyBumTzC",
-  "nbeKbbUtVvuakdKNPA8Xc7",
   "pcwcdUEQShJRuT5qPUqSaD",
   "YGbtJgfZasV34fr7DyhUtY",
   "AKTjJUwPVHirAMkHKNdpGT",
@@ -2999,10 +2992,16 @@
   "https://www.gematsu.com/?p=1094357",
   "https://www.pushsquare.com/#article-101581",
   "https://www.nintendolife.com/#article-210916",
-  "https://www.pushsquare.com/#article-210964"
+  "https://www.pushsquare.com/#article-210964",
+  "qZZs6pesYSTXYfnLobnj76",
+  "9ozyZxL2tZPbxBVUeiYjda",
+  "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+  "https://www.pushsquare.com/#article-210637",
+  "https://www.nintendolife.com/#article-210918",
+  "https://news.xbox.com/en-us/?p=228887",
+  "s3UKxDGxbSguF3d9kFiUTC"
  ],
  "titles": [
-  "Секреты отцов Doom",
   "Исторический старт и триумф Nintendo",
   "Худшие из худших по версии Metacritic",
   "Уютный отель для монстров",
@@ -3021,7 +3020,8 @@
   "Небо зобет в Ace Combat 8",
   "Классика от Level-5",
   "Стрим под прицелом нейросетей",
-  "Ностальгия с привкусом Uncharted"
+  "Ностальгия с привкусом Uncharted",
+  "Случайный герой Final Fantasy 14 увековечен"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/3f880924adda2/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
    "ts": "2026-12-23T15:45:53.746965+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Случайный герой Final Fantasy 14 увековечен</b>\n\nТаинственный монстр по имени «.», который случайно появился и исчез в Final Fantasy 14, неожиданно стал культовым персонажем для сообщества. Теперь разработчики выпустили официальную футболку с этим курьезным мобом, превратив баг в память о за\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/MtQiefncSrQf9TbVtJ5QE7-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
+   "ts": "2026-12-23T17:15:41.741832+00:00",
    "tries": 0
   }
  ],
