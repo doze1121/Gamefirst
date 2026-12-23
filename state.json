@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-free-trial-november",
-  "https://www.pushsquare.com/#article-208800",
-  "https://www.nintendolife.com/#article-208801",
   "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-switch-2-best-week-sales",
   "https://www.pushsquare.com/#article-208797",
   "https://www.nintendolife.com/#article-208806",
@@ -2999,10 +2996,12 @@
   "R4era4QhF3Petgh2i2bRY3",
   "https://www.gematsu.com/?p=1094435",
   "51573d3d-64bd-4150-810d-a965f2d336b0",
-  "https://www.nintendolife.com/#article-210942"
+  "https://www.nintendolife.com/#article-210942",
+  "https://www.gematsu.com/?p=1094371",
+  "https://www.pushsquare.com/#article-130617",
+  "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
  ],
  "titles": [
-  "Агент 007 без Паттинсона",
   "Главная новогодняя традиция RPS",
   "Ностальгия по японским нулевым",
   "Настоящая любовь по-японски",
@@ -3021,7 +3020,8 @@
   "Пустые обещания детской безопасности",
   "Звонок из квантовой реальности",
   "Гиганты на паузе",
-  "Бесконечная песнь Silksong"
+  "Бесконечная песнь Silksong",
+  "Призрачный Game Pass для KOTOR"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/56b6a0d028c10/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
    "ts": "2026-12-23T08:15:42.090075+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Призрачный Game Pass для KOTOR</b>\n\nСтудия Saber Interactive прокомментировала недавнюю утечку трейлера ремейка Star Wars: Knights of the Old Republic. Разработчики заявили, что понятия не имеют, откуда в ролике появился логотип подписки Xbox, и игра не появится там на\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+   "ts": "2026-12-23T09:45:45.400248+00:00",
    "tries": 0
   }
  ],
