@@ -1,14 +1,5 @@
 {
  "ids": [
-  "pcwcdUEQShJRuT5qPUqSaD",
-  "YGbtJgfZasV34fr7DyhUtY",
-  "AKTjJUwPVHirAMkHKNdpGT",
-  "https://www.eurogamer.net/warhammer-40k-dark-heresy-owlcat-crpg",
-  "https://www.eurogamer.net/nvidia-ceo-jensen-huang-investigation-affair-chinese-spy",
-  "https://www.eurogamer.net/rockstar-gta-6-miami-music-festival",
-  "https://www.rockpapershotgun.com/swarmbreaker-is-an-uncommonly-mesmerising-tower-defence-game-in-which-enemies-cluster-collide-and-flow-like-a-fluid",
-  "https://www.rockpapershotgun.com/cyberattack-on-sega-third-party-newsletter-distributor-reportedly-sees-over-two-million-email-addresses-leaked-but-sega-accounts-unaffected",
-  "https://www.rockpapershotgun.com/microsoft-workers-accuse-company-of-trying-to-get-customers-addicted-to-ai-while-forcing-it-on-their-own-staff-and-making-them-party-to-human-rights-violations",
   "https://www.gematsu.com/?p=1087688",
   "https://www.pushsquare.com/#article-208841",
   "https://www.pushsquare.com/#article-208833",
@@ -2999,10 +2990,18 @@
   "https://www.pushsquare.com/#article-210637",
   "https://www.nintendolife.com/#article-210918",
   "https://news.xbox.com/en-us/?p=228887",
-  "s3UKxDGxbSguF3d9kFiUTC"
+  "s3UKxDGxbSguF3d9kFiUTC",
+  "KJQHtcw4eeLT3sVzKgVXzb",
+  "HxSJfEa5vKPLLmy49umYQn",
+  "CtWydcNRXnmXQDzXZoMLNg",
+  "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+  "https://www.pushsquare.com/#article-210930",
+  "https://www.nintendolife.com/#article-210922",
+  "https://www.nintendolife.com/#article-209011",
+  "https://news.xbox.com/en-us/?p=229605",
+  "eBMB2Z2hGevcoLC28qgLq5"
  ],
  "titles": [
-  "Исторический старт и триумф Nintendo",
   "Худшие из худших по версии Metacritic",
   "Уютный отель для монстров",
   "Вкусная кибернетика",
@@ -3021,7 +3020,8 @@
   "Классика от Level-5",
   "Стрим под прицелом нейросетей",
   "Ностальгия с привкусом Uncharted",
-  "Случайный герой Final Fantasy 14 увековечен"
+  "Случайный герой Final Fantasy 14 увековечен",
+  "Щедрый подарок от Team Cherry"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/MtQiefncSrQf9TbVtJ5QE7-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
    "ts": "2026-12-23T17:15:41.741832+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Щедрый подарок от Team Cherry</b>\n\nАвторы Hollow Knight: Silksong решили порадовать фанатов под Новый год. В следующем году игра получит бесплатное дополнение Steelslayer, которое продолжит традиции аддона Sea of Sorrow.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-2560-80.jpg",
+   "link": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+   "ts": "2026-12-23T18:45:45.948199+00:00",
    "tries": 0
   }
  ],
