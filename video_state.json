@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-26 12:00",
   "2026-11-26 19:00",
   "2026-11-27 12:00",
   "2026-11-27 19:00",
@@ -59,7 +58,8 @@
   "2026-12-21 19:00",
   "2026-12-22 12:00",
   "2026-12-22 19:00",
-  "2026-12-23 12:00"
+  "2026-12-23 12:00",
+  "2026-12-23 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -189,15 +189,10 @@
   "8d257019-b6ca-494f-ac18-4731a30a1038",
   "iwKHFNuKB6ifL75SMWpi4Q",
   "2XYCtUSBuwWEzmfzmAPjh4",
-  "https://www.nintendolife.com/#article-210942"
+  "https://www.nintendolife.com/#article-210942",
+  "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
  ],
  "topics": [
-  {
-   "ts": "2026-12-05T09:01:25.770702+00:00",
-   "game": "Crusader Kings III",
-   "title": "Скандал в Crusader Kings 3",
-   "src": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\""
-  },
   {
    "ts": "2026-12-05T16:01:23.847164+00:00",
    "game": "Grand Theft Auto VI",
@@ -431,6 +426,12 @@
    "game": "Hollow Knight: Silksong",
    "title": "SILKSONG: ЖДАТЬ ДО 2027 ГОДА?!",
    "src": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027"
+  },
+  {
+   "ts": "2026-12-23T16:03:47.669912+00:00",
+   "game": "Roblox",
+   "title": "Суд над Роблокс за детей!",
+   "src": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation"
   }
  ]
 }
