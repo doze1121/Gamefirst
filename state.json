@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Бесконечная песнь Silksong</b>\n\nTeam Cherry еще не успела выпустить первое дополнение для Hollow Knight: Silksong, а уже тизерит второе. Аддон под названием Steelslayer заглянет в игру только в 2027 году, но разработчики обещают отдать его абсолютно бесплатно всем игрокам.\n\n#анонс # Nintendo\n\n🎮 Первый игровой",
-   "image": "https://images.nintendolife.com/56b6a0d028c10/1280x720.jpg",
-   "link": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
-   "ts": "2026-12-23T08:15:42.090075+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Призрачный Game Pass для KOTOR</b>\n\nСтудия Saber Interactive прокомментировала недавнюю утечку трейлера ремейка Star Wars: Knights of the Old Republic. Разработчики заявили, что понятия не имеют, откуда в ролике появился логотип подписки Xbox, и игра не появится там на\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp",
    "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-23T11:01:09.200356+00:00",
+ "last_post": "2026-12-23T12:30:57.660144+00:00",
  "published": [
   {
    "ts": "2026-12-15T12:31:03.503945+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-23T11:01:09.200356+00:00",
    "title": "Гиганты на паузе",
    "body": "Студия PlatinumGames решила временно заморозить работу над футуристическим экшеном Project G.G. Этот амбициозный проект о супергероях анонсировали еще в начале 2020 года, но теперь его судьба оказалась под большим вопрос"
+  },
+  {
+   "ts": "2026-12-23T12:30:57.660144+00:00",
+   "title": "Бесконечная песнь Silksong",
+   "body": "Team Cherry еще не успела выпустить первое дополнение для Hollow Knight: Silksong, а уже тизерит второе. Аддон под названием Steelslayer заглянет в игру только в 2027 году, но разработчики обещают отдать его абсолютно бе"
   }
  ],
  "last_digest": "2026-W51"
