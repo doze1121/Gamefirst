@@ -1,14 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/selfridges-gta-6-collab-takeover",
-  "https://www.eurogamer.net/world-of-warcraft-forever-dungeon-mob-xp-rate-buff",
-  "https://www.rockpapershotgun.com/ahead-of-the-witcher-3-songs-of-the-past-heres-a-lore-friendly-unofficial-expansion-to-geralts-life-in-toussaint-from-a-well-established-quest-modder",
-  "https://www.gematsu.com/?p=1086658",
-  "https://www.pushsquare.com/#article-208808",
-  "https://www.nintendolife.com/#article-208811",
-  "https://www.gematsu.com/?p=1087846",
-  "https://www.eurogamer.net/the-elder-scrolls-6-sentinel-ladders-skyrim-bethesda-designer",
-  "https://www.eurogamer.net/ocarina-of-time-support-studios-confirmed-switch-2",
   "https://www.rockpapershotgun.com/there-is-no-excuse-for-what-i-did-nvidia-ceo-says-as-affair-with-an-alleged-chinese-spy-makes-the-us-china-ai-race-look-even-more-ridiculous",
   "https://www.gematsu.com/?p=1087616",
   "https://www.gematsu.com/?p=1087612",
@@ -2999,10 +2990,18 @@
   "https://www.nintendolife.com/#article-210901",
   "https://www.nintendolife.com/#article-210900",
   "MSoxu8DJnFVDSPqzaE8iVe",
-  "pNA3TS6xJz7RfxKPQwboPB"
+  "pNA3TS6xJz7RfxKPQwboPB",
+  "KJ2U5KbUvmfnB43oxdJQVf",
+  "mpTrrdDCfuh5YPDe2dzmzg",
+  "jM5zCm233yrsU88R7LcFvB",
+  "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+  "https://www.eurogamer.net/world-of-warcraft-forever-review",
+  "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
+  "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
+  "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
+  "https://www.nintendolife.com/#article-210958"
  ],
  "titles": [
-  "Ностальгия по японским нулевым",
   "Настоящая любовь по-японски",
   "Призраки отмененной BioWare",
   "Секреты отцов Doom",
@@ -3021,7 +3020,8 @@
   "Гиганты на паузе",
   "Бесконечная песнь Silksong",
   "Призрачный Game Pass для KOTOR",
-  "Небо зобет в Ace Combat 8"
+  "Небо зобет в Ace Combat 8",
+  "Классика от Level-5"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
    "ts": "2026-12-23T11:15:39.231749+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Классика от Level-5</b>\n\nСтудия Level-5 снова перенесла релиз — на этот раз под раздачу попал ремейк Inazuma Eleven RE. Проект, анонсированный еще в 2024 году с туманным окном выхода в 2026-м, официально задерживается, что вряд ли кого-то сильно удивляет.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/bda3d891cec24/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
+   "ts": "2026-12-23T12:45:47.297107+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-23T12:30:57.660144+00:00",
  "published": [
-  {
-   "ts": "2026-12-15T12:31:03.503945+00:00",
-   "title": "Островной отдых с привкусом отчаяния",
-   "body": "Spike Chunsoft и Gemdrops поделились порцией свежих деталей о Danganronpa 2×2. Авторы подробно рассказали о том, как будут работать полюбившиеся фанатам Free Time Events и курортный режим Island Mode."
-  },
   {
    "ts": "2026-12-15T14:01:06.888680+00:00",
    "title": "Ведьмак возвращается, но меч снова в чужих руках",
