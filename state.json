@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Призрачный Game Pass для KOTOR</b>\n\nСтудия Saber Interactive прокомментировала недавнюю утечку трейлера ремейка Star Wars: Knights of the Old Republic. Разработчики заявили, что понятия не имеют, откуда в ролике появился логотип подписки Xbox, и игра не появится там на\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-   "ts": "2026-12-23T09:45:45.400248+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Небо зобет в Ace Combat 8</b>\n\nПосле анонса новой части авиасимулятора от Bandai Namco журналисты PC Gamer всерьез задумались о том, как сильно не хватает качественных игр про воздушные бои. Возвращение в кабину истребителя обещает подарить те самые эмоции свободы, по которым так соскучились фанаты жанра.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/UhELVxjR8vBTzz2CKL6zzm-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
@@ -3046,13 +3039,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-23T12:30:57.660144+00:00",
+ "last_post": "2026-12-23T14:01:11.712102+00:00",
  "published": [
-  {
-   "ts": "2026-12-15T14:01:06.888680+00:00",
-   "title": "Ведьмак возвращается, но меч снова в чужих руках",
-   "body": "Геральт из Ривии заглянет на огонек в The Witcher 4, но поиграть за него на этот раз не дадут. CD Projekt RED делают ставку на Цири — именно она станет главной героиней новой трилогии."
-  },
   {
    "ts": "2026-12-15T15:30:53.530963+00:00",
    "title": "Как правильно говорить: Nvidia или Nvidia?",
@@ -3482,6 +3470,11 @@
    "ts": "2026-12-23T12:30:57.660144+00:00",
    "title": "Бесконечная песнь Silksong",
    "body": "Team Cherry еще не успела выпустить первое дополнение для Hollow Knight: Silksong, а уже тизерит второе. Аддон под названием Steelslayer заглянет в игру только в 2027 году, но разработчики обещают отдать его абсолютно бе"
+  },
+  {
+   "ts": "2026-12-23T14:01:11.712102+00:00",
+   "title": "Призрачный Game Pass для KOTOR",
+   "body": "Студия Saber Interactive прокомментировала недавнюю утечку трейлера ремейка Star Wars: Knights of the Old Republic. Разработчики заявили, что понятия не имеют, откуда в ролике появился логотип подписки Xbox, и игра не по"
   }
  ],
  "last_digest": "2026-W51"
