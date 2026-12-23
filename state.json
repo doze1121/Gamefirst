@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208853",
   "https://www.pushsquare.com/#article-130617",
   "3f440c53-d483-4cac-b29e-68542ec41817",
   "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-free-trial-november",
@@ -2999,10 +2998,10 @@
   "4kECzuW4HMH6HHHkzLcMAA",
   "https://www.pushsquare.com/#article-210890",
   "https://www.nintendolife.com/#article-210891",
-  "R4era4QhF3Petgh2i2bRY3"
+  "R4era4QhF3Petgh2i2bRY3",
+  "https://www.gematsu.com/?p=1094435"
  ],
  "titles": [
-  "Отказ в компенсации для игроков",
   "Когда пора есть команду?",
   "Агент 007 без Паттинсона",
   "Главная новогодняя традиция RPS",
@@ -3021,7 +3020,8 @@
   "Полная свобода выбора в The Witcher 4",
   "Миллиард иены для спасения района",
   "Пустые обещания детской безопасности",
-  "Звонок из квантовой реальности"
+  "Звонок из квантовой реальности",
+  "Гиганты на паузе"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/anABNxiT9X5guE4PbU6SSk-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
    "ts": "2026-12-23T05:15:47.260333+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Гиганты на паузе</b>\n\nСтудия PlatinumGames решила временно заморозить работу над футуристическим экшеном Project G.G. Этот амбициозный проект о супергероях анонсировали еще в начале 2020 года, но теперь его судьба оказалась под большим вопросом.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
+   "ts": "2026-12-23T06:45:46.368618+00:00",
    "tries": 0
   }
  ],
