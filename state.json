@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-130617",
-  "3f440c53-d483-4cac-b29e-68542ec41817",
   "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-free-trial-november",
   "https://www.pushsquare.com/#article-208800",
   "https://www.nintendolife.com/#article-208801",
@@ -2999,10 +2997,11 @@
   "https://www.pushsquare.com/#article-210890",
   "https://www.nintendolife.com/#article-210891",
   "R4era4QhF3Petgh2i2bRY3",
-  "https://www.gematsu.com/?p=1094435"
+  "https://www.gematsu.com/?p=1094435",
+  "51573d3d-64bd-4150-810d-a965f2d336b0",
+  "https://www.nintendolife.com/#article-210942"
  ],
  "titles": [
-  "Когда пора есть команду?",
   "Агент 007 без Паттинсона",
   "Главная новогодняя традиция RPS",
   "Ностальгия по японским нулевым",
@@ -3021,7 +3020,8 @@
   "Миллиард иены для спасения района",
   "Пустые обещания детской безопасности",
   "Звонок из квантовой реальности",
-  "Гиганты на паузе"
+  "Гиганты на паузе",
+  "Бесконечная песнь Silksong"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
    "link": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
    "ts": "2026-12-23T06:45:46.368618+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Бесконечная песнь Silksong</b>\n\nTeam Cherry еще не успела выпустить первое дополнение для Hollow Knight: Silksong, а уже тизерит второе. Аддон под названием Steelslayer заглянет в игру только в 2027 году, но разработчики обещают отдать его абсолютно бесплатно всем игрокам.\n\n#анонс # Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/56b6a0d028c10/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+   "ts": "2026-12-23T08:15:42.090075+00:00",
    "tries": 0
   }
  ],
