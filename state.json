@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/there-is-no-excuse-for-what-i-did-nvidia-ceo-says-as-affair-with-an-alleged-chinese-spy-makes-the-us-china-ai-race-look-even-more-ridiculous",
-  "https://www.gematsu.com/?p=1087616",
-  "https://www.gematsu.com/?p=1087612",
-  "https://www.pushsquare.com/#article-208824",
-  "https://www.pushsquare.com/#article-208815",
-  "https://www.pushsquare.com/#article-208809",
   "https://www.nintendolife.com/#article-208819",
   "https://www.nintendolife.com/#article-208817",
   "https://www.nintendolife.com/#article-208491",
@@ -2999,10 +2993,15 @@
   "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
   "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
   "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
-  "https://www.nintendolife.com/#article-210958"
+  "https://www.nintendolife.com/#article-210958",
+  "NKi2mvixM6pbiHX9cUE5dF",
+  "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
+  "https://www.pushsquare.com/#article-210913",
+  "https://www.nintendolife.com/#article-210848",
+  "https://www.nintendolife.com/#article-210817",
+  "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky"
  ],
  "titles": [
-  "Настоящая любовь по-японски",
   "Призраки отмененной BioWare",
   "Секреты отцов Doom",
   "Исторический старт и триумф Nintendo",
@@ -3021,7 +3020,8 @@
   "Бесконечная песнь Silksong",
   "Призрачный Game Pass для KOTOR",
   "Небо зобет в Ace Combat 8",
-  "Классика от Level-5"
+  "Классика от Level-5",
+  "Стрим под прицелом нейросетей"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/bda3d891cec24/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
    "ts": "2026-12-23T12:45:47.297107+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Стрим под прицелом нейросетей</b>\n\nПопулярный стример xQc столкнулся с волной хейта после того, как прямо во время трансляции клонировал инди-игру с помощью искусственного интеллекта. Поступок блогера вызвал бурное обсуждение и возмущение в игровом сообществе.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+   "ts": "2026-12-23T14:15:42.118865+00:00",
    "tries": 0
   }
  ],
