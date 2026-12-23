@@ -1,11 +1,5 @@
 {
  "ids": [
-  "mQj6SsBKTGjx4oDBHabHDb",
-  "SZtJCYNbmnFyMcvnSW84Mn",
-  "6hkPCoKATHGVu6EehVzkrA",
-  "https://www.gematsu.com/?p=1087608",
-  "https://www.gematsu.com/?p=1087602",
-  "https://www.gematsu.com/?p=1087825",
   "https://www.nintendolife.com/#article-208853",
   "https://www.pushsquare.com/#article-130617",
   "3f440c53-d483-4cac-b29e-68542ec41817",
@@ -2999,10 +2993,15 @@
   "https://www.pushsquare.com/#article-210932",
   "https://www.gematsu.com/?p=1094339",
   "https://www.pushsquare.com/#article-210700",
-  "Xwj4WiHzkEbjQeyBgDA5H"
+  "Xwj4WiHzkEbjQeyBgDA5H",
+  "iwKHFNuKB6ifL75SMWpi4Q",
+  "VkpzjSdu7SDg54qPST9Mw",
+  "4kECzuW4HMH6HHHkzLcMAA",
+  "https://www.pushsquare.com/#article-210890",
+  "https://www.nintendolife.com/#article-210891",
+  "R4era4QhF3Petgh2i2bRY3"
  ],
  "titles": [
-  "Будущее за пределами одной игры",
   "Отказ в компенсации для игроков",
   "Когда пора есть команду?",
   "Агент 007 без Паттинсона",
@@ -3021,7 +3020,8 @@
   "Разрыв из-за нейросетей",
   "Полная свобода выбора в The Witcher 4",
   "Миллиард иены для спасения района",
-  "Пустые обещания детской безопасности"
+  "Пустые обещания детской безопасности",
+  "Звонок из квантовой реальности"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
    "ts": "2026-12-22T20:31:00.797266+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Звонок из квантовой реальности</b>\n\nВ океане релизов всегда сложно найти что-то по-настоящему душевное и запоминающееся. Но игра Schrödinger's Call неожиданно попала в самое сердце автора PC Gamer. Этот проект стал отличным напоминанием о том, как важна искренняя человеческая связь в искусстве.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/anABNxiT9X5guE4PbU6SSk-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+   "ts": "2026-12-23T05:15:47.260333+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-23T05:01:04.175364+00:00",
  "published": [
-  {
-   "ts": "2026-12-15T05:01:07.479470+00:00",
-   "title": "Чистка eShop от цифрового мусора",
-   "body": "Nintendo всерьез решила очистить магазин Switch от низкосортного треша и дешевых поделок на нейросетях, заполонивших платформу. Компания обновила правила для разработчиков, чтобы усложнить жизнь создателям сомнительного "
-  },
   {
    "ts": "2026-12-15T06:30:59.416335+00:00",
    "title": "Мечтать не вредно, но амбиции впечатляют",
