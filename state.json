@@ -1,12 +1,5 @@
 {
  "ids": [
-  "aXwkMhZ9MyhThSTuXtBwPb",
-  "https://www.eurogamer.net/warhammer-survivors-now-playing",
-  "https://www.eurogamer.net/steam-deck-framerate-average-data-store-widget",
-  "https://www.rockpapershotgun.com/tripwire-interactive-says-its-laying-off-36-staff-in-a-necessary-decision-while-reassuring-that-killing-floor-3-and-maneater-2-are-still-in-active-development",
-  "https://www.gematsu.com/?p=1087853",
-  "https://www.gematsu.com/?p=1087850",
-  "https://www.pushsquare.com/#article-208883",
   "https://www.pushsquare.com/#article-208880",
   "https://www.nintendolife.com/#article-208731",
   "https://www.eurogamer.net/katsuhiro-harada-xbox-series-s-wish-it-wouldnt-release",
@@ -2999,10 +2992,16 @@
   "https://www.nintendolife.com/#article-210978",
   "https://www.nintendolife.com/#article-206840",
   "D22z45ud6zRs9moFR6GV2d",
-  "https://www.pushsquare.com/#article-210734"
+  "https://www.pushsquare.com/#article-210734",
+  "76557717-d80a-487f-95f2-01532e24c76a",
+  "1b565ad9-b001-4643-bef5-9209bb7ad263",
+  "aa6b09bf-6e8b-4d6e-8f6b-102670343c56",
+  "UTGkMfQpjbSoqArAgaG79L",
+  "tmQkQcyczFRx5NjHVuwAd",
+  "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+  "BwdqUfnQwt8voV4L8SLv3h"
  ],
  "titles": [
-  "Звонок из квантовой реальности",
   "Гиганты на паузе",
   "Бесконечная песнь Silksong",
   "Призрачный Game Pass для KOTOR",
@@ -3021,7 +3020,8 @@
   "Секрет триумфа Capcom",
   "Иллюзия идеальной экосистемы Valve",
   "Музыка неба в прямом эфире",
-  "Искры старого гения Bungie"
+  "Искры старого гения Bungie",
+  "Новый эталон жанра"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
    "ts": "2026-12-24T17:01:11.636849+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Новый эталон жанра</b>\n\nPath of Exile 2 называют грандиозным достижением и главным событием для всех любителей лута. Игра ощущается на несколько лет впереди своих конкурентов и уже задает новые стандарты для современных action RPG.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/HqAr77E6M2ejBJHk72NEeg-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+   "ts": "2026-12-24T18:45:44.911335+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-24T18:30:54.580237+00:00",
  "published": [
-  {
-   "ts": "2026-12-16T18:30:57.907871+00:00",
-   "title": "Бумеранг вернулся не туда",
-   "body": "Инди-студия Cranky Watermelon сняла с продажи в Xbox store свою популярную игру Boomerang Fu. Разработчики пошли на этот шаг из солидарности с движением BDS и призывом бойкотировать продукцию Microsoft из-за связей компа"
-  },
   {
    "ts": "2026-12-16T20:01:21.877009+00:00",
    "title": "Долгая дорога к звездной роли",
