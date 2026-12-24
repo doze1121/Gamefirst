@@ -1,9 +1,5 @@
 {
  "ids": [
-  "YgC53Ag7RwSNSvtzJwHrai",
-  "https://www.eurogamer.net/arc-raiders-17-million-sales-nexon-decline",
-  "https://www.rockpapershotgun.com/steams-new-steam-deck-framerate-graphs-are-good-news-for-handheld-players-though-i-wouldnt-fully-trust-the-numbers-yet",
-  "https://www.rockpapershotgun.com/skydance-games-lay-off-an-undisclosed-number-of-staff-in-the-wake-of-paramount-warner-bros-merger-in-latest-case-of-consolidation-killing-livelihoods",
   "https://www.rockpapershotgun.com/following-site-wide-discussion-on-ai-use-nexus-mods-add-a-daily-limit-to-the-spots-in-the-new-mods-tab-one-person-can-hog-via-multiple-rapid-fire-uploads",
   "https://www.pushsquare.com/#article-208862",
   "https://www.pushsquare.com/#article-208813",
@@ -2999,10 +2995,13 @@
   "https://www.pushsquare.com/#article-210944",
   "https://www.nintendolife.com/#article-210960",
   "https://www.nintendolife.com/#article-210722",
-  "GxtkfXc9u9X6ezysZxkc88"
+  "GxtkfXc9u9X6ezysZxkc88",
+  "kd3KoH3BNmF7eFKhRdPzbh",
+  "https://www.pushsquare.com/#article-177945",
+  "https://www.pushsquare.com/#article-210962",
+  "https://www.pushsquare.com/#article-211006"
  ],
  "titles": [
-  "Миллиард иены для спасения района",
   "Пустые обещания детской безопасности",
   "Звонок из квантовой реальности",
   "Гиганты на паузе",
@@ -3021,7 +3020,8 @@
   "Nintendo укрепляет кузницу кадров",
   "Конец эпохи доминирования Call of Duty",
   "Секрет триумфа Capcom",
-  "Иллюзия идеальной экосистемы Valve"
+  "Иллюзия идеальной экосистемы Valve",
+  "Музыка неба в прямом эфире"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/zobmKNssCkztUXoX4gbGyC-2560-80.jpg",
    "link": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
    "ts": "2026-12-24T14:15:46.697163+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Музыка неба в прямом эфире</b>\n\nСерия Ace Combat всегда славилась невероятными оркестровыми саундтреками, которые задают темп воздушным боям. Bandai Namco выпустила специальную видеозапись живого концерта, полностью посвященную культовым композициям франшизы. Фанатам определенно стоит послушать любимые треки в новом мощном исполнении.\n\n#трейлер\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/3bd0e279f1dee/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
+   "ts": "2026-12-24T15:45:56.764359+00:00",
    "tries": 0
   }
  ],
