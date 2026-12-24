@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/gta-6-preorders-tracking-take-two-earnings-call",
-  "https://www.gematsu.com/?p=1087750",
-  "https://www.pushsquare.com/#article-208852",
   "https://www.pushsquare.com/#article-208851",
   "https://www.nintendolife.com/#article-208855",
   "https://www.nintendolife.com/#article-208027",
@@ -2999,10 +2996,12 @@
   "https://www.nintendolife.com/#article-210939",
   "https://www.nintendolife.com/#article-210938",
   "https://www.nintendolife.com/#article-210936",
-  "https://www.gematsu.com/?p=1094492"
+  "https://www.gematsu.com/?p=1094492",
+  "https://www.gematsu.com/?p=1094464",
+  "https://www.gematsu.com/?p=1094429",
+  "https://www.nintendolife.com/#article-210993"
  ],
  "titles": [
-  "Вкусная кибернетика",
   "Двойные стандарты от Epic Games",
   "Лапшичный апокалипсис в Capcom",
   "Игры оживают на большом экране",
@@ -3021,7 +3020,8 @@
   "Случайный герой Final Fantasy 14 увековечен",
   "Щедрый подарок от Team Cherry",
   "Опасные моды для Brotato",
-  "Возвращение легендарной драмы"
+  "Возвращение легендарной драмы",
+  "Невероятное исчезновение"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/White-Album-2-VE_12-23-26.jpg",
    "link": "https://www.gematsu.com/2026/12/white-album2-visual-enhanced-first-details-trailer-and-screenshots",
    "ts": "2026-12-24T05:15:46.016410+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Невероятное исчезновение</b>\n\nСупергеройский экшен LEGO The Incredibles внезапно пропал из Nintendo eShop и других цифровых магазинов без каких-либо предупреждений от разработчиков. Подобные внезапные исчезновения игр из каталогов чаще всего связаны с истечением лицензионных прав.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/688ad093ec835/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
+   "ts": "2026-12-24T06:45:48.542358+00:00",
    "tries": 0
   }
  ],
