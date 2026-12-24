@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208822",
-  "https://news.xbox.com/en-us/?p=227863",
-  "https://www.eurogamer.net/world-of-warcraft-forever-now-playing",
-  "VJKbioX2YNRhsMYJHHQ69F",
-  "mYoYyEZwFgyRqgmf3ZwtQg",
-  "Ss3mNpjCvrUhbFK2QcQ8vD",
   "YgC53Ag7RwSNSvtzJwHrai",
   "https://www.eurogamer.net/arc-raiders-17-million-sales-nexon-decline",
   "https://www.rockpapershotgun.com/steams-new-steam-deck-framerate-graphs-are-good-news-for-handheld-players-though-i-wouldnt-fully-trust-the-numbers-yet",
@@ -2999,10 +2993,15 @@
   "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
   "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
   "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
-  "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
+  "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+  "https://www.gematsu.com/?p=1094419",
+  "https://www.pushsquare.com/#article-210945",
+  "https://www.pushsquare.com/#article-210944",
+  "https://www.nintendolife.com/#article-210960",
+  "https://www.nintendolife.com/#article-210722",
+  "GxtkfXc9u9X6ezysZxkc88"
  ],
  "titles": [
-  "Полная свобода выбора в The Witcher 4",
   "Миллиард иены для спасения района",
   "Пустые обещания детской безопасности",
   "Звонок из квантовой реальности",
@@ -3021,7 +3020,8 @@
   "Кузница космоса возвращается на консоли",
   "Nintendo укрепляет кузницу кадров",
   "Конец эпохи доминирования Call of Duty",
-  "Секрет триумфа Capcom"
+  "Секрет триумфа Capcom",
+  "Иллюзия идеальной экосистемы Valve"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
    "ts": "2026-12-24T12:45:46.463379+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Иллюзия идеальной экосистемы Valve</b>\n\nКазалось, что в этом году Valve наконец объединит софт и железо в идеальную экосистему для ПК-гейминга. Однако реальность оказалась прозаичнее: купить сейчас удается лишь то, к чему лучше вообще не прикасаться.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/zobmKNssCkztUXoX4gbGyC-2560-80.jpg",
+   "link": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+   "ts": "2026-12-24T14:15:46.697163+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-24T14:01:10.097522+00:00",
  "published": [
-  {
-   "ts": "2026-12-16T14:01:10.431315+00:00",
-   "title": "Боги с характером и подвохом",
-   "body": "В Fire Emblem: Fortunes Weave стартовало второе обновление сезонного пропуска. Оно добавляет в игру трех мощных божеств — Аврору, Смирноса и Юру, которых теперь можно брать в бой. Правда, разработчики приготовили для игр"
-  },
   {
    "ts": "2026-12-16T15:30:58.852352+00:00",
    "title": "Могучие рейнджеры остались без своей студии",
