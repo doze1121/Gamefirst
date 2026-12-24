@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Щедрый подарок от Team Cherry</b>\n\nАвторы Hollow Knight: Silksong решили порадовать фанатов под Новый год. В следующем году игра получит бесплатное дополнение Steelslayer, которое продолжит традиции аддона Sea of Sorrow.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-2560-80.jpg",
-   "link": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-   "ts": "2026-12-23T18:45:45.948199+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Опасные моды для Brotato</b>\n\nАвторы Brotato временно отключили поддержку Steam Workshop из-за угрозы безопасности игроков. Причиной стали вредоносные модификации, созданные с помощью нейросетей. Теперь все новые творения сообщества будут проходить обязательную ручную модерацию перед публикацией.\n\n#новости #индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg",
    "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
@@ -3046,13 +3039,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-24T05:01:14.767101+00:00",
+ "last_post": "2026-12-24T06:30:57.703785+00:00",
  "published": [
-  {
-   "ts": "2026-12-16T06:30:52.762642+00:00",
-   "title": "Ксеноморфы заглянут на наследника гибридной консоли Nintendo",
-   "body": "Кооперативный экшен Aliens: Fireteam Elite 2 доберется до преемника Nintendo Switch 9 марта 2027 года. Вместе с цифровым релизом фанатов ждут и полноценные физические издания на картриджах."
-  },
   {
    "ts": "2026-12-16T08:01:04.548407+00:00",
    "title": "Ирония судьбы от создателя Garry's Mod",
@@ -3482,6 +3470,11 @@
    "ts": "2026-12-24T05:01:14.767101+00:00",
    "title": "Случайный герой Final Fantasy 14 увековечен",
    "body": "Таинственный монстр по имени «.», который случайно появился и исчез в Final Fantasy 14, неожиданно стал культовым персонажем для сообщества. Теперь разработчики выпустили официальную футболку с этим курьезным мобом, прев"
+  },
+  {
+   "ts": "2026-12-24T06:30:57.703785+00:00",
+   "title": "Щедрый подарок от Team Cherry",
+   "body": "Авторы Hollow Knight: Silksong решили порадовать фанатов под Новый год. В следующем году игра получит бесплатное дополнение Steelslayer, которое продолжит традиции аддона Sea of Sorrow."
   }
  ],
  "last_digest": "2026-W51"
