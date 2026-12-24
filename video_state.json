@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-27 12:00",
   "2026-11-27 19:00",
   "2026-11-28 12:00",
   "вручную 2026-11-28 12:04",
@@ -59,7 +58,8 @@
   "2026-12-22 19:00",
   "2026-12-23 12:00",
   "2026-12-23 19:00",
-  "вручную 2026-12-23 19:32"
+  "вручную 2026-12-23 19:32",
+  "2026-12-24 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -191,15 +191,10 @@
   "2XYCtUSBuwWEzmfzmAPjh4",
   "https://www.nintendolife.com/#article-210942",
   "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-  "https://www.pushsquare.com/#article-210962"
+  "https://www.pushsquare.com/#article-210962",
+  "https://www.pushsquare.com/#article-210985"
  ],
  "topics": [
-  {
-   "ts": "2026-12-06T09:01:31.222835+00:00",
-   "game": "Fortnite",
-   "title": "Fortnite вводит вид от первого лица!",
-   "src": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season"
-  },
   {
    "ts": "2026-12-06T09:18:48.042443+00:00",
    "game": "Resident Evil Code: Veronica X",
@@ -433,6 +428,12 @@
    "game": "Resident Evil Requiem",
    "title": "Resident Evil с Babymetal?!",
    "src": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC"
+  },
+  {
+   "ts": "2026-12-24T09:01:26.284045+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "Актриса ГТА 6 в клипе Трэвиса Скотта!",
+   "src": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video"
   }
  ]
 }
