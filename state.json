@@ -1,16 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087971",
-  "https://www.nintendolife.com/#article-208920",
-  "https://www.eurogamer.net/switch-2-and-switch-consoles-updated-to-version-2350-as-nintendo-quietly-re-introduces-eshop-gifting",
-  "https://www.rockpapershotgun.com/dont-be-fooled-by-horses-of-hoofprint-bays-hand-drawn-art-this-stable-management-game-has-all-the-drama-of-a-jilly-cooper-novel",
-  "https://www.gematsu.com/?p=1087840",
-  "https://www.gematsu.com/?p=1087709",
-  "https://www.pushsquare.com/#article-208857",
-  "https://www.nintendolife.com/#article-208858",
-  "https://www.rockpapershotgun.com/keeping-hold-of-company-of-heroes-was-essential-for-relic-to-leave-sega-relic-ceo-says-without-it-we-would-have-been-a-dead-studio",
-  "2PQUgNpXLHLYjRRdNFg7aB",
-  "https://www.eurogamer.net/world-of-warcraft-forever-ipad-handheld",
   "https://www.eurogamer.net/house-house-big-walk-generative-ai-development",
   "https://www.rockpapershotgun.com/big-walk-developer-house-house-reveal-genai-use-in-final-stretch-of-development-only-revealing-it-now-as-it-has-become-a-matter-of-public-interest",
   "https://www.gematsu.com/?p=1087737",
@@ -2999,10 +2988,20 @@
   "https://www.gematsu.com/?p=1094390",
   "https://www.gematsu.com/?p=1094489",
   "https://www.nintendolife.com/#article-210943",
-  "https://www.nintendolife.com/#article-210999"
+  "https://www.nintendolife.com/#article-210999",
+  "tPGctXX8Jj3Yt5aHd8tXs8",
+  "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
+  "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+  "https://www.gematsu.com/?p=1094461",
+  "https://www.gematsu.com/?p=1094456",
+  "https://www.gematsu.com/?p=1094454",
+  "https://www.gematsu.com/?p=1094410",
+  "https://www.pushsquare.com/#article-210385",
+  "https://www.nintendolife.com/#article-210948",
+  "https://www.pushsquare.com/#article-210575",
+  "https://www.nintendolife.com/#article-211000"
  ],
  "titles": [
-  "Игры оживают на большом экране",
   "Разрыв из-за нейросетей",
   "Полная свобода выбора в The Witcher 4",
   "Миллиард иены для спасения района",
@@ -3021,7 +3020,8 @@
   "Возвращение легендарной драмы",
   "Невероятное исчезновение",
   "Кузница космоса возвращается на консоли",
-  "Nintendo укрепляет кузницу кадров"
+  "Nintendo укрепляет кузницу кадров",
+  "Конец эпохи доминирования Call of Duty"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/51f4be17670ff/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
    "ts": "2026-12-24T09:45:45.328271+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Конец эпохи доминирования Call of Duty</b>\n\nАналитики Circana выяснили, что Call of Duty: Modern Warfare 4 затерялась на пятой строчке продаж 2026 года, уступив GTA 6, Resident Evil Requiem и даже ремейку Zelda: Ocarina of Time. Многолетняя гегемония серии пошатнулась из-за усталости аудитории и жесткой конкуренции на рынке.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/c941a9e5781ec/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+   "ts": "2026-12-24T11:15:47.496174+00:00",
    "tries": 0
   }
  ],
