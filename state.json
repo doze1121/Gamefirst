@@ -1,13 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/following-site-wide-discussion-on-ai-use-nexus-mods-add-a-daily-limit-to-the-spots-in-the-new-mods-tab-one-person-can-hog-via-multiple-rapid-fire-uploads",
-  "https://www.pushsquare.com/#article-208862",
-  "https://www.pushsquare.com/#article-208813",
-  "https://www.nintendolife.com/#article-208872",
-  "https://www.rockpapershotgun.com/the-outer-worlds-2s-first-story-expansion-could-well-be-the-opening-to-the-series-last-hurrah-and-will-have-you-hunting-for-a-cure-to-explosive-cell-death-in-december",
-  "kpBgZcHcid3soQQhiMtdra",
-  "iKjQY3byTn9fJamVLdyfWJ",
-  "nqSzueMqqKFwg5G9kBqDSe",
   "aXwkMhZ9MyhThSTuXtBwPb",
   "https://www.eurogamer.net/warhammer-survivors-now-playing",
   "https://www.eurogamer.net/steam-deck-framerate-average-data-store-widget",
@@ -2999,10 +2991,17 @@
   "kd3KoH3BNmF7eFKhRdPzbh",
   "https://www.pushsquare.com/#article-177945",
   "https://www.pushsquare.com/#article-210962",
-  "https://www.pushsquare.com/#article-211006"
+  "https://www.pushsquare.com/#article-211006",
+  "Lv6aJ8VU5qCEq8eToebW4D",
+  "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
+  "https://www.pushsquare.com/#article-210976",
+  "https://www.pushsquare.com/#article-210567",
+  "https://www.nintendolife.com/#article-210978",
+  "https://www.nintendolife.com/#article-206840",
+  "D22z45ud6zRs9moFR6GV2d",
+  "https://www.pushsquare.com/#article-210734"
  ],
  "titles": [
-  "Пустые обещания детской безопасности",
   "Звонок из квантовой реальности",
   "Гиганты на паузе",
   "Бесконечная песнь Silksong",
@@ -3021,7 +3020,8 @@
   "Конец эпохи доминирования Call of Duty",
   "Секрет триумфа Capcom",
   "Иллюзия идеальной экосистемы Valve",
-  "Музыка неба в прямом эфире"
+  "Музыка неба в прямом эфире",
+  "Искры старого гения Bungie"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/3bd0e279f1dee/1280x720.jpg",
    "link": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
    "ts": "2026-12-24T15:45:56.764359+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Искры старого гения Bungie</b>\n\nСтудия снова удивляет: после масштабной Destiny культовые разработчики решили ворваться в жанр хардкорных эвакуационных шутеров. Вдохновленный Escape from Tarkov проект Marathon обещает стать мрачным, сложным и самым интригующим мультиплеерным релизом 2026 года.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/c908903cfd2e9/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
+   "ts": "2026-12-24T17:01:11.636849+00:00",
    "tries": 0
   }
  ],
