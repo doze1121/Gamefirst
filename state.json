@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/house-house-big-walk-generative-ai-development",
-  "https://www.rockpapershotgun.com/big-walk-developer-house-house-reveal-genai-use-in-final-stretch-of-development-only-revealing-it-now-as-it-has-become-a-matter-of-public-interest",
-  "https://www.gematsu.com/?p=1087737",
-  "https://www.gematsu.com/?p=1087843",
-  "https://www.pushsquare.com/#article-208860",
-  "https://www.pushsquare.com/#article-208814",
-  "https://www.nintendolife.com/#article-208869",
   "https://www.nintendolife.com/#article-208822",
   "https://news.xbox.com/en-us/?p=227863",
   "https://www.eurogamer.net/world-of-warcraft-forever-now-playing",
@@ -2999,10 +2992,16 @@
   "https://www.pushsquare.com/#article-210385",
   "https://www.nintendolife.com/#article-210948",
   "https://www.pushsquare.com/#article-210575",
-  "https://www.nintendolife.com/#article-211000"
+  "https://www.nintendolife.com/#article-211000",
+  "aeQFkXZRfSCHgeU3CMN5DA",
+  "n4XGFvkxz3vJNVX6gv8xSP",
+  "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+  "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+  "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
+  "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+  "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
  ],
  "titles": [
-  "Разрыв из-за нейросетей",
   "Полная свобода выбора в The Witcher 4",
   "Миллиард иены для спасения района",
   "Пустые обещания детской безопасности",
@@ -3021,7 +3020,8 @@
   "Невероятное исчезновение",
   "Кузница космоса возвращается на консоли",
   "Nintendo укрепляет кузницу кадров",
-  "Конец эпохи доминирования Call of Duty"
+  "Конец эпохи доминирования Call of Duty",
+  "Секрет триумфа Capcom"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/c941a9e5781ec/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
    "ts": "2026-12-24T11:15:47.496174+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Секрет триумфа Capcom</b>\n\nКомпания Capcom раскрыла главное слагаемое своего недавнего успеха — это первоклассный отдел контроля качества (QA). Именно усердная работа тестеров позволяет издаю выпускать такие отполированные и успешные хиты.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+   "ts": "2026-12-24T12:45:46.463379+00:00",
    "tries": 0
   }
  ],
