@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208880",
-  "https://www.nintendolife.com/#article-208731",
-  "https://www.eurogamer.net/katsuhiro-harada-xbox-series-s-wish-it-wouldnt-release",
-  "bkZPytomjsa2x7s7noSZQW",
   "2dXp3aq8jSLmemFvY5eaDd",
   "HHt42KBGtmEBrhbYypEk46",
   "https://www.eurogamer.net/gta-6-30-fps-platforms-absolute-limit",
@@ -2999,10 +2995,13 @@
   "UTGkMfQpjbSoqArAgaG79L",
   "tmQkQcyczFRx5NjHVuwAd",
   "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-  "BwdqUfnQwt8voV4L8SLv3h"
+  "BwdqUfnQwt8voV4L8SLv3h",
+  "8efbe4e6-cefe-4a10-b354-4af4e539fde1",
+  "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+  "https://www.pushsquare.com/#article-210693",
+  "ZndzgQvRWXchEs5veq2bgc"
  ],
  "titles": [
-  "Гиганты на паузе",
   "Бесконечная песнь Silksong",
   "Призрачный Game Pass для KOTOR",
   "Небо зобет в Ace Combat 8",
@@ -3021,7 +3020,8 @@
   "Иллюзия идеальной экосистемы Valve",
   "Музыка неба в прямом эфире",
   "Искры старого гения Bungie",
-  "Новый эталон жанра"
+  "Новый эталон жанра",
+  "Эпичный возврат от FTC"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
    "ts": "2026-12-24T18:45:44.911335+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Эпичный возврат от FTC</b>\n\nИгроки в Fortnite начали получать новую волну компенсаций из-за давнего судебного разбирательства с FTC. Федеральная торговая комиссия США выплачивает пользователям еще 48 миллионов долларов по делу о нарушениях защиты данных и манипулятивных интерфейсах.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+   "ts": "2026-12-24T20:15:41.376870+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-24T20:01:07.029499+00:00",
  "published": [
-  {
-   "ts": "2026-12-16T20:01:21.877009+00:00",
-   "title": "Долгая дорога к звездной роли",
-   "body": "Мэттью Мерсер рассказал, что его дебют в Warframe состоялся благодаря долгому знакомству и общению с креативным директором Ребеккой Форд. Актер признался, что сразу захотел стать частью этого проекта, как только познаком"
-  },
   {
    "ts": "2026-12-17T05:01:03.756275+00:00",
    "title": "Профессор Лейтон впервые заглянул на PlayStation",
