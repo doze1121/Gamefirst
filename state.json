@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208855",
-  "https://www.nintendolife.com/#article-208027",
-  "https://www.nintendolife.com/#article-208854",
-  "https://www.gematsu.com/?p=1087964",
   "https://www.gematsu.com/?p=1087971",
   "https://www.nintendolife.com/#article-208920",
   "https://www.eurogamer.net/switch-2-and-switch-consoles-updated-to-version-2350-as-nintendo-quietly-re-introduces-eshop-gifting",
@@ -2999,10 +2995,13 @@
   "https://www.gematsu.com/?p=1094464",
   "https://www.gematsu.com/?p=1094429",
   "https://www.nintendolife.com/#article-210993",
-  "https://www.gematsu.com/?p=1094512"
+  "https://www.gematsu.com/?p=1094512",
+  "https://www.gematsu.com/?p=1094390",
+  "https://www.gematsu.com/?p=1094489",
+  "https://www.nintendolife.com/#article-210943",
+  "https://www.nintendolife.com/#article-210999"
  ],
  "titles": [
-  "Лапшичный апокалипсис в Capcom",
   "Игры оживают на большом экране",
   "Разрыв из-за нейросетей",
   "Полная свобода выбора в The Witcher 4",
@@ -3021,7 +3020,8 @@
   "Опасные моды для Brotato",
   "Возвращение легендарной драмы",
   "Невероятное исчезновение",
-  "Кузница космоса возвращается на консоли"
+  "Кузница космоса возвращается на консоли",
+  "Nintendo укрепляет кузницу кадров"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wizardry-VI_12-23-26.jpg",
    "link": "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features",
    "ts": "2026-12-24T08:15:53.034521+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Nintendo укрепляет кузницу кадров</b>\n\nКомпания решила полностью выкупить студию PUX Corporation, доведя свою долю акций до максимума. Раньше они плотно сотрудничали более десяти лет, а теперь команда официально вошла в состав японского гиганта для усиления разработки игр.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/51f4be17670ff/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+   "ts": "2026-12-24T09:45:45.328271+00:00",
    "tries": 0
   }
  ],
