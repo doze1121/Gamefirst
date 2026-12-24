@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-27 19:00",
   "2026-11-28 12:00",
   "вручную 2026-11-28 12:04",
   "2026-11-28 19:00",
@@ -59,7 +58,8 @@
   "2026-12-23 12:00",
   "2026-12-23 19:00",
   "вручную 2026-12-23 19:32",
-  "2026-12-24 12:00"
+  "2026-12-24 12:00",
+  "2026-12-24 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -192,15 +192,10 @@
   "https://www.nintendolife.com/#article-210942",
   "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
   "https://www.pushsquare.com/#article-210962",
-  "https://www.pushsquare.com/#article-210985"
+  "https://www.pushsquare.com/#article-210985",
+  "https://www.nintendolife.com/#article-211000"
  ],
  "topics": [
-  {
-   "ts": "2026-12-06T09:18:48.042443+00:00",
-   "game": "Resident Evil Code: Veronica X",
-   "title": "Resident Evil Veronica на The Game Awards!",
-   "src": "Resident Evil Veronica Teased For The Game Awards"
-  },
   {
    "ts": "2026-12-06T16:01:16.881442+00:00",
    "game": "Mortal Kombat",
@@ -434,6 +429,12 @@
    "game": "Grand Theft Auto VI",
    "title": "Актриса ГТА 6 в клипе Трэвиса Скотта!",
    "src": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video"
+  },
+  {
+   "ts": "2026-12-24T16:01:30.440133+00:00",
+   "game": "Call of Duty: Modern Warfare IV",
+   "title": "Call of Duty падает?",
+   "src": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition"
   }
  ]
 }
