@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208851",
   "https://www.nintendolife.com/#article-208855",
   "https://www.nintendolife.com/#article-208027",
   "https://www.nintendolife.com/#article-208854",
@@ -2999,10 +2998,10 @@
   "https://www.gematsu.com/?p=1094492",
   "https://www.gematsu.com/?p=1094464",
   "https://www.gematsu.com/?p=1094429",
-  "https://www.nintendolife.com/#article-210993"
+  "https://www.nintendolife.com/#article-210993",
+  "https://www.gematsu.com/?p=1094512"
  ],
  "titles": [
-  "Двойные стандарты от Epic Games",
   "Лапшичный апокалипсис в Capcom",
   "Игры оживают на большом экране",
   "Разрыв из-за нейросетей",
@@ -3021,7 +3020,8 @@
   "Щедрый подарок от Team Cherry",
   "Опасные моды для Brotato",
   "Возвращение легендарной драмы",
-  "Невероятное исчезновение"
+  "Невероятное исчезновение",
+  "Кузница космоса возвращается на консоли"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/688ad093ec835/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
    "ts": "2026-12-24T06:45:48.542358+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Кузница космоса возвращается на консоли</b>\n\nКомпания Drecom поделилась подробностями готовящегося консольного порта культовой RPG Wizardry VI: Bane of the Cosmic Forge 1995 года выпуска. Классическое приключение получит современный набор функций для комфортного прохождения на актуальных системах.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wizardry-VI_12-23-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features",
+   "ts": "2026-12-24T08:15:53.034521+00:00",
    "tries": 0
   }
  ],
