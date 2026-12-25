@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/in-a-reveal-that-might-worry-eventual-pc-players-glancing-at-their-gpus-gta-6-will-target-30fps-on-all-consoles",
   "https://www.gematsu.com/?p=1087915",
   "https://www.gematsu.com/?p=1087728",
   "https://www.pushsquare.com/#article-208896",
@@ -2999,10 +2998,10 @@
   "PFubDjoWmuQRk2D2rufn5a",
   "https://www.gematsu.com/?p=1094590",
   "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
-  "maFTi53na3C2aLdgUAXiLh"
+  "maFTi53na3C2aLdgUAXiLh",
+  "https://www.nintendolife.com/#article-210872"
  ],
  "titles": [
-  "Классика от Level-5",
   "Стрим под прицелом нейросетей",
   "Ностальгия с привкусом Uncharted",
   "Случайный герой Final Fantasy 14 увековечен",
@@ -3021,7 +3020,8 @@
   "Эпичный возврат от FTC",
   "Интрига вокруг судеб героев MCU",
   "Оружие массового заражения в Path of Exile 2",
-  "Садизм в стиле The Sims возвращается в Albion"
+  "Садизм в стиле The Sims возвращается в Albion",
+  "Теплое поздравление от Nintendo"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/YSjyPZL7dv2CCF7otEJNSQ-2328-80.jpg",
    "link": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
    "ts": "2026-12-25T08:15:45.346209+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Теплое поздравление от Nintendo</b>\n\nКоманда Nintendo Life поздравила всех преданных фанатов с рождественскими праздниками. Редакция поблагодарила читателей за то, что они остаются частью игрового сообщества на протяжении всего года.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/e4ec4885f4ecc/1280x720.jpg",
+   "link": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+   "ts": "2026-12-25T09:45:42.966842+00:00",
    "tries": 0
   }
  ],
