@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087959",
-  "https://www.gematsu.com/?p=1087955",
-  "https://www.gematsu.com/?p=1087951",
-  "https://www.pushsquare.com/#article-208915",
-  "https://www.pushsquare.com/#article-208885",
-  "https://www.pushsquare.com/#article-208914",
-  "https://www.pushsquare.com/#article-208912",
   "https://www.nintendolife.com/#article-208918",
   "https://www.nintendolife.com/#article-208917",
   "https://www.nintendolife.com/#article-208916",
@@ -2999,10 +2992,16 @@
   "M79NBL7s79dRWmu2kGsC6n",
   "https://www.gematsu.com/?p=1094622",
   "https://www.nintendolife.com/#article-210760",
-  "PTYmT5FspR4rYB6P8ejPQd"
+  "PTYmT5FspR4rYB6P8ejPQd",
+  "924326db-7486-4809-bd13-d480ad656c64",
+  "23f865af-1665-41b9-bc8c-b4b8220bcf3b",
+  "2c2cdc84-be8b-4e0d-a5cf-ee00e6c23c53",
+  "6cc9aa9a-5d7b-47cf-beb6-702c6e8d4f7e",
+  "GnDe7SgX4N2aBsEDhaxCTW",
+  "xyiJLDEEHxqbXwNQUVhqaN",
+  "jzbcxaFqXJpE3KkZrujh6D"
  ],
  "titles": [
-  "Возвращение легендарной драмы",
   "Невероятное исчезновение",
   "Кузница космоса возвращается на консоли",
   "Nintendo укрепляет кузницу кадров",
@@ -3021,7 +3020,8 @@
   "Магия возвращается на экраны",
   "Праздничная тошнота от Team Clout",
   "Ностальгия по старым ламповым играм",
-  "Отказ от бесконечного фарма"
+  "Отказ от бесконечного фарма",
+  "Кому вообще нужны эти цифры?"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/CWy3wfjmUUcTRxCBqj3Ky8-2560-80.jpg",
    "link": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
    "ts": "2026-12-25T17:15:56.081257+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Кому вообще нужны эти цифры?</b>\n\nТехнология DLSS прошла путь от объекта яростных споров до рядовой настройки графики, о которой геймеры вспоминают всё реже. Похоже, бесконечная гонка апскейлеров постепенно теряет былой вау-эффект для аудитории.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/B3ULyP68EiAPD55fRNR8S7-2560-80.jpg",
+   "link": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+   "ts": "2026-12-25T18:45:45.800262+00:00",
    "tries": 0
   }
  ],
