@@ -1,11 +1,5 @@
 {
  "ids": [
-  "xNihhsA3HT8XKLpjJjUwHK",
-  "4uiehdM49vk5J3QyTySc3",
-  "zRXghKCrspU2EiSTncPRkj",
-  "Tr95upeTxeukyABVPBwePf",
-  "https://www.rockpapershotgun.com/sick-bmx-flips-colourful-characters-a-whole-lot-of-mail-and-a-charming-raccoon-dog-await-you-in-tanuki-pons-summer-which-you-can-pick-up-now",
-  "https://www.rockpapershotgun.com/sony-have-cancelled-fairgame-once-again-reminding-us-that-chasing-live-service-big-bucks-basically-never-works",
   "https://www.gematsu.com/?p=1087959",
   "https://www.gematsu.com/?p=1087955",
   "https://www.gematsu.com/?p=1087951",
@@ -2999,10 +2993,15 @@
   "https://www.pushsquare.com/#article-211019",
   "194745a3-142a-421c-882c-b8b81eb49248",
   "https://www.nintendolife.com/#article-211014",
-  "L2CymnFN9Ye8NQM75EMAJP"
+  "L2CymnFN9Ye8NQM75EMAJP",
+  "7038667e-89ce-4975-954b-fe978475ea85",
+  "b071aa90-1cc5-4436-9acf-9084bdebb192",
+  "M79NBL7s79dRWmu2kGsC6n",
+  "https://www.gematsu.com/?p=1094622",
+  "https://www.nintendolife.com/#article-210760",
+  "PTYmT5FspR4rYB6P8ejPQd"
  ],
  "titles": [
-  "Опасные моды для Brotato",
   "Возвращение легендарной драмы",
   "Невероятное исчезновение",
   "Кузница космоса возвращается на консоли",
@@ -3021,7 +3020,8 @@
   "Праздничный выпуск писем",
   "Магия возвращается на экраны",
   "Праздничная тошнота от Team Clout",
-  "Ностальгия по старым ламповым играм"
+  "Ностальгия по старым ламповым играм",
+  "Отказ от бесконечного фарма"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/mX77PBprmyUcN9KnXyHeUo-1920-80.jpg",
    "link": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
    "ts": "2026-12-25T15:45:45.562221+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Отказ от бесконечного фарма</b>\n\nКооперативная игра Big Walk сознательно обошлась без высокой реиграбельности, и в этом ее главный плюс. Авторы решили не превращать проект в бесконечную жвачку ради метрик, сохранив штучный эмоциональный опыт.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/CWy3wfjmUUcTRxCBqj3Ky8-2560-80.jpg",
+   "link": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+   "ts": "2026-12-25T17:15:56.081257+00:00",
    "tries": 0
   }
  ],
