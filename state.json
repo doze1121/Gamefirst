@@ -1,6 +1,5 @@
 {
  "ids": [
-  "PtcMFyjdKFz3yKaJgijFj8",
   "https://www.eurogamer.net/ps-plus-games-november-2026-pc-app",
   "https://www.eurogamer.net/gta-6-most-preordered-game-playstation-store-history",
   "https://www.rockpapershotgun.com/bandai-namco-is-liquidating-unknown-9-awakening-studio-reflector-entertainment-following-multiple-previous-layoffs-since-the-games-launch",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210992",
   "https://www.nintendolife.com/#article-210991",
   "https://www.nintendolife.com/#article-210990",
-  "79c39d3d-db33-4086-9762-744c3e2b5309"
+  "79c39d3d-db33-4086-9762-744c3e2b5309",
+  "PFubDjoWmuQRk2D2rufn5a"
  ],
  "titles": [
-  "Призрачный Game Pass для KOTOR",
   "Небо зобет в Ace Combat 8",
   "Классика от Level-5",
   "Стрим под прицелом нейросетей",
@@ -3021,7 +3020,8 @@
   "Искры старого гения Bungie",
   "Новый эталон жанра",
   "Эпичный возврат от FTC",
-  "Интрига вокруг судеб героев MCU"
+  "Интрига вокруг судеб героев MCU",
+  "Оружие массового заражения в Path of Exile 2"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
    "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
    "ts": "2026-12-25T05:15:43.071283+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Оружие массового заражения в Path of Exile 2</b>\n\nУже в эту субботу фарак Каруи в Path of Exile 2 обещает применить против врагов крайне опасное «оружие массовой коррупции». Разработчики намекают на масштабные разрушения, но игрокам еще только предстоит узнать, к каким последствиям приведет этот безумный эксперимент.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/qprKfUiH7Z4kCRzH9MV8tT-1104-80.jpg",
+   "link": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+   "ts": "2026-12-25T06:45:46.179604+00:00",
    "tries": 0
   }
  ],
