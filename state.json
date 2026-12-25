@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208905",
-  "https://www.nintendolife.com/#article-208765",
-  "oFpGDTtcvF3GS9BVjgQtDH",
-  "2uNGtwH22hmAdSusxL9eXZ",
-  "Bmi8vVbjaED35iAmPhgj2j",
-  "https://www.rockpapershotgun.com/nvidia-shareholders-have-filed-a-lawsuit-against-the-tech-company-over-claims-that-they-were-misled-regarding-ceo-jensen-huangs-affair",
   "https://www.rockpapershotgun.com/company-of-heroes-3-developer-admits-it-was-a-lot-to-make-the-30-overhaul-patch-alongside-regular-updates-singleplayer-dlc-and-a-whole-spinoff-game",
   "https://www.gematsu.com/?p=1087692",
   "https://www.gematsu.com/?p=1087943",
@@ -2999,10 +2993,15 @@
   "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
   "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
   "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-  "https://www.nintendolife.com/#article-210488"
+  "https://www.nintendolife.com/#article-210488",
+  "38d2e6bb-afde-42e4-90df-7c82c777d3fd",
+  "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+  "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
+  "vr9e3uWKk8DnRM9WSMTqrE",
+  "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+  "b8e66062-9127-4b49-8d9d-6e3ae80e21ea"
  ],
  "titles": [
-  "Ностальгия с привкусом Uncharted",
   "Случайный герой Final Fantasy 14 увековечен",
   "Щедрый подарок от Team Cherry",
   "Опасные моды для Brotato",
@@ -3021,7 +3020,8 @@
   "Оружие массового заражения в Path of Exile 2",
   "Садизм в стиле The Sims возвращается в Albion",
   "Теплое поздравление от Nintendo",
-  "Праздничный выпуск писем"
+  "Праздничный выпуск писем",
+  "Магия возвращается на экраны"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/51971274f0395/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
    "ts": "2026-12-25T11:15:39.897440+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Магия возвращается на экраны</b>\n\nHBO запустила долгожданное шоу по Harry Potter, объединившее бережное отношение к книгам с совершенно новыми сюжетными сценами. Первые два эпизода уже доступны на HBO Max для всех поклонников вселенной.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/12/18/harrypotter-blogroll-02-1797614490201.jpg",
+   "link": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
+   "ts": "2026-12-25T12:46:02.027634+00:00",
    "tries": 0
   }
  ],
