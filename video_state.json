@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-11-28 12:04",
   "2026-11-28 19:00",
   "2026-11-29 12:00",
   "2026-11-29 19:00",
@@ -59,7 +58,8 @@
   "вручную 2026-12-23 19:32",
   "2026-12-24 12:00",
   "2026-12-24 19:00",
-  "2026-12-25 12:00"
+  "2026-12-25 12:00",
+  "2026-12-25 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -194,15 +194,10 @@
   "https://www.pushsquare.com/#article-210962",
   "https://www.pushsquare.com/#article-210985",
   "https://www.nintendolife.com/#article-211000",
-  "BwdqUfnQwt8voV4L8SLv3h"
+  "BwdqUfnQwt8voV4L8SLv3h",
+  "7940e599-7f1f-4a1f-bb64-830f554cd221"
  ],
  "topics": [
-  {
-   "ts": "2026-12-07T09:01:33.710630+00:00",
-   "game": "The Elder Scrolls VI",
-   "title": "TES 6: Bethesda исполнила мечту фаната",
-   "src": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch"
-  },
   {
    "ts": "2026-12-07T16:02:47.890187+00:00",
    "game": "Persona",
@@ -436,6 +431,12 @@
    "game": "Path of Exile 2",
    "title": "Path of Exile 2 — шедевр?",
    "src": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived"
+  },
+  {
+   "ts": "2026-12-25T16:01:35.413987+00:00",
+   "game": "",
+   "title": "Дядя Вернон сам падал с лестницы в сериале по Гарри Поттеру!",
+   "src": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon"
   }
  ]
 }
