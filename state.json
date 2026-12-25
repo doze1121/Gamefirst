@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/ps-plus-games-november-2026-pc-app",
-  "https://www.eurogamer.net/gta-6-most-preordered-game-playstation-store-history",
-  "https://www.rockpapershotgun.com/bandai-namco-is-liquidating-unknown-9-awakening-studio-reflector-entertainment-following-multiple-previous-layoffs-since-the-games-launch",
   "https://www.rockpapershotgun.com/in-a-reveal-that-might-worry-eventual-pc-players-glancing-at-their-gpus-gta-6-will-target-30fps-on-all-consoles",
   "https://www.gematsu.com/?p=1087915",
   "https://www.gematsu.com/?p=1087728",
@@ -2999,10 +2996,12 @@
   "https://www.nintendolife.com/#article-210991",
   "https://www.nintendolife.com/#article-210990",
   "79c39d3d-db33-4086-9762-744c3e2b5309",
-  "PFubDjoWmuQRk2D2rufn5a"
+  "PFubDjoWmuQRk2D2rufn5a",
+  "https://www.gematsu.com/?p=1094590",
+  "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+  "maFTi53na3C2aLdgUAXiLh"
  ],
  "titles": [
-  "Небо зобет в Ace Combat 8",
   "Классика от Level-5",
   "Стрим под прицелом нейросетей",
   "Ностальгия с привкусом Uncharted",
@@ -3021,7 +3020,8 @@
   "Новый эталон жанра",
   "Эпичный возврат от FTC",
   "Интрига вокруг судеб героев MCU",
-  "Оружие массового заражения в Path of Exile 2"
+  "Оружие массового заражения в Path of Exile 2",
+  "Садизм в стиле The Sims возвращается в Albion"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/qprKfUiH7Z4kCRzH9MV8tT-1104-80.jpg",
    "link": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
    "ts": "2026-12-25T06:45:46.179604+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Садизм в стиле The Sims возвращается в Albion</b>\n\nРазработчики новой Fable признались, что одобряют игроков, которые любят рушить чужие жизни и сеять хаос просто ради фана. По их словам, это безумно смешно — прямо как убрать лесенку из бассейна в The Sims, чтобы посмотреть на панику виртуальных человечков.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/YSjyPZL7dv2CCF7otEJNSQ-2328-80.jpg",
+   "link": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+   "ts": "2026-12-25T08:15:45.346209+00:00",
    "tries": 0
   }
  ],
