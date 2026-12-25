@@ -1,22 +1,5 @@
 {
  "ids": [
-  "2dXp3aq8jSLmemFvY5eaDd",
-  "HHt42KBGtmEBrhbYypEk46",
-  "https://www.eurogamer.net/gta-6-30-fps-platforms-absolute-limit",
-  "https://www.eurogamer.net/digital-fairness-act-eu-europe-loot-boxes-regulation",
-  "https://www.eurogamer.net/gta-6-xbox-cloud-streaming-pc-xbox-one",
-  "https://www.rockpapershotgun.com/a-fight-for-all-workers-sag-aftra-throw-weight-behind-emerging-rockstar-union-ahead-of-its-gta-6-release-week-vote",
-  "https://www.gematsu.com/?p=1087862",
-  "https://www.gematsu.com/?p=1087832",
-  "https://www.pushsquare.com/#article-208887",
-  "https://www.nintendolife.com/#article-208709",
-  "https://www.eurogamer.net/hunger-extraction-napoleonic-era-early-access-date",
-  "wZH3tyF3FYTRqqmGnSmmWH",
-  "D7CioVTQuiCcuS7DGXdUdU",
-  "Te2ytTHXYcbkQzjMAGunDK",
-  "tiWhcMhEnEFf7xiFxxLqz6",
-  "YuUPDatKwPkbxgJYJKDCUj",
-  "FGgBxhn6VPqw8xiiTmU5xA",
   "PtcMFyjdKFz3yKaJgijFj8",
   "https://www.eurogamer.net/ps-plus-games-november-2026-pc-app",
   "https://www.eurogamer.net/gta-6-most-preordered-game-playstation-store-history",
@@ -2999,10 +2982,26 @@
   "8efbe4e6-cefe-4a10-b354-4af4e539fde1",
   "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
   "https://www.pushsquare.com/#article-210693",
-  "ZndzgQvRWXchEs5veq2bgc"
+  "ZndzgQvRWXchEs5veq2bgc",
+  "510800af-1747-469f-9dbb-605238fc25f2",
+  "8476eab3-3e08-4c9c-ad0c-ede45d02eb26",
+  "d3ed1bf1-f27c-4b7b-a13f-fd4c215716d3",
+  "5590b482-e4d9-46ba-9ce0-43545075942f",
+  "75e3a991-f419-44a6-bf77-2338c12b87fd",
+  "5kpBtVxT2VgwxLwwB3WxsE",
+  "XDyXx7GqDsaasJqAPXc8Ed",
+  "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+  "https://www.gematsu.com/?p=1094471",
+  "https://www.gematsu.com/?p=1094494",
+  "https://www.pushsquare.com/#article-210985",
+  "https://www.pushsquare.com/#article-210983",
+  "https://www.nintendolife.com/#article-195707",
+  "https://www.nintendolife.com/#article-210992",
+  "https://www.nintendolife.com/#article-210991",
+  "https://www.nintendolife.com/#article-210990",
+  "79c39d3d-db33-4086-9762-744c3e2b5309"
  ],
  "titles": [
-  "Бесконечная песнь Silksong",
   "Призрачный Game Pass для KOTOR",
   "Небо зобет в Ace Combat 8",
   "Классика от Level-5",
@@ -3021,7 +3020,8 @@
   "Музыка неба в прямом эфире",
   "Искры старого гения Bungie",
   "Новый эталон жанра",
-  "Эпичный возврат от FTC"
+  "Эпичный возврат от FTC",
+  "Интрига вокруг судеб героев MCU"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/wovx5y8i2dkyKRYRYwnggZ-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
    "ts": "2026-12-24T20:15:41.376870+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Интрига вокруг судеб героев MCU</b>\n\nРежиссеры братья Руссо подогрели слухи в сети после того, как финал фильма Avengers: Doomsday оставил судьбы культовых персонажей киновселенной Marvel в подвешенном состоянии. Авторы намеренно не стали раскрывать все карты, заставив фанатов гадать, кто из любимцев вернется на экраны.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
+   "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
+   "ts": "2026-12-25T05:15:43.071283+00:00",
    "tries": 0
   }
  ],
