@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-28 12:00",
   "вручную 2026-11-28 12:04",
   "2026-11-28 19:00",
   "2026-11-29 12:00",
@@ -59,7 +58,8 @@
   "2026-12-23 19:00",
   "вручную 2026-12-23 19:32",
   "2026-12-24 12:00",
-  "2026-12-24 19:00"
+  "2026-12-24 19:00",
+  "2026-12-25 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -193,15 +193,10 @@
   "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
   "https://www.pushsquare.com/#article-210962",
   "https://www.pushsquare.com/#article-210985",
-  "https://www.nintendolife.com/#article-211000"
+  "https://www.nintendolife.com/#article-211000",
+  "BwdqUfnQwt8voV4L8SLv3h"
  ],
  "topics": [
-  {
-   "ts": "2026-12-06T16:01:16.881442+00:00",
-   "game": "Mortal Kombat",
-   "title": "Mortal Kombat без ребута!",
-   "src": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors"
-  },
   {
    "ts": "2026-12-07T09:01:33.710630+00:00",
    "game": "The Elder Scrolls VI",
@@ -435,6 +430,12 @@
    "game": "Call of Duty: Modern Warfare IV",
    "title": "Call of Duty падает?",
    "src": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition"
+  },
+  {
+   "ts": "2026-12-25T09:01:24.243520+00:00",
+   "game": "Path of Exile 2",
+   "title": "Path of Exile 2 — шедевр?",
+   "src": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived"
   }
  ]
 }
