@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087915",
-  "https://www.gematsu.com/?p=1087728",
-  "https://www.pushsquare.com/#article-208896",
-  "https://www.pushsquare.com/#article-208907",
-  "https://www.pushsquare.com/#article-208886",
   "https://www.nintendolife.com/#article-208905",
   "https://www.nintendolife.com/#article-208765",
   "oFpGDTtcvF3GS9BVjgQtDH",
@@ -2999,10 +2994,14 @@
   "https://www.gematsu.com/?p=1094590",
   "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
   "maFTi53na3C2aLdgUAXiLh",
-  "https://www.nintendolife.com/#article-210872"
+  "https://www.nintendolife.com/#article-210872",
+  "s2L3u9KthrWdUHt4KKLMgD",
+  "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+  "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+  "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+  "https://www.nintendolife.com/#article-210488"
  ],
  "titles": [
-  "Стрим под прицелом нейросетей",
   "Ностальгия с привкусом Uncharted",
   "Случайный герой Final Fantasy 14 увековечен",
   "Щедрый подарок от Team Cherry",
@@ -3021,7 +3020,8 @@
   "Интрига вокруг судеб героев MCU",
   "Оружие массового заражения в Path of Exile 2",
   "Садизм в стиле The Sims возвращается в Albion",
-  "Теплое поздравление от Nintendo"
+  "Теплое поздравление от Nintendo",
+  "Праздничный выпуск писем"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/e4ec4885f4ecc/1280x720.jpg",
    "link": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
    "ts": "2026-12-25T09:45:42.966842+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Праздничный выпуск писем</b>\n\nКоманда Nintendo Life поздравила игроков с рождественскими праздниками, собрав в новом декабрьском выпуске самые интересные письма от читателей. В традиционной праздничной рубрике фанаты поделились своими игровыми итогами года и воспоминаниями о любимых проектах.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/51971274f0395/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+   "ts": "2026-12-25T11:15:39.897440+00:00",
    "tries": 0
   }
  ],
