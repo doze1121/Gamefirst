@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208918",
-  "https://www.nintendolife.com/#article-208917",
-  "https://www.nintendolife.com/#article-208916",
   "https://www.nintendolife.com/#article-208856",
   "https://news.xbox.com/en-us/?p=228093",
   "https://www.nintendolife.com/#article-208992",
@@ -2999,10 +2996,12 @@
   "6cc9aa9a-5d7b-47cf-beb6-702c6e8d4f7e",
   "GnDe7SgX4N2aBsEDhaxCTW",
   "xyiJLDEEHxqbXwNQUVhqaN",
-  "jzbcxaFqXJpE3KkZrujh6D"
+  "jzbcxaFqXJpE3KkZrujh6D",
+  "eSVaHBCmx7XEACKG8mgjDX",
+  "https://www.pushsquare.com/#article-210651",
+  "9NRNoZXmcwAfhbmGA2d8Z5"
  ],
  "titles": [
-  "Невероятное исчезновение",
   "Кузница космоса возвращается на консоли",
   "Nintendo укрепляет кузницу кадров",
   "Конец эпохи доминирования Call of Duty",
@@ -3021,7 +3020,8 @@
   "Праздничная тошнота от Team Clout",
   "Ностальгия по старым ламповым играм",
   "Отказ от бесконечного фарма",
-  "Кому вообще нужны эти цифры?"
+  "Кому вообще нужны эти цифры?",
+  "Лучшая надежда жанра"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
    "ts": "2026-12-25T18:45:45.800262+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Лучшая надежда жанра</b>\n\nИнди-симулятор жизни Paralives неожиданно вернул веру в жанр, который давно топчется на месте. Критики в восторге от невероятного уюта, теплоты и душевности этой игры, способной составить серьезную конкуренцию The Sims.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/MQA4eqc5GqrxhkqxKbWsca-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+   "ts": "2026-12-25T20:15:47.065803+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-25T20:01:02.435165+00:00",
  "published": [
-  {
-   "ts": "2026-12-17T20:01:03.161273+00:00",
-   "title": "Полмиллиона за полтора месяца",
-   "body": "Главный сюрприз этой осени, ретро-шутер Queen's Domain в духе King's Field от студии Freshly Baked, продолжает ставить рекорды. Разработчики сообщили, что тираж игры уже перешагнул отметку в 500 тысяч проданных копий."
-  },
   {
    "ts": "2026-12-18T05:01:03.592203+00:00",
    "title": "Консольщикам демо, а ПК — релиз",
