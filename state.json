@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/zelda-ocarina-of-time-switch-2-sales-nintendo",
-  "https://www.rockpapershotgun.com/as-the-elder-scrolls-5-turns-15-massive-mod-beyond-skyrim-bruma-gets-a-20-update-delivering-a-new-quest-extra-dungeons-and-an-expanded-worldspace",
-  "https://www.rockpapershotgun.com/casualties-unknown-is-a-total-pain-simulator-that-makes-other-survival-games-seem-like-massive-cowards",
   "https://www.gematsu.com/?p=1087946",
   "https://www.gematsu.com/?p=1087985",
   "https://www.pushsquare.com/#article-208922",
@@ -2999,10 +2996,12 @@
   "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
   "hp3fxY4x6G3naotqJgmodF",
   "https://www.pushsquare.com/#article-210410",
-  "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026"
+  "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
+  "https://www.pushsquare.com/#article-210704",
+  "oKXSB6oTATsjyxkjoYZY5G",
+  "junXe44YHpgaS8d3WSnMSg"
  ],
  "titles": [
-  "Музыка неба в прямом эфире",
   "Искры старого гения Bungie",
   "Новый эталон жанра",
   "Эпичный возврат от FTC",
@@ -3021,7 +3020,8 @@
   "Планы японских мэтров",
   "Праздники позади, время для гейминга",
   "Укрощение домашнего сервера",
-  "Билет в детство от Nintendo"
+  "Билет в детство от Nintendo",
+  "Новый король портатива"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
    "ts": "2026-12-26T11:15:40.855069+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Новый король портатива</b>\n\nAcer Predator Atlas 8 официально признан лучшей портативной консолью 2026 года по версии PC Gamer. Главным секретом успеха стали новые чипы от Intel, которые вывели мобильный гейминг на совершенно иной уровень производительности.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/C4BqWzfaTnVArUSgDPbwD3-1920-80.png",
+   "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+   "ts": "2026-12-26T12:45:43.127931+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-26T12:30:59.687321+00:00",
  "published": [
-  {
-   "ts": "2026-12-18T12:31:10.590953+00:00",
-   "title": "Официальные моды для Dave the Diver",
-   "body": "Разработчики Dave the Diver объявили, что в 2027 году в игре появится официальная поддержка модов, созданная совместно с CurseForge. Правда, не обошлось без потерь: уже в этом месяце из продажи пропадут кроссоверные DLC "
-  },
   {
    "ts": "2026-12-18T13:57:54.026374+00:00",
    "title": "Вторая попытка для культового экшена",
