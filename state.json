@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1088123",
   "https://www.gematsu.com/?p=1087947",
   "https://www.gematsu.com/?p=1087979",
   "https://www.gematsu.com/?p=1088127",
@@ -2999,10 +2998,10 @@
   "aefd9213-8414-4182-b124-0c490797482c",
   "FUpvZbA8at32eSgs7viH2U",
   "https://news.xbox.com/en-us/?p=229680",
-  "https://www.gematsu.com/?p=1094632"
+  "https://www.gematsu.com/?p=1094632",
+  "https://www.gematsu.com/?p=1094313"
  ],
  "titles": [
-  "Nintendo укрепляет кузницу кадров",
   "Конец эпохи доминирования Call of Duty",
   "Секрет триумфа Capcom",
   "Иллюзия идеальной экосистемы Valve",
@@ -3021,7 +3020,8 @@
   "Отказ от бесконечного фарма",
   "Кому вообще нужны эти цифры?",
   "Лучшая надежда жанра",
-  "Новая высота файтинга"
+  "Новая высота файтинга",
+  "Планы японских мэтров"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Type-Lumina-Sales_12-25-26.jpg",
    "link": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
    "ts": "2026-12-26T05:15:42.644775+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Планы японских мэтров</b>\n\nFamitsu выпустила свежий сборник новогодних интервью с ведущими разработчиками Японии, где они поделились своими амбициями и видением индустрии на 2027 год. Создатели культовых франшиз приоткрыли завесу тайны над будущими проектами и тем, куда движется японский геймдев.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Creator-Interviews-2027_12-25-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+   "ts": "2026-12-26T06:45:42.331822+00:00",
    "tries": 0
   }
  ],
