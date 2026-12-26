@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-29 12:00",
   "2026-11-29 19:00",
   "2026-11-30 12:00",
   "2026-11-30 19:00",
@@ -59,7 +58,8 @@
   "2026-12-24 19:00",
   "2026-12-25 12:00",
   "2026-12-25 19:00",
-  "2026-12-26 12:00"
+  "2026-12-26 12:00",
+  "2026-12-26 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -196,15 +196,10 @@
   "https://www.nintendolife.com/#article-211000",
   "BwdqUfnQwt8voV4L8SLv3h",
   "7940e599-7f1f-4a1f-bb64-830f554cd221",
-  "https://www.gematsu.com/?p=1094632"
+  "https://www.gematsu.com/?p=1094632",
+  "https://www.nintendolife.com/#article-210959"
  ],
  "topics": [
-  {
-   "ts": "2026-12-08T09:02:03.244525+00:00",
-   "game": "Back 4 Blood 2",
-   "title": "Back 4 Blood 2 готовится к выходу?",
-   "src": "Back 4 Blood 2 Closed Beta Test appears on SteamDB"
-  },
   {
    "ts": "2026-12-08T16:01:25.336710+00:00",
    "game": "Helldivers 2",
@@ -438,6 +433,12 @@
    "game": "Melty Blood: Type Lumina",
    "title": "Melty Blood 800k!",
    "src": "Melty Blood: Type Lumina shipments and digital sales top 800,000"
+  },
+  {
+   "ts": "2026-12-26T16:01:51.157894+00:00",
+   "game": "The Legend of Zelda",
+   "title": "Первый трейлер фильма по Zelda!",
+   "src": "Talking Point: What Are You Playing This Weekend? (26th December)"
   }
  ]
 }
