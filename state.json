@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/grand-theft-auto-gta-non-american-setting-rockstar",
   "V654c8DGQEP2qofkZxoW73",
   "https://www.eurogamer.net/playstation-5-100-million-sales-november-2026",
   "https://www.rockpapershotgun.com/lootboxes-pay-to-win-virtual-currencies-and-other-blights-unto-gaming-face-heavy-regulation-as-the-eu-tables-new-digital-fairness-act",
@@ -2999,10 +2998,10 @@
   "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
   "https://www.nintendolife.com/#article-210297",
   "BssUQFDhJW9FAKAYheT223",
-  "SGrZtqFhwWFBw96MszS92F"
+  "SGrZtqFhwWFBw96MszS92F",
+  "TFipsEJb4DnPsY26RZCGdh"
  ],
  "titles": [
-  "Интрига вокруг судеб героев MCU",
   "Оружие массового заражения в Path of Exile 2",
   "Садизм в стиле The Sims возвращается в Albion",
   "Теплое поздравление от Nintendo",
@@ -3021,7 +3020,8 @@
   "Новый король портатива",
   "Вопреки хейту интернета",
   "Когда защита от пиратства была с юмором",
-  "Убийца старых геймпадов"
+  "Убийца старых геймпадов",
+  "Гнев Spike Chunsoft"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
    "ts": "2026-12-26T17:15:48.159551+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Гнев Spike Chunsoft</b>\n\nКомпания Spike Chunsoft пригрозила жесткими ме\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
+   "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+   "ts": "2026-12-26T18:46:01.908868+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-26T18:30:57.579689+00:00",
  "published": [
-  {
-   "ts": "2026-12-18T18:31:16.624618+00:00",
-   "title": "Глава RGG Studio ошеломил фанатов странным заявлением",
-   "body": "Руководитель студии Масаёси Йокояма выдал базу, от которой уши вянут. Он заявил, что спокойно переживет уход всех женщин-фанаток из серии Like A Dragon, лишь бы парней в фандоме оставалось достаточно для продаж."
-  },
   {
    "ts": "2026-12-18T20:01:05.490118+00:00",
    "title": "Новая жизнь для First Light",
