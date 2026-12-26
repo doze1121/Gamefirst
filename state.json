@@ -1,10 +1,5 @@
 {
  "ids": [
-  "B2iyZPLJx5cjvN4dCFh4rf",
-  "fPpMtg67AM4QJRPHKTZ6s3",
-  "https://www.eurogamer.net/world-of-warcraft-forever-secret-dawn-walker-sword",
-  "https://www.eurogamer.net/monster-hunter-wilds-ascendance-beta-steam-backend",
-  "https://www.nintendolife.com/#article-208939",
   "https://www.eurogamer.net/grand-theft-auto-gta-non-american-setting-rockstar",
   "V654c8DGQEP2qofkZxoW73",
   "https://www.eurogamer.net/playstation-5-100-million-sales-november-2026",
@@ -2999,10 +2994,14 @@
   "https://www.nintendolife.com/#article-209288",
   "isaM8x6uEAHhtzLEaFF63",
   "7940e599-7f1f-4a1f-bb64-830f554cd221",
-  "EEgmkvg5M2CaTMsoxC7pqY"
+  "EEgmkvg5M2CaTMsoxC7pqY",
+  "DdWALrGkQisfvxrMjAKbLR",
+  "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+  "https://www.nintendolife.com/#article-210297",
+  "BssUQFDhJW9FAKAYheT223",
+  "SGrZtqFhwWFBw96MszS92F"
  ],
  "titles": [
-  "Эпичный возврат от FTC",
   "Интрига вокруг судеб героев MCU",
   "Оружие массового заражения в Path of Exile 2",
   "Садизм в стиле The Sims возвращается в Albion",
@@ -3021,7 +3020,8 @@
   "Билет в детство от Nintendo",
   "Новый король портатива",
   "Вопреки хейту интернета",
-  "Когда защита от пиратства была с юмором"
+  "Когда защита от пиратства была с юмором",
+  "Убийца старых геймпадов"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/6suomP9f4tNFapJgNMLM6R-1920-80.jpg",
    "link": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
    "ts": "2026-12-26T15:46:00.092175+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Убийца старых геймпадов</b>\n\nНовый Razer Wolverine V4 Pro настолько хорош, что авторы PC Gamer уже назвали его лучшим гаджетом года. Контроллер получил кучу возможностей для кастомизации и заметно превзошел прошлую версию.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg",
+   "link": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
+   "ts": "2026-12-26T17:15:48.159551+00:00",
    "tries": 0
   }
  ],
