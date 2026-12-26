@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208856",
-  "https://news.xbox.com/en-us/?p=228093",
-  "https://www.nintendolife.com/#article-208992",
-  "https://www.gematsu.com/?p=1087988",
-  "https://www.nintendolife.com/#article-208919",
   "https://www.gematsu.com/?p=1088123",
   "https://www.gematsu.com/?p=1087947",
   "https://www.gematsu.com/?p=1087979",
@@ -2999,10 +2994,14 @@
   "jzbcxaFqXJpE3KkZrujh6D",
   "eSVaHBCmx7XEACKG8mgjDX",
   "https://www.pushsquare.com/#article-210651",
-  "9NRNoZXmcwAfhbmGA2d8Z5"
+  "9NRNoZXmcwAfhbmGA2d8Z5",
+  "d6ae0209-9400-4360-ab00-5fb470e5c3a3",
+  "aefd9213-8414-4182-b124-0c490797482c",
+  "FUpvZbA8at32eSgs7viH2U",
+  "https://news.xbox.com/en-us/?p=229680",
+  "https://www.gematsu.com/?p=1094632"
  ],
  "titles": [
-  "Кузница космоса возвращается на консоли",
   "Nintendo укрепляет кузницу кадров",
   "Конец эпохи доминирования Call of Duty",
   "Секрет триумфа Capcom",
@@ -3021,7 +3020,8 @@
   "Ностальгия по старым ламповым играм",
   "Отказ от бесконечного фарма",
   "Кому вообще нужны эти цифры?",
-  "Лучшая надежда жанра"
+  "Лучшая надежда жанра",
+  "Новая высота файтинга"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/MQA4eqc5GqrxhkqxKbWsca-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
    "ts": "2026-12-25T20:15:47.065803+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Новая высота файтинга</b>\n\nФайтинг Melty Blood: Type Lumina продолжает уверенно завоевывать фанатов по всему миру. Общий тираж физических копий и цифровых продаж игры уже преодолел отметку в 800 тысяч единиц.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Type-Lumina-Sales_12-25-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+   "ts": "2026-12-26T05:15:42.644775+00:00",
    "tries": 0
   }
  ],
