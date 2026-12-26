@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1087947",
-  "https://www.gematsu.com/?p=1087979",
   "https://www.gematsu.com/?p=1088127",
   "https://www.eurogamer.net/fairgames-playstation-heist-shooter-live-service-cancelled-haven",
   "https://www.pushsquare.com/#article-208921",
@@ -2999,10 +2997,11 @@
   "FUpvZbA8at32eSgs7viH2U",
   "https://news.xbox.com/en-us/?p=229680",
   "https://www.gematsu.com/?p=1094632",
-  "https://www.gematsu.com/?p=1094313"
+  "https://www.gematsu.com/?p=1094313",
+  "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+  "https://www.pushsquare.com/#article-210749"
  ],
  "titles": [
-  "Конец эпохи доминирования Call of Duty",
   "Секрет триумфа Capcom",
   "Иллюзия идеальной экосистемы Valve",
   "Музыка неба в прямом эфире",
@@ -3021,7 +3020,8 @@
   "Кому вообще нужны эти цифры?",
   "Лучшая надежда жанра",
   "Новая высота файтинга",
-  "Планы японских мэтров"
+  "Планы японских мэтров",
+  "Праздники позади, время для гейминга"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
    "ts": "2026-12-26T06:45:42.331822+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Праздники позади, время для гейминга</b>\n\nЕлка разобрана, а значит, наконец-то можно засесть за прохождение игр. Авторы Push Square делятся своими планами на выходные и хвастаются праздничным лутом, среди которого застряли Control Resonant и 007 First Light. А во что на этих выходных планируете сыграть вы?\n\n#PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/15f8764f04dd6/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
+   "ts": "2026-12-26T08:15:42.175261+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-26T08:01:06.971888+00:00",
  "published": [
-  {
-   "ts": "2026-12-18T08:01:08.746602+00:00",
-   "title": "Сила личных связей Sony",
-   "body": "Глава Sony Хироки Тотоки напомнил, что за успехом PlayStation стоят не только технологии, но и человеческие истории. Корпорация до сих пор выстраивает особые доверительные отношения с издателями, привлекая к своим консол"
-  },
   {
    "ts": "2026-12-18T09:30:54.683704+00:00",
    "title": "Мозаичные мелодии Марио в кармане",
