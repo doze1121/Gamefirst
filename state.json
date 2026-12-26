@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/marvel-1943-rise-of-hydra-not-cancelled-skydance-says",
-  "LpPCwKJCLKnXT2YHxpk8tJ",
   "B2iyZPLJx5cjvN4dCFh4rf",
   "fPpMtg67AM4QJRPHKTZ6s3",
   "https://www.eurogamer.net/world-of-warcraft-forever-secret-dawn-walker-sword",
@@ -2999,10 +2997,11 @@
   "junXe44YHpgaS8d3WSnMSg",
   "029e566e-7096-47fb-a96f-c547a50a3ecb",
   "https://www.nintendolife.com/#article-209288",
-  "isaM8x6uEAHhtzLEaFF63"
+  "isaM8x6uEAHhtzLEaFF63",
+  "7940e599-7f1f-4a1f-bb64-830f554cd221",
+  "EEgmkvg5M2CaTMsoxC7pqY"
  ],
  "titles": [
-  "Новый эталон жанра",
   "Эпичный возврат от FTC",
   "Интрига вокруг судеб героев MCU",
   "Оружие массового заражения в Path of Exile 2",
@@ -3021,7 +3020,8 @@
   "Укрощение домашнего сервера",
   "Билет в детство от Nintendo",
   "Новый король портатива",
-  "Вопреки хейту интернета"
+  "Вопреки хейту интернета",
+  "Когда защита от пиратства была с юмором"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/XaX7DkdMjjXCtTcP8dKPjC-1920-80.jpg",
    "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
    "ts": "2026-12-26T14:15:41.514218+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Когда защита от пиратства была с юмором</b>\n\nРаньше разработчики боролись с пиратами не просто скучными ключами, а целыми мини-играми и забавными уловками прямо во время запуска. Такие методы не только раздражали взломщиков, но и дарили геймерам повод искренне улыбнуться.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/6suomP9f4tNFapJgNMLM6R-1920-80.jpg",
+   "link": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+   "ts": "2026-12-26T15:46:00.092175+00:00",
    "tries": 0
   }
  ],
