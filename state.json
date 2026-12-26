@@ -1,6 +1,5 @@
 {
  "ids": [
-  "V654c8DGQEP2qofkZxoW73",
   "https://www.eurogamer.net/playstation-5-100-million-sales-november-2026",
   "https://www.rockpapershotgun.com/lootboxes-pay-to-win-virtual-currencies-and-other-blights-unto-gaming-face-heavy-regulation-as-the-eu-tables-new-digital-fairness-act",
   "https://www.pushsquare.com/#article-208685",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-210297",
   "BssUQFDhJW9FAKAYheT223",
   "SGrZtqFhwWFBw96MszS92F",
-  "TFipsEJb4DnPsY26RZCGdh"
+  "TFipsEJb4DnPsY26RZCGdh",
+  "https://www.pushsquare.com/#article-210826"
  ],
  "titles": [
-  "Оружие массового заражения в Path of Exile 2",
   "Садизм в стиле The Sims возвращается в Albion",
   "Теплое поздравление от Nintendo",
   "Праздничный выпуск писем",
@@ -3021,7 +3020,8 @@
   "Вопреки хейту интернета",
   "Когда защита от пиратства была с юмором",
   "Убийца старых геймпадов",
-  "Гнев Spike Chunsoft"
+  "Гнев Spike Chunsoft",
+  "Зачем я это сделал"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
    "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
    "ts": "2026-12-26T18:46:01.908868+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Зачем я это сделал\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/e4ffb744547af/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+   "ts": "2026-12-26T20:15:43.380177+00:00",
    "tries": 0
   }
  ],
