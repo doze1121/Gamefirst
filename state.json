@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1088127",
-  "https://www.eurogamer.net/fairgames-playstation-heist-shooter-live-service-cancelled-haven",
-  "https://www.pushsquare.com/#article-208921",
   "https://www.nintendolife.com/#article-208924",
   "https://www.nintendolife.com/#article-208995",
   "https://www.eurogamer.net/zelda-ocarina-of-time-switch-2-sales-nintendo",
@@ -2999,10 +2996,12 @@
   "https://www.gematsu.com/?p=1094632",
   "https://www.gematsu.com/?p=1094313",
   "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-  "https://www.pushsquare.com/#article-210749"
+  "https://www.pushsquare.com/#article-210749",
+  "https://www.gematsu.com/?p=1094619",
+  "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
+  "hp3fxY4x6G3naotqJgmodF"
  ],
  "titles": [
-  "Секрет триумфа Capcom",
   "Иллюзия идеальной экосистемы Valve",
   "Музыка неба в прямом эфире",
   "Искры старого гения Bungie",
@@ -3021,7 +3020,8 @@
   "Лучшая надежда жанра",
   "Новая высота файтинга",
   "Планы японских мэтров",
-  "Праздники позади, время для гейминга"
+  "Праздники позади, время для гейминга",
+  "Укрощение домашнего сервера"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
    "ts": "2026-12-26T08:15:42.175261+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Укрощение домашнего сервера</b>\n\nРедактор PC Gamer поделился главным железом этого года — сетевым накопителем Ugreen NASync DXP4800 Pro. По его словам, это лучший способ внезапно увлечься настройкой Docker-контейнеров по вечерам и выходным.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/QA4epyuPktsc6amdAK7uEX-1920-80.png",
+   "link": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+   "ts": "2026-12-26T09:45:39.504912+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-26T09:30:53.447125+00:00",
  "published": [
-  {
-   "ts": "2026-12-18T09:30:54.683704+00:00",
-   "title": "Мозаичные мелодии Марио в кармане",
-   "body": "Приложение Nintendo Music пополнилось саундтреками классических головоломок Mario's Super Picross для SNES и Mario's Picross для Game Boy. Библиотеку сервиса освежили расслабляющие композиции Тосиюки Уэно образца 1995 го"
-  },
   {
    "ts": "2026-12-18T11:01:06.304318+00:00",
    "title": "Четыре в одном на новой консоли от Nintendo",
