@@ -1,7 +1,5 @@
 {
  "ids": [
-  "trkbWovwYMrpRWNERRV2WB",
-  "6nvE8icuQFZFwVZTq9S7KN",
   "o63ZsYR9huNJThfWiQLpiV",
   "https://www.rockpapershotgun.com/some-of-the-best-games-of-the-last-decade-came-from-teams-of-fifty-destroy-all-humans-remake-devs-black-forest-games-split-from-thq-nordic-to-launch-new-indie-studio-group",
   "https://www.pushsquare.com/#article-208958",
@@ -2999,10 +2997,11 @@
   "https://www.nintendolife.com/#article-211023",
   "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
   "https://www.nintendolife.com/#article-210959",
-  "https://www.pushsquare.com/#article-210697"
+  "https://www.pushsquare.com/#article-210697",
+  "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
+  "Mx9MYgXzbJBFaxjiLDkwvB"
  ],
  "titles": [
-  "Ностальгия по старым ламповым играм",
   "Отказ от бесконечного фарма",
   "Кому вообще нужны эти цифры?",
   "Лучшая надежда жанра",
@@ -3021,7 +3020,8 @@
   "Потенциал Switch 2 еще не раскрыт",
   "За кулисами Nintendo",
   "Синий бомбер метит на юбилей",
-  "Личный топ Роберта Рэмси"
+  "Личный топ Роберта Рэмси",
+  "Новый король клавиатур"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
    "ts": "2026-12-27T11:15:44.678471+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Новый король клавиатур</b>\n\nWooting в очередной раз доказала свое превосходство на рынке и забрала главную награду от PC Gamer. Модификация 60HE v2 признана лучшим игровым девайсом года для тех, кто ценит скорость и абсолютную точность в матчах.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/EJXxpSeJ4hKu6WX7rhxqeB-1920-80.png",
+   "link": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+   "ts": "2026-12-27T12:45:43.591778+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-27T12:30:59.623915+00:00",
  "published": [
-  {
-   "ts": "2026-12-19T12:45:41.750740+00:00",
-   "title": "Панда и Аои Тодо вступают в бой",
-   "body": "Список бойцов многопользовательской выживалки Jujutsu Kaisen Rumble: Survivaton пополнился двумя новыми персонажами. К битве присоединятся колоритный студент Тодо и грозная Панда из популярного аниме-хита."
-  },
   {
    "ts": "2026-12-19T14:15:44.464230+00:00",
    "title": "Кинобум от Microsoft",
