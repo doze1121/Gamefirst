@@ -1,14 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208973",
-  "https://www.pushsquare.com/#article-208925",
-  "https://www.pushsquare.com/#article-208965",
-  "https://www.pushsquare.com/#article-208827",
-  "https://www.nintendolife.com/#article-208964",
-  "https://news.xbox.com/en-us/?p=228101",
-  "https://www.gematsu.com/?p=1088191",
-  "https://www.eurogamer.net/eu-digital-fairness-act-what-is-it-video-games",
-  "https://www.rockpapershotgun.com/after-being-laid-off-by-microsoft-former-doom-devs-found-new-smash-tv-influenced-fps-studio-that-isnt-subject-to-investor-demands",
   "https://www.pushsquare.com/#article-209038",
   "https://www.eurogamer.net/dont-expect-elder-scrolls-6-sentinel-for-some-time-bethesda",
   "https://www.pushsquare.com/#article-208562",
@@ -2999,10 +2990,18 @@
   "https://www.pushsquare.com/#article-210984",
   "https://www.nintendolife.com/#article-201310",
   "HrvXouR5RJseEfgYSgTuFi",
-  "JENGwJ4azp7ZpYgCU8hZoK"
+  "JENGwJ4azp7ZpYgCU8hZoK",
+  "3278ffb8-62a6-4e3d-8d92-5fbd5182fb79",
+  "riXUCrmwz6SMwCzk6X7BGZ",
+  "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+  "https://www.gematsu.com/?p=1094640",
+  "https://www.pushsquare.com/#article-210582",
+  "https://www.nintendolife.com/#article-209923",
+  "5wXVp3MYx9ie4Un7WTzKEm",
+  "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
+  "https://www.gematsu.com/?p=1094645"
  ],
  "titles": [
-  "Кому вообще нужны эти цифры?",
   "Лучшая надежда жанра",
   "Новая высота файтинга",
   "Планы японских мэтров",
@@ -3021,7 +3020,8 @@
   "Синий бомбер метит на юбилей",
   "Личный топ Роберта Рэмси",
   "Новый король клавиатур",
-  "Не только рост цен"
+  "Не только рост цен",
+  "Мобильный прыжок в фэнтези"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
    "ts": "2026-12-27T14:15:54.703371+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Мобильный прыжок в фэнтези</b>\n\nYHKT ENTERTAINMENT открыла регистрацию на технологическую альфу сюжетного экшен-RPG Bringer для устройств на Android. Правда, оценить амбициозный проект игроки смогут еще нескоро — тестирование намечено только на январь 2027 года.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Bringer-Mobile-Tech-Alpha_12-27-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
+   "ts": "2026-12-27T17:15:44.203512+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-27T17:01:28.808467+00:00",
  "published": [
-  {
-   "ts": "2026-12-19T17:15:42.785223+00:00",
-   "title": "Первое большое приключение в океане",
-   "body": "Спустя четыре года после выхода из раннего доступа выживач Raft наконец-то получит первое полноценное дополнение. Разработчики из Redbeet Interactive зовут игроков покорять неизведанные глубины уже в начале следующего го"
-  },
   {
    "ts": "2026-12-19T18:45:44.001487+00:00",
    "title": "Работа над ошибками для Dragonwilds",
