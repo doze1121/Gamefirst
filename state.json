@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Гнев Spike Chunsoft</b>\n\nКомпания Spike Chunsoft пригрозила жесткими ме\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
-   "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-   "ts": "2026-12-26T18:46:01.908868+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Зачем я это сделал\n\n🎮 Первый игровой",
    "image": "https://images.pushsquare.com/e4ffb744547af/1280x720.jpg",
    "link": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-27T05:01:23.354081+00:00",
+ "last_post": "2026-12-27T06:30:54.687717+00:00",
  "published": [
   {
    "ts": "2026-12-19T06:45:52.371475+00:00",
@@ -3482,6 +3475,11 @@
    "ts": "2026-12-27T05:01:23.354081+00:00",
    "title": "Убийца старых геймпадов",
    "body": "Новый Razer Wolverine V4 Pro настолько хорош, что авторы PC Gamer уже назвали его лучшим гаджетом года. Контроллер получил кучу возможностей для кастомизации и заметно превзошел прошлую версию."
+  },
+  {
+   "ts": "2026-12-27T06:30:54.687717+00:00",
+   "title": "Гнев Spike Chunsoft",
+   "body": "Компания Spike Chunsoft пригрозила жесткими ме"
   }
  ],
  "last_digest": "2026-W51"
