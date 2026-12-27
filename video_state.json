@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-30 19:00",
   "2026-12-01 12:00",
   "2026-12-01 19:00",
   "2026-12-02 12:00",
@@ -59,7 +58,8 @@
   "2026-12-26 12:00",
   "2026-12-26 19:00",
   "вручную 2026-12-26 19:09",
-  "2026-12-27 12:00"
+  "2026-12-27 12:00",
+  "2026-12-27 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -199,15 +199,10 @@
   "https://www.gematsu.com/?p=1094632",
   "https://www.nintendolife.com/#article-210959",
   "https://www.pushsquare.com/#article-210582",
-  "https://www.nintendolife.com/#article-211022"
+  "https://www.nintendolife.com/#article-211022",
+  "https://www.pushsquare.com/#article-211032"
  ],
  "topics": [
-  {
-   "ts": "2026-12-09T16:04:30.647794+00:00",
-   "game": "Injustice 3",
-   "title": "Слили Injustice 3?",
-   "src": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up"
-  },
   {
    "ts": "2026-12-10T09:01:38.478912+00:00",
    "game": "",
@@ -441,6 +436,12 @@
    "game": "Fortnite",
    "title": "Властелин Колец в Fortnite!",
    "src": "The Lord Of The Rings Journeys Into Fortnite's Next Update"
+  },
+  {
+   "ts": "2026-12-27T16:01:19.014669+00:00",
+   "game": "Intergalactic: The Heretic Prophet",
+   "title": "Intergalactic от Naughty Dog осенью 2027!",
+   "src": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down"
   }
  ]
 }
