@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/destroy-all-humans-independent-thq-embracer",
-  "https://www.pushsquare.com/#article-208985",
-  "https://www.pushsquare.com/#article-208980",
-  "https://www.pushsquare.com/#article-208977",
-  "https://www.nintendolife.com/#article-208991",
   "https://www.nintendolife.com/#article-208989",
   "https://www.nintendolife.com/#article-209068",
   "https://www.nintendolife.com/#article-208994",
@@ -2999,10 +2994,14 @@
   "Q9rZNRs6PKzr6CnRspB6q",
   "W9xb6VXBLDVsn9BsAYafpK",
   "https://www.nintendolife.com/#article-199041",
-  "UeD9J2FHzsfK3Tdcr9CRcB"
+  "UeD9J2FHzsfK3Tdcr9CRcB",
+  "dzxUbcNQXvETYS9An2D6nc",
+  "https://www.nintendolife.com/#article-198349",
+  "https://www.pushsquare.com/#article-210644",
+  "9c1e0185-28fb-44aa-a4f3-3f487e930c4a",
+  "d26f073d-289d-403d-8c38-6747594e89ac"
  ],
  "titles": [
-  "Новая высота файтинга",
   "Планы японских мэтров",
   "Праздники позади, время для гейминга",
   "Укрощение домашнего сервера",
@@ -3021,7 +3020,8 @@
   "Новый король клавиатур",
   "Не только рост цен",
   "Мобильный прыжок в фэнтези",
-  "Гнев Doja Cat"
+  "Гнев Doja Cat",
+  "Праздничные планы Доктора Дума"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
    "ts": "2026-12-27T18:45:45.063344+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Праздничные планы Доктора Дума</b>\n\nРоберт Дауни-младший подкинул фанатам Marvel пищу для размышлений, опубликовав рождественский вишлист своего персонажа. В список потенциальных целей попали Майлз Моралес, Блейд и Танос, что намекает на масштабный каст грядущего блокбастера Avengers: Secret Wars.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
+   "link": "https://www.ign.com/articles/robert-downey-jr-posts-doctor-dooms-christmas-list-and-now-fans-think-they-know-avengers-secret-wars-cast",
+   "ts": "2026-12-27T20:15:44.799216+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-27T20:01:04.422286+00:00",
  "published": [
-  {
-   "ts": "2026-12-19T20:15:43.305138+00:00",
-   "title": "Временный пропуск в эпицентр перестрелок",
-   "body": "Activision открыла свободный доступ к Call of Duty: Modern Warfare 2019 до 21 декабря. Все желающие смогут опробовать не только мультиплеерные батареи, но и полноценный тактический режим DMZ абсолютно бесплатно."
-  },
   {
    "ts": "2026-12-20T05:01:07.889174+00:00",
    "title": "Предсказуемый триумф",
