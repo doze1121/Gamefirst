@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-209038",
-  "https://www.eurogamer.net/dont-expect-elder-scrolls-6-sentinel-for-some-time-bethesda",
-  "https://www.pushsquare.com/#article-208562",
-  "https://news.xbox.com/en-us/?p=228177",
   "https://www.eurogamer.net/destroy-all-humans-independent-thq-embracer",
   "https://www.pushsquare.com/#article-208985",
   "https://www.pushsquare.com/#article-208980",
@@ -2999,10 +2995,13 @@
   "https://www.nintendolife.com/#article-209923",
   "5wXVp3MYx9ie4Un7WTzKEm",
   "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
-  "https://www.gematsu.com/?p=1094645"
+  "https://www.gematsu.com/?p=1094645",
+  "Q9rZNRs6PKzr6CnRspB6q",
+  "W9xb6VXBLDVsn9BsAYafpK",
+  "https://www.nintendolife.com/#article-199041",
+  "UeD9J2FHzsfK3Tdcr9CRcB"
  ],
  "titles": [
-  "Лучшая надежда жанра",
   "Новая высота файтинга",
   "Планы японских мэтров",
   "Праздники позади, время для гейминга",
@@ -3021,7 +3020,8 @@
   "Личный топ Роберта Рэмси",
   "Новый король клавиатур",
   "Не только рост цен",
-  "Мобильный прыжок в фэнтези"
+  "Мобильный прыжок в фэнтези",
+  "Гнев Doja Cat"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
    "ts": "2026-12-27T17:15:44.203512+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Гнев Doja Cat</b>\n\nПевица и геймерша Doja Cat публично разнесла официальный сайт Square Enix, назвав его абсолютно ужасным. Звезда уже не впервые жалуется в соцсетях на технические проблемы, с которыми сталкивается во время игры.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/htMfhRxpTQ2dZPcMDCVZhU-2560-80.jpg",
+   "link": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+   "ts": "2026-12-27T18:45:45.063344+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-27T18:31:17.869542+00:00",
  "published": [
-  {
-   "ts": "2026-12-19T18:45:44.001487+00:00",
-   "title": "Работа над ошибками для Dragonwilds",
-   "body": "Студия Jagex готовит патч 1.1.1 для выживача RuneScape: Dragonwilds на Switch 2, который выйдет уже в следующем месяце. Разработчики признали, что релизная версия работала не лучшим образом, поэтому готовящееся обновлени"
-  },
   {
    "ts": "2026-12-19T20:15:43.305138+00:00",
    "title": "Временный пропуск в эпицентр перестрелок",
