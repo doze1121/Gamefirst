@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208935",
-  "https://www.nintendolife.com/#article-208930",
-  "https://www.gematsu.com/?p=1088151",
   "trkbWovwYMrpRWNERRV2WB",
   "6nvE8icuQFZFwVZTq9S7KN",
   "o63ZsYR9huNJThfWiQLpiV",
@@ -2999,10 +2996,12 @@
   "https://www.nintendolife.com/#article-211024",
   "https://www.nintendolife.com/#article-211027",
   "https://www.nintendolife.com/#article-211028",
-  "https://www.nintendolife.com/#article-211023"
+  "https://www.nintendolife.com/#article-211023",
+  "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
+  "https://www.nintendolife.com/#article-210959",
+  "https://www.pushsquare.com/#article-210697"
  ],
  "titles": [
-  "Праздничная тошнота от Team Clout",
   "Ностальгия по старым ламповым играм",
   "Отказ от бесконечного фарма",
   "Кому вообще нужны эти цифры?",
@@ -3021,7 +3020,8 @@
   "Странные маневры Paramount+",
   "Потенциал Switch 2 еще не раскрыт",
   "За кулисами Nintendo",
-  "Синий бомбер метит на юбилей"
+  "Синий бомбер метит на юбилей",
+  "Личный топ Роберта Рэмси"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/fc4a4c5ba828e/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
    "ts": "2026-12-27T09:45:47.264767+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Личный топ Роберта Рэмси</b>\n\nРедакция Push Square продолжает подводить итоги года, и на этот открытый микрофон вышел замглавного редактора Роберт Рэмси. Пятое место в его личном списке фаворитов на PS5 заняла масштабная JRPG Trails beyond the Horizon.\n\n#PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/689007f9de30a/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
+   "ts": "2026-12-27T11:15:44.678471+00:00",
    "tries": 0
   }
  ],
