@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-11-30 12:00",
   "2026-11-30 19:00",
   "2026-12-01 12:00",
   "2026-12-01 19:00",
@@ -59,7 +58,8 @@
   "2026-12-25 19:00",
   "2026-12-26 12:00",
   "2026-12-26 19:00",
-  "вручную 2026-12-26 19:09"
+  "вручную 2026-12-26 19:09",
+  "2026-12-27 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -198,15 +198,10 @@
   "7940e599-7f1f-4a1f-bb64-830f554cd221",
   "https://www.gematsu.com/?p=1094632",
   "https://www.nintendolife.com/#article-210959",
-  "https://www.pushsquare.com/#article-210582"
+  "https://www.pushsquare.com/#article-210582",
+  "https://www.nintendolife.com/#article-211022"
  ],
  "topics": [
-  {
-   "ts": "2026-12-09T09:01:25.678721+00:00",
-   "game": "Power Rangers: Battle for the Grid",
-   "title": "Power Rangers: Battle For The Grid удаляют!",
-   "src": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop"
-  },
   {
    "ts": "2026-12-09T16:04:30.647794+00:00",
    "game": "Injustice 3",
@@ -440,6 +435,12 @@
    "game": "Phantom Blade Zero",
    "title": "Phantom Blade Zero — топ года?",
    "src": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible"
+  },
+  {
+   "ts": "2026-12-27T09:01:23.975198+00:00",
+   "game": "Fortnite",
+   "title": "Властелин Колец в Fortnite!",
+   "src": "The Lord Of The Rings Journeys Into Fortnite's Next Update"
   }
  ]
 }
