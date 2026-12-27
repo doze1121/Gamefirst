@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208947",
   "https://www.pushsquare.com/#article-208935",
   "https://www.nintendolife.com/#article-208930",
   "https://www.gematsu.com/?p=1088151",
@@ -2999,10 +2998,10 @@
   "https://www.pushsquare.com/#article-210826",
   "https://www.nintendolife.com/#article-211024",
   "https://www.nintendolife.com/#article-211027",
-  "https://www.nintendolife.com/#article-211028"
+  "https://www.nintendolife.com/#article-211028",
+  "https://www.nintendolife.com/#article-211023"
  ],
  "titles": [
-  "Магия возвращается на экраны",
   "Праздничная тошнота от Team Clout",
   "Ностальгия по старым ламповым играм",
   "Отказ от бесконечного фарма",
@@ -3021,7 +3020,8 @@
   "Зачем я это сделал",
   "Странные маневры Paramount+",
   "Потенциал Switch 2 еще не раскрыт",
-  "За кулисами Nintendo"
+  "За кулисами Nintendo",
+  "Синий бомбер метит на юбилей"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
    "ts": "2026-12-27T08:15:50.893016+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Синий бомбер метит на юбилей</b>\n\nCapcom уже вовсю готовится отметить 40-летие серии Mega Man в 2027 году. Раз\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/fc4a4c5ba828e/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
+   "ts": "2026-12-27T09:45:47.264767+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-27T09:30:55.720777+00:00",
  "published": [
-  {
-   "ts": "2026-12-19T09:45:43.349254+00:00",
-   "title": "Бесплатный билет в зону боевых действий",
-   "body": "Activision запустила щедрую акцию для владельцев консоли Nintendo Switch 2. До 21 декабря 2026 года подписчики сервиса могут бесплатно опробовать сюжетную кампанию, мультиплеер с десятками карт и режим DMZ в Call of Duty"
-  },
   {
    "ts": "2026-12-19T11:16:01.012307+00:00",
    "title": "Экранизации мечты для геймеров",
