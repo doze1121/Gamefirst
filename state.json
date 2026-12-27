@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/lootboxes-pay-to-win-virtual-currencies-and-other-blights-unto-gaming-face-heavy-regulation-as-the-eu-tables-new-digital-fairness-act",
   "https://www.pushsquare.com/#article-208685",
   "https://www.pushsquare.com/#article-208947",
   "https://www.pushsquare.com/#article-208935",
@@ -2999,10 +2998,10 @@
   "SGrZtqFhwWFBw96MszS92F",
   "TFipsEJb4DnPsY26RZCGdh",
   "https://www.pushsquare.com/#article-210826",
-  "https://www.nintendolife.com/#article-211024"
+  "https://www.nintendolife.com/#article-211024",
+  "https://www.nintendolife.com/#article-211027"
  ],
  "titles": [
-  "Теплое поздравление от Nintendo",
   "Праздничный выпуск писем",
   "Магия возвращается на экраны",
   "Праздничная тошнота от Team Clout",
@@ -3021,7 +3020,8 @@
   "Убийца старых геймпадов",
   "Гнев Spike Chunsoft",
   "Зачем я это сделал",
-  "Странные маневры Paramount+"
+  "Странные маневры Paramount+",
+  "Потенциал Switch 2 еще не раскрыт"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/99e8fde0e20e1/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us",
    "ts": "2026-12-27T05:15:44.386452+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Потенциал Switch 2 еще не раскрыт</b>\n\nПродюсер серии Zelda Эйдзи Аонума заявил, что у гибридной консоли Nintendo есть огромный скрытый запас мощности. По его словам, компания только начинает изучать возможности железа и планирует выжать из системы максимум в будущих играх.\n\n#Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/83cd0a40c9885/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+   "ts": "2026-12-27T06:45:45.721409+00:00",
    "tries": 0
   }
  ],
