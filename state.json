@@ -1,12 +1,5 @@
 {
  "ids": [
-  "o63ZsYR9huNJThfWiQLpiV",
-  "https://www.rockpapershotgun.com/some-of-the-best-games-of-the-last-decade-came-from-teams-of-fifty-destroy-all-humans-remake-devs-black-forest-games-split-from-thq-nordic-to-launch-new-indie-studio-group",
-  "https://www.pushsquare.com/#article-208958",
-  "https://www.nintendolife.com/#article-208948",
-  "GeFaHtECQgswXH3rK7abmm",
-  "https://www.rockpapershotgun.com/minerva-rising-is-a-frostpunk-meets-silo-underground-city-builder-in-which-rebel-citizens-can-hack-your-camera",
-  "https://www.rockpapershotgun.com/there-were-47-graphics-chip-makers-in-1998-where-did-they-all-go",
   "https://www.pushsquare.com/#article-208973",
   "https://www.pushsquare.com/#article-208925",
   "https://www.pushsquare.com/#article-208965",
@@ -2999,10 +2992,16 @@
   "https://www.nintendolife.com/#article-210959",
   "https://www.pushsquare.com/#article-210697",
   "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-  "Mx9MYgXzbJBFaxjiLDkwvB"
+  "Mx9MYgXzbJBFaxjiLDkwvB",
+  "e1a17218-ca29-482d-b98e-2168d1b08f9b",
+  "G82f5Vf7y2P4nZ8AD6WR78",
+  "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+  "https://www.pushsquare.com/#article-210984",
+  "https://www.nintendolife.com/#article-201310",
+  "HrvXouR5RJseEfgYSgTuFi",
+  "JENGwJ4azp7ZpYgCU8hZoK"
  ],
  "titles": [
-  "Отказ от бесконечного фарма",
   "Кому вообще нужны эти цифры?",
   "Лучшая надежда жанра",
   "Новая высота файтинга",
@@ -3021,7 +3020,8 @@
   "За кулисами Nintendo",
   "Синий бомбер метит на юбилей",
   "Личный топ Роберта Рэмси",
-  "Новый король клавиатур"
+  "Новый король клавиатур",
+  "Не только рост цен"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
    "ts": "2026-12-27T12:45:43.591778+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Не только рост цен</b>\n\nPC Gamer подводит итоги ушедшего года и призывает не драматизировать ситуацию на рынке компьютерного железа. Несмотря на кризис, в сегменте ПК-комплектующих всё же нашлись свои поводы для радости и позитивных сдвигов.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/RiR6Ti5foCNBwfpVcgxzek-1920-80.jpg",
+   "link": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
+   "ts": "2026-12-27T14:15:54.703371+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-27T14:01:02.585727+00:00",
  "published": [
-  {
-   "ts": "2026-12-19T14:15:44.464230+00:00",
-   "title": "Кинобум от Microsoft",
-   "body": "Xbox расширяет сотрудничество со студией Skydance для переноса своих главных франшиз на экраны. В планах значится полноценный полнометражный фильм по вселенной Halo и сериал по мотивам леген"
-  },
   {
    "ts": "2026-12-19T15:45:44.839944+00:00",
    "title": "Камни, дружба и хаос",
