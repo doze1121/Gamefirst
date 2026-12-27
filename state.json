@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-208685",
   "https://www.pushsquare.com/#article-208947",
   "https://www.pushsquare.com/#article-208935",
   "https://www.nintendolife.com/#article-208930",
@@ -2999,10 +2998,10 @@
   "TFipsEJb4DnPsY26RZCGdh",
   "https://www.pushsquare.com/#article-210826",
   "https://www.nintendolife.com/#article-211024",
-  "https://www.nintendolife.com/#article-211027"
+  "https://www.nintendolife.com/#article-211027",
+  "https://www.nintendolife.com/#article-211028"
  ],
  "titles": [
-  "Праздничный выпуск писем",
   "Магия возвращается на экраны",
   "Праздничная тошнота от Team Clout",
   "Ностальгия по старым ламповым играм",
@@ -3021,7 +3020,8 @@
   "Гнев Spike Chunsoft",
   "Зачем я это сделал",
   "Странные маневры Paramount+",
-  "Потенциал Switch 2 еще не раскрыт"
+  "Потенциал Switch 2 еще не раскрыт",
+  "За кулисами Nintendo"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
    "ts": "2026-12-27T06:45:45.721409+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>За кулисами Nintendo</b>\n\nСлухи о релизе Marvel Rivals на преемницу Nintendo ходят уже давно, но официальных новостей не было с начала года. Теперь же в магазинах якобы заметили специальный набор аксессуаров для игры, что намекает на скорый анонс портативной версии.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/dbd0786e87a0e/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
+   "ts": "2026-12-27T08:15:50.893016+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-27T08:01:17.453599+00:00",
  "published": [
-  {
-   "ts": "2026-12-19T08:15:47.641200+00:00",
-   "title": "Прокатитесь с ветерком бесплатно",
-   "body": "Серия аркадных авиасимуляторов готовится покорить новые высоты, а ПК-игроки теперь могут опробовать игру до покупки. В Steam неожиданно появилась бесплатная демоверсия Ace Combat 8: Wings of Theve."
-  },
   {
    "ts": "2026-12-19T09:45:43.349254+00:00",
    "title": "Бесплатный билет в зону боевых действий",
