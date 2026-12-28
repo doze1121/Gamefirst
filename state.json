@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-209027",
-  "https://www.pushsquare.com/#article-209021",
   "https://www.nintendolife.com/#article-209035",
   "https://www.nintendolife.com/#article-209032",
   "https://www.nintendolife.com/#article-209026",
@@ -2999,10 +2997,11 @@
   "https://news.xbox.com/en-us/?p=228865",
   "vW8CNSf4q3HKRo8roiezfB",
   "fWHMjfbzYrDJ7H9iSxzBKi",
-  "DiSddaGcrB9FPgbP6LuiaU"
+  "DiSddaGcrB9FPgbP6LuiaU",
+  "https://www.pushsquare.com/#article-210759",
+  "7ec7134f-68b9-4ce6-8860-4bd07a04b213"
  ],
  "titles": [
-  "Странные маневры Paramount+",
   "Потенциал Switch 2 еще не раскрыт",
   "За кулисами Nintendo",
   "Синий бомбер метит на юбилей",
@@ -3021,7 +3020,8 @@
   "Планы Bethesda на десятилетие",
   "Сила фанарта и Deadlock",
   "Наследие Тамриэля",
-  "Идеально на один вечер"
+  "Идеально на один вечер",
+  "Идеальная точка для Декстера"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
    "ts": "2026-12-28T18:45:51.162173+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Идеальная точка для Декстера</b>\n\nИсполнитель главной роли в сериале Dexter Майкл С. Холл признался, что считает финал четвертого сезона лучшей и логичной точкой для всей истории. По его мнению, драматичная развязка с Троицей могла стать идеальным завершением шоу, после которого стоило остановиться.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/12/28/323-4-135078-02-1920x1080-23013-1920x1080-1-1798483947301.jpg",
+   "link": "https://www.ign.com/articles/dexter-actor-michael-c-hall-says-season-4-finale-wouldve-been-a-perfect-ending-for-the-series",
+   "ts": "2026-12-28T20:15:45.404613+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-28T20:01:08.926742+00:00",
  "published": [
-  {
-   "ts": "2026-12-20T20:01:09.864078+00:00",
-   "title": "Война алгоритмов продолжается",
-   "body": "Глава Epic Games Тим Суинни раскритиковал издание Kotaku за советы по использованию ИИ в разработке игр, назвав их путь прямой дорогой к краху. Ранее другой экс-сотрудник компании резко высказался против критиков руковод"
-  },
   {
    "ts": "2026-12-21T05:01:08.836314+00:00",
    "title": "Легкая прогулка по морскому дну",
