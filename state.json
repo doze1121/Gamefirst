@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/horu-is-a-sci-fi-4x-rts-inspired-by-star-wars-empire-at-war-in-which-spaceships-are-spellcasters-who-can-summon-black-holes",
-  "gqycqG7CLRDkux9sqKpPE8",
   "https://www.eurogamer.net/nvidia-ceo-jensen-huang-affair-share-price",
   "https://www.rockpapershotgun.com/nvidia-board-reportedly-prepare-to-give-ceo-jensen-huang-the-boot-as-second-alleged-affair-thrusts-him-closer-to-seriously-lusty-crusader-kings-playthrough-territory",
   "https://www.rockpapershotgun.com/amid-soaring-pc-hardware-prices-gaming-monitors-are-getting-cheaper-and-cheaper-heres-why-and-what-to-buy",
@@ -2999,10 +2997,11 @@
   "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
   "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
   "https://www.nintendolife.com/#article-210882",
-  "https://www.pushsquare.com/#article-210611"
+  "https://www.pushsquare.com/#article-210611",
+  "https://www.nintendolife.com/#article-210387",
+  "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
  ],
  "titles": [
-  "Вопреки хейту интернета",
   "Когда защита от пиратства была с юмором",
   "Убийца старых геймпадов",
   "Гнев Spike Chunsoft",
@@ -3021,7 +3020,8 @@
   "Победа над картриджами-пустышками",
   "Сюрприз на пит-стопе Sonic Racing",
   "Sony против собственной инструкции",
-  "Личный топ Стивена Тейлби"
+  "Личный топ Стивена Тейлби",
+  "Покемоны держат удар"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/81426db758959/1280x720.jpg",
    "link": "https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026",
    "ts": "2026-12-28T11:15:54.375971+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Покемоны держат удар</b>\n\nСтудия Game Freak заверила фанатов, что разработка Pokémon Winds and Waves идет полным ходом, несмотря на недавние сливы игрового процесса в сети. Точную дату релиза разработчики пока держать в секрете.\n\n#Nintendo #новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+   "ts": "2026-12-28T12:45:47.844179+00:00",
    "tries": 0
   }
  ],
