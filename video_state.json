@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-12-01 12:00",
   "2026-12-01 19:00",
   "2026-12-02 12:00",
   "2026-12-02 19:00",
@@ -59,7 +58,8 @@
   "2026-12-26 19:00",
   "вручную 2026-12-26 19:09",
   "2026-12-27 12:00",
-  "2026-12-27 19:00"
+  "2026-12-27 19:00",
+  "2026-12-28 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -200,15 +200,10 @@
   "https://www.nintendolife.com/#article-210959",
   "https://www.pushsquare.com/#article-210582",
   "https://www.nintendolife.com/#article-211022",
-  "https://www.pushsquare.com/#article-211032"
+  "https://www.pushsquare.com/#article-211032",
+  "69b2afd8-9b06-4fb6-8431-6cc2f49f4772"
  ],
  "topics": [
-  {
-   "ts": "2026-12-10T09:01:38.478912+00:00",
-   "game": "",
-   "title": "Тенсент спасает Ubisoft!",
-   "src": "Chinese Mega Company Tencent Invests Another Massive Chunk of Money in Ubisoft"
-  },
   {
    "ts": "2026-12-10T16:01:45.535020+00:00",
    "game": "Star Wars: Knights of the Old Republic Remake",
@@ -442,6 +437,12 @@
    "game": "Intergalactic: The Heretic Prophet",
    "title": "Intergalactic от Naughty Dog осенью 2027!",
    "src": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down"
+  },
+  {
+   "ts": "2026-12-28T09:01:40.552407+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 против врачей!",
+   "src": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar"
   }
  ]
 }
