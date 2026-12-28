@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208989",
-  "https://www.nintendolife.com/#article-209068",
-  "https://www.nintendolife.com/#article-208994",
-  "https://www.nintendolife.com/#article-209069",
   "https://www.nintendolife.com/#article-209070",
   "https://www.pushsquare.com/#article-81924",
   "https://www.eurogamer.net/gta-6-internet-uk-broadband-ofcom-openreach",
@@ -2999,10 +2995,13 @@
   "https://www.nintendolife.com/#article-198349",
   "https://www.pushsquare.com/#article-210644",
   "9c1e0185-28fb-44aa-a4f3-3f487e930c4a",
-  "d26f073d-289d-403d-8c38-6747594e89ac"
+  "d26f073d-289d-403d-8c38-6747594e89ac",
+  "19414293-8554-4439-98ce-683898114b62",
+  "https://www.nintendolife.com/#article-211022",
+  "https://www.nintendolife.com/#article-211021",
+  "https://www.nintendolife.com/#article-211039"
  ],
  "titles": [
-  "Планы японских мэтров",
   "Праздники позади, время для гейминга",
   "Укрощение домашнего сервера",
   "Билет в детство от Nintendo",
@@ -3021,7 +3020,8 @@
   "Не только рост цен",
   "Мобильный прыжок в фэнтези",
   "Гнев Doja Cat",
-  "Праздничные планы Доктора Дума"
+  "Праздничные планы Доктора Дума",
+  "Неожиданные планы на классику BioWare"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
    "link": "https://www.ign.com/articles/robert-downey-jr-posts-doctor-dooms-christmas-list-and-now-fans-think-they-know-avengers-secret-wars-cast",
    "ts": "2026-12-27T20:15:44.799216+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Неожиданные планы на классику BioWare</b>\n\nСтудия Saber Interactive, работающая над ремейком Star Wars: Knights of the Old Republic, не против заняться и вселенной Mass Effect. Разработчики признались, что эта идея уже обсуждалась внутри команды, однако официальных предложений от правообладателей пока не поступало.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/62be12cb40db6/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+   "ts": "2026-12-28T05:15:53.644927+00:00",
    "tries": 0
   }
  ],
