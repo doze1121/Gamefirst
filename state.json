@@ -1,14 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/paradox-ceo-frederik-wester-stepping-down",
-  "https://www.pushsquare.com/#article-208986",
-  "https://www.nintendolife.com/#article-208867",
-  "https://www.nintendolife.com/#article-208711",
-  "https://www.gematsu.com/?p=1088268",
-  "X6YWXP6Vz3zrKmTjAZ2jqg",
-  "https://www.eurogamer.net/nvidia-ceo-jensen-huang-resigns",
-  "https://www.eurogamer.net/cd-projekt-red-geralt-gen-ai-voice-polish-jacek-rozenek",
-  "https://www.eurogamer.net/dark-souls-2-3-servers-back-online",
   "https://www.rockpapershotgun.com/the-hills-are-alive-with-the-sound-of-fury-a-fantasy-musical-hack-n-slash-about-weaponising-pianos-to-fight-the-devil",
   "https://www.rockpapershotgun.com/nvidia-boss-jensen-huang-resigns-amid-scandal-surrounding-two-alleged-affairs-interim-ceo-appointed-as-search-for-sexy-leather-jacket-mans-successor-begins",
   "https://www.pushsquare.com/#article-209023",
@@ -2999,10 +2990,18 @@
   "W7bcDE35s8NaDkayRuYmGM",
   "QG9bWP6PeeFsnNvwhsSjSh",
   "https://www.gematsu.com/?p=1094486",
-  "DJMyjaW3mM9oy3vpxmptni"
+  "DJMyjaW3mM9oy3vpxmptni",
+  "9f97b0f6-c60b-4c30-b256-9e3a8d23baed",
+  "mNGZCuJMDe3KuyKf5zkqZc",
+  "W7EV2sFAtjZ6A2rrbKLDh7",
+  "https://www.rockpapershotgun.com/the-rps-selection-box-marks-bonus-games-of-the-year-2026",
+  "https://www.pushsquare.com/#article-210583",
+  "https://www.nintendolife.com/#article-200730",
+  "p6wf3zHLJcMG4WUF8wmsXc",
+  "https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
+  "https://news.xbox.com/en-us/?p=228865"
  ],
  "titles": [
-  "Гнев Spike Chunsoft",
   "Зачем я это сделал",
   "Странные маневры Paramount+",
   "Потенциал Switch 2 еще не раскрыт",
@@ -3021,7 +3020,8 @@
   "Личный топ Стивена Тейлби",
   "Покемоны держат удар",
   "Планы Bethesda на десятилетие",
-  "Сила фанарта и Deadlock"
+  "Сила фанарта и Deadlock",
+  "Наследие Тамриэля"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/67sFgAeiuuDGrj6pofQk58-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
    "ts": "2026-12-28T15:45:46.586536+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Наследие Тамриэля</b>\n\nКультовая серия The Elder Scrolls навсегда изменила подход к созданию масштабных ролевых игр с открытым миром. В новом материале от Xbox создатели вспоминают ключевые моменты и главные инновации, которые сделали эти миры легендарными.\n\n#индустрия #Xbox\n\n🎮 Первый игровой",
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TES-Arena_Screens_1280x720_05B-85e547f7cbe39c430bd3-1024x576.jpg",
+   "link": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+   "ts": "2026-12-28T17:04:56.423944+00:00",
    "tries": 0
   }
  ],
