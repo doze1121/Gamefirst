@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-12-01 19:00",
   "2026-12-02 12:00",
   "2026-12-02 19:00",
   "2026-12-03 12:00",
@@ -59,7 +58,8 @@
   "вручную 2026-12-26 19:09",
   "2026-12-27 12:00",
   "2026-12-27 19:00",
-  "2026-12-28 12:00"
+  "2026-12-28 12:00",
+  "2026-12-28 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -201,15 +201,10 @@
   "https://www.pushsquare.com/#article-210582",
   "https://www.nintendolife.com/#article-211022",
   "https://www.pushsquare.com/#article-211032",
-  "69b2afd8-9b06-4fb6-8431-6cc2f49f4772"
+  "69b2afd8-9b06-4fb6-8431-6cc2f49f4772",
+  "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
  ],
  "topics": [
-  {
-   "ts": "2026-12-10T16:01:45.535020+00:00",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "title": "KOTOR Remake вышел из тени!",
-   "src": "Star Wars: Knights of the Old Republic Remake Trailer Leaks Multiplatform Launch"
-  },
   {
    "ts": "2026-12-11T09:01:43.347510+00:00",
    "game": "The Simpsons: Hit & Run",
@@ -443,6 +438,12 @@
    "game": "Grand Theft Auto VI",
    "title": "GTA 6 против врачей!",
    "src": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar"
+  },
+  {
+   "ts": "2026-12-28T16:01:36.594337+00:00",
+   "game": "Kingdom Hearts IV",
+   "title": "Kingdom Hearts 4 выходит в 2027!",
+   "src": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director"
   }
  ]
 }
