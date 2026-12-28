@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/one-of-those-ways-where-you-can-use-ai-ethically-cdpr-have-modified-geralts-polish-voice-in-the-witcher-3-songs-of-the-past-with-genai-due-to-actors-stroke",
-  "https://www.pushsquare.com/#article-208999",
-  "https://www.nintendolife.com/#article-209007",
-  "https://www.nintendolife.com/#article-209002",
   "https://www.rockpapershotgun.com/horu-is-a-sci-fi-4x-rts-inspired-by-star-wars-empire-at-war-in-which-spaceships-are-spellcasters-who-can-summon-black-holes",
   "gqycqG7CLRDkux9sqKpPE8",
   "https://www.eurogamer.net/nvidia-ceo-jensen-huang-affair-share-price",
@@ -2999,10 +2995,13 @@
   "https://www.nintendolife.com/#article-211039",
   "https://www.nintendolife.com/#article-211040",
   "https://www.nintendolife.com/#article-211038",
-  "e650e5f0-74e1-42d3-96b6-163a06dc9ea0"
+  "e650e5f0-74e1-42d3-96b6-163a06dc9ea0",
+  "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+  "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
+  "https://www.nintendolife.com/#article-210882",
+  "https://www.pushsquare.com/#article-210611"
  ],
  "titles": [
-  "Новый король портатива",
   "Вопреки хейту интернета",
   "Когда защита от пиратства была с юмором",
   "Убийца старых геймпадов",
@@ -3021,7 +3020,8 @@
   "Неожиданные планы на классику BioWare",
   "Победа над картриджами-пустышками",
   "Сюрприз на пит-стопе Sonic Racing",
-  "Sony против собственной инструкции"
+  "Sony против собственной инструкции",
+  "Личный топ Стивена Тейлби"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg",
    "link": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
    "ts": "2026-12-28T09:45:46.153856+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Личный топ Стивена Тейлби</b>\n\nРедакторы Push Square продолжают подводить итоги года и делятся своими любимыми проектами для PS5. Первым в списке помощника редактора Стивена Тейлби на пятой строчке расположился экзотический проект Denshattack.\n\n#PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/81426db758959/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026",
+   "ts": "2026-12-28T11:15:54.375971+00:00",
    "tries": 0
   }
  ],
