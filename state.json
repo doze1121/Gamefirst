@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/gta-6-internet-uk-broadband-ofcom-openreach",
   "https://www.rockpapershotgun.com/one-of-those-ways-where-you-can-use-ai-ethically-cdpr-have-modified-geralts-polish-voice-in-the-witcher-3-songs-of-the-past-with-genai-due-to-actors-stroke",
   "https://www.pushsquare.com/#article-208999",
   "https://www.nintendolife.com/#article-209007",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-211021",
   "https://www.nintendolife.com/#article-211039",
   "https://www.nintendolife.com/#article-211040",
-  "https://www.nintendolife.com/#article-211038"
+  "https://www.nintendolife.com/#article-211038",
+  "e650e5f0-74e1-42d3-96b6-163a06dc9ea0"
  ],
  "titles": [
-  "Билет в детство от Nintendo",
   "Новый король портатива",
   "Вопреки хейту интернета",
   "Когда защита от пиратства была с юмором",
@@ -3021,7 +3020,8 @@
   "Праздничные планы Доктора Дума",
   "Неожиданные планы на классику BioWare",
   "Победа над картриджами-пустышками",
-  "Сюрприз на пит-стопе Sonic Racing"
+  "Сюрприз на пит-стопе Sonic Racing",
+  "Sony против собственной инструкции"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/f18447185addc/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
    "ts": "2026-12-28T08:15:44.618437+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Sony против собственной инструкции</b>\n\nОфициальный аккаунт PlayStation посоветовал игрокам смело выбрасывать коробки от PS5, но тут же сел в лужу. Внимательные геймеры быстро отыскали правила возврата самой же Sony, где черным по белому написано: коробка для возврата устройства обязательна.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg",
+   "link": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+   "ts": "2026-12-28T09:45:46.153856+00:00",
    "tries": 0
   }
  ],
