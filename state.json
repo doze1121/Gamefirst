@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209012",
-  "https://www.nintendolife.com/#article-209010",
-  "https://www.eurogamer.net/wolfenstein-3-new-id-software-game-announced-xbox",
   "https://www.eurogamer.net/paradox-ceo-frederik-wester-stepping-down",
   "https://www.pushsquare.com/#article-208986",
   "https://www.nintendolife.com/#article-208867",
@@ -2999,10 +2996,12 @@
   "22273b0b-34ae-4e9a-bcd8-d4c45942f116",
   "https://www.pushsquare.com/#article-211032",
   "https://www.nintendolife.com/#article-210687",
-  "W7bcDE35s8NaDkayRuYmGM"
+  "W7bcDE35s8NaDkayRuYmGM",
+  "QG9bWP6PeeFsnNvwhsSjSh",
+  "https://www.gematsu.com/?p=1094486",
+  "DJMyjaW3mM9oy3vpxmptni"
  ],
  "titles": [
-  "Убийца старых геймпадов",
   "Гнев Spike Chunsoft",
   "Зачем я это сделал",
   "Странные маневры Paramount+",
@@ -3021,7 +3020,8 @@
   "Sony против собственной инструкции",
   "Личный топ Стивена Тейлби",
   "Покемоны держат удар",
-  "Планы Bethesda на десятилетие"
+  "Планы Bethesda на десятилетие",
+  "Сила фанарта и Deadlock"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://cdn.mos.cms.futurecdn.net/TvTPgEAXgr8ggfDf64AoBf-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
    "ts": "2026-12-28T14:15:59.477313+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Сила фанарта и Deadlock</b>\n\nСекрет феноменального успеха Deadlock в 2026 году кроется вовсе не в традиционном маркетинге, а в мощной поддержке сообщества на Ao3. Именно народное творчество и фанфики превратили новый соревновательный хит от Valve в главный культурный феномен года.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/67sFgAeiuuDGrj6pofQk58-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
+   "ts": "2026-12-28T15:45:46.586536+00:00",
    "tries": 0
   }
  ],
