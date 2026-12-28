@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209070",
   "https://www.pushsquare.com/#article-81924",
   "https://www.eurogamer.net/gta-6-internet-uk-broadband-ofcom-openreach",
   "https://www.rockpapershotgun.com/one-of-those-ways-where-you-can-use-ai-ethically-cdpr-have-modified-geralts-polish-voice-in-the-witcher-3-songs-of-the-past-with-genai-due-to-actors-stroke",
@@ -2999,10 +2998,10 @@
   "19414293-8554-4439-98ce-683898114b62",
   "https://www.nintendolife.com/#article-211022",
   "https://www.nintendolife.com/#article-211021",
-  "https://www.nintendolife.com/#article-211039"
+  "https://www.nintendolife.com/#article-211039",
+  "https://www.nintendolife.com/#article-211040"
  ],
  "titles": [
-  "Праздники позади, время для гейминга",
   "Укрощение домашнего сервера",
   "Билет в детство от Nintendo",
   "Новый король портатива",
@@ -3021,7 +3020,8 @@
   "Мобильный прыжок в фэнтези",
   "Гнев Doja Cat",
   "Праздничные планы Доктора Дума",
-  "Неожиданные планы на классику BioWare"
+  "Неожиданные планы на классику BioWare",
+  "Победа над картриджами-пустышками"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/62be12cb40db6/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
    "ts": "2026-12-28T05:15:53.644927+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Победа над картриджами-пустышками</b>\n\nИздательство PM Studios активно отговаривает своих партнеров выпускать игры для преемницы Switch на физических носителях без самого картриджа внутри. Руководство компании считает важным подходить к релизам честно и избегать сомнительной практики с кодами загрузки в коробках.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/131b623bc0bb4/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
+   "ts": "2026-12-28T06:46:03.697752+00:00",
    "tries": 0
   }
  ],
