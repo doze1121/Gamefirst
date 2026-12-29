@@ -316,7 +316,8 @@ def synthesize(script, work):
     return audio, parts
 
 
-def chunks_for(sentence, max_chars=18):
+def chunks_for(sentence, max_chars=15):
+    """Делит речь на короткие субтитровые фразы, не разрывая слова."""
     words, out, cur = sentence.split(), [], ""
     for w in words:
         test = f"{cur} {w}".strip()
@@ -338,11 +339,13 @@ def build_subs(parts, work):
     for sentence, dur in parts:
         speech = max(dur - 0.18, 0.3)
         pieces = chunks_for(sentence)
-        total = sum(len(p) for p in pieces) or 1
-        for p in pieces:
+        # Знаки препинания дают небольшую дополнительную паузу перед следующей фразой.
+        weights = [len(p) + (2 if re.search(r"[,;:!?…]$", p) else 0) for p in pieces]
+        total = sum(weights) or 1
+        for p, weight in zip(pieces, weights):
             png = os.path.join(work, f"sub{n}.png")
             make_sub(p, png)
-            lines.append(f"file '{os.path.abspath(png)}'\nduration {speech * len(p) / total:.3f}\n")
+            lines.append(f"file '{os.path.abspath(png)}'\nduration {speech * weight / total:.3f}\n")
             n += 1
         lines.append(f"file '{blank}'\nduration {dur - speech:.3f}\n")
     lines.append(f"file '{blank}'\nduration 1.0\nfile '{blank}'\n")
@@ -993,9 +996,12 @@ def render_clip(clip, overlay, subs, audio, total, out):
     """Видео игры: размытое на весь экран + чёткое в рамке, сверху надписи и субтитры."""
     graph = (
         "[0:v]split=2[a][b];"
-        f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=25:2,"
+        f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+        "eq=saturation=1.12:contrast=1.04,boxblur=25:2,"
         f"drawbox=x=0:y=0:w={W}:h={H}:color=0x181940@0.62:t=fill[bgv];"
-        f"[b]scale={IMG_W}:{IMG_H}:force_original_aspect_ratio=increase,crop={IMG_W}:{IMG_H},setsar=1[fgv];"
+        f"[b]scale={IMG_W}:{IMG_H}:force_original_aspect_ratio=increase,crop={IMG_W}:{IMG_H},"
+        "eq=saturation=1.18:contrast=1.05,"
+        f"zoompan=z='min(1+0.00065*on,1.055)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={IMG_W}x{IMG_H}:fps={FPS},setsar=1[fgv];"
         f"[bgv][fgv]overlay={IMG_X}:{IMG_Y}[v1];"
         "[v1][1:v]overlay=0:0[v2];"
         "[2:v]format=rgba[sub];"
