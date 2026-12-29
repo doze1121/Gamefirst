@@ -602,7 +602,13 @@ badge: короткая плашка до 14 символов: дата, чис�
     out = bot.ask_llm(prompt)
     m = re.search(r"\{.*\}", out, re.S)
     d = json.loads(m.group(0))
-    return {k: str(d.get(k, "")).strip().upper() for k in ("top", "hl", "badge")}
+    clean = {k: re.sub(r"\\s+", " ", str(d.get(k, "")).strip()).upper()
+             for k in ("top", "hl", "badge")}
+    # Ограничиваем длину, чтобы текст не перегружал мобильную обложку.
+    clean["top"] = clean["top"][:32]
+    clean["hl"] = clean["hl"][:22]
+    clean["badge"] = clean["badge"][:14]
+    return clean
 
 
 def fit_width(draw, text, max_w, max_lines, start, minimum):
@@ -1059,7 +1065,7 @@ def render_clip(clip, overlay, subs, audio, total, out):
         f"drawbox=x=0:y=0:w={W}:h={H}:color=0x181940@0.62:t=fill[bgv];"
         f"[b]scale={IMG_W}:{IMG_H}:force_original_aspect_ratio=increase,crop={IMG_W}:{IMG_H},"
         "eq=saturation=1.18:contrast=1.05,"
-        f"zoompan=z='min(1+0.00065*on,1.055)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={IMG_W}x{IMG_H}:fps={FPS},setsar=1[fgv];"
+        f"zoompan=z='if(lte(on,60),1+0.0013*on,min(1.078+0.00008*(on-60),1.10))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={IMG_W}x{IMG_H}:fps={FPS},setsar=1[fgv];"
         f"[bgv][fgv]overlay={IMG_X}:{IMG_Y}[v1];"
         "[v1][1:v]overlay=0:0[v2];"
         "[2:v]format=rgba[sub];"
