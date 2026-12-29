@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209035",
-  "https://www.nintendolife.com/#article-209032",
-  "https://www.nintendolife.com/#article-209026",
-  "https://www.eurogamer.net/gdc-report-40-percent-developers-generative-ai",
-  "pdwNq5pk3iMqwUMLsMiauN",
   "YQwaYh5WMwjYdv2Kd5oqgF",
   "b9gasxygxSoHfriiwtiL4d",
   "V5qdA9bBQVMVzGUNrYDCQg",
@@ -2999,10 +2994,14 @@
   "fWHMjfbzYrDJ7H9iSxzBKi",
   "DiSddaGcrB9FPgbP6LuiaU",
   "https://www.pushsquare.com/#article-210759",
-  "7ec7134f-68b9-4ce6-8860-4bd07a04b213"
+  "7ec7134f-68b9-4ce6-8860-4bd07a04b213",
+  "69b2afd8-9b06-4fb6-8431-6cc2f49f4772",
+  "398c9723-1eb7-4b03-9eea-54ecc0ce64c6",
+  "https://www.nintendolife.com/#article-211037",
+  "https://www.nintendolife.com/#article-211036",
+  "https://www.nintendolife.com/#article-211054"
  ],
  "titles": [
-  "Потенциал Switch 2 еще не раскрыт",
   "За кулисами Nintendo",
   "Синий бомбер метит на юбилей",
   "Личный топ Роберта Рэмси",
@@ -3021,7 +3020,8 @@
   "Сила фанарта и Deadlock",
   "Наследие Тамриэля",
   "Идеально на один вечер",
-  "Идеальная точка для Декстера"
+  "Идеальная точка для Декстера",
+  "Новый контент для Ивалиса"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.ign.com/articles/dexter-actor-michael-c-hall-says-season-4-finale-wouldve-been-a-perfect-ending-for-the-series",
    "ts": "2026-12-28T20:15:45.404613+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Новый контент для Ивалиса</b>\n\nКоманда разработчиков Final Fantasy Tactics: The Ivalice Chronicles готовит масштабное обновление для своей тактической RPG. По словам режиссера Кадзутоё Маэхиро, полноценный анонс новых материалов состоится аж в 2027 году.\n\n#анонс\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/af18023b04130/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+   "ts": "2026-12-29T05:15:44.991463+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-29T05:01:01.370454+00:00",
  "published": [
-  {
-   "ts": "2026-12-21T05:01:08.836314+00:00",
-   "title": "Легкая прогулка по морскому дну",
-   "body": "Team Cherry готовит для фанатов Silksong масштабное подводное дополнение Sea of Sorrow. Нововведение не только превзойдет все прошлые работы студии по качеству, но и порадует игроков удивительно мягким порогом вхождения."
-  },
   {
    "ts": "2026-12-21T06:30:55.509641+00:00",
    "title": "Ведьмак: с чего всё начиналось",
