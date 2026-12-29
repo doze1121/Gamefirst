@@ -1043,9 +1043,7 @@ def main():
         save_state(state)
         return
 
-    # одна попытка на слот: при ошибке не повторяем каждые 15 минут
-    state["done"].append(slot)
-    save_state(state)
+    # Не помечаем слот выполненным заранее: при сбое GitHub Actions повторит попытку.
 
     ensure_ffmpeg()
     FONT_BOLD, FONT_REG = find_font(True), find_font(False)
@@ -1089,6 +1087,10 @@ def main():
     save_state(state)
     if not sent:
         raise RuntimeError("ролик собран, но не отправлен в Telegram (нажмите Start у бота канала)")
+
+    # Слот закрываем только после успешной отправки ролика владельцу.
+    state["done"].append(slot)
+    save_state(state)
 
 # ====== НАДЁЖНОЕ ЧТЕНИЕ ОТВЕТА ИИ ======
 _std_json_loads = json.loads
