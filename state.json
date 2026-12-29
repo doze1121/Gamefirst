@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-209000",
-  "https://www.pushsquare.com/#article-209005",
-  "https://www.pushsquare.com/#article-209031",
-  "https://www.nintendolife.com/#article-209033",
-  "https://www.nintendolife.com/#article-209044",
   "https://www.nintendolife.com/#article-208832",
   "https://news.xbox.com/en-us/?p=228151",
   "https://news.xbox.com/en-us/?p=228128",
@@ -2999,10 +2994,14 @@
   "https://www.gematsu.com/?p=1091129",
   "https://www.eurogamer.net/gta-6-best-of-2026",
   "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
-  "https://www.nintendolife.com/#article-211050"
+  "https://www.nintendolife.com/#article-211050",
+  "XkjDNiVqBiHvi5AJeDByuh",
+  "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+  "https://www.nintendolife.com/#article-210859",
+  "A3NyJFYfciFePZPdTmd3Da",
+  "https://www.pushsquare.com/#article-210568"
  ],
  "titles": [
-  "Новый король клавиатур",
   "Не только рост цен",
   "Мобильный прыжок в фэнтези",
   "Гнев Doja Cat",
@@ -3021,7 +3020,8 @@
   "Новый контент для Ивалиса",
   "Pokémon Pokopia на вершине японского топа",
   "Бессмертный файтинг держит удар",
-  "Переливчатый Самус"
+  "Переливчатый Самус",
+  "Любимые игры редакции"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/fc378fc3e9eb7/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
    "ts": "2026-12-29T10:30:56.739492+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Любимые игры редакции</b>\n\nРе\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/ff90169cfe1ea/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
+   "ts": "2026-12-29T12:01:20.476379+00:00",
    "tries": 0
   }
  ],
