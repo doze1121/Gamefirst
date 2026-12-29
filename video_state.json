@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-12-02 12:00",
   "2026-12-02 19:00",
   "2026-12-03 12:00",
   "2026-12-03 19:00",
@@ -59,7 +58,8 @@
   "2026-12-27 12:00",
   "2026-12-27 19:00",
   "2026-12-28 12:00",
-  "2026-12-28 19:00"
+  "2026-12-28 19:00",
+  "2026-12-29 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -202,15 +202,10 @@
   "https://www.nintendolife.com/#article-211022",
   "https://www.pushsquare.com/#article-211032",
   "69b2afd8-9b06-4fb6-8431-6cc2f49f4772",
-  "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+  "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+  "4a4a6ada-dfc0-4d71-a8c4-d99018d0fbcb"
  ],
  "topics": [
-  {
-   "ts": "2026-12-11T09:01:43.347510+00:00",
-   "game": "The Simpsons: Hit & Run",
-   "title": "Hit & Run Remaster анонсирован!",
-   "src": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio"
-  },
   {
    "ts": "2026-12-11T16:06:23.102079+00:00",
    "game": "Grand Theft Auto VI",
@@ -444,6 +439,12 @@
    "game": "Kingdom Hearts IV",
    "title": "Kingdom Hearts 4 выходит в 2027!",
    "src": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director"
+  },
+  {
+   "ts": "2026-12-29T09:01:31.219413+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "Суд из-за персонажа из GTA 6!",
+   "src": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie"
   }
  ]
 }
