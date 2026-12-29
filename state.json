@@ -1,12 +1,5 @@
 {
  "ids": [
-  "V5qdA9bBQVMVzGUNrYDCQg",
-  "og6eDFBYEs3LJazQZ6uoBj",
-  "fxfMZbhif2gfsEt4jfHHRe",
-  "https://www.eurogamer.net/world-of-warcraft-forever-oceania-sunlight",
-  "https://www.eurogamer.net/steam-game-submission-review-backlog-ai-slop-approval-delays",
-  "https://www.rockpapershotgun.com/cartoon-styled-lite-vania-lolas-familiars-prison-of-argnoh-will-have-you-springing-yourself-and-your-summoned-pals-from-magic-jail",
-  "https://www.gematsu.com/?p=1088014",
   "https://www.pushsquare.com/#article-209000",
   "https://www.pushsquare.com/#article-209005",
   "https://www.pushsquare.com/#article-209031",
@@ -2999,10 +2992,16 @@
   "https://www.nintendolife.com/#article-211036",
   "https://www.nintendolife.com/#article-211054",
   "https://www.nintendolife.com/#article-211052",
-  "https://www.nintendolife.com/#article-211051"
+  "https://www.nintendolife.com/#article-211051",
+  "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
+  "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
+  "https://www.gematsu.com/?p=1094652",
+  "https://www.gematsu.com/?p=1091129",
+  "https://www.eurogamer.net/gta-6-best-of-2026",
+  "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
+  "https://www.nintendolife.com/#article-211050"
  ],
  "titles": [
-  "Личный топ Роберта Рэмси",
   "Новый король клавиатур",
   "Не только рост цен",
   "Мобильный прыжок в фэнтези",
@@ -3021,7 +3020,8 @@
   "Идеальная точка для Декстера",
   "Новый контент для Ивалиса",
   "Pokémon Pokopia на вершине японского топа",
-  "Бессмертный файтинг держит удар"
+  "Бессмертный файтинг держит удар",
+  "Переливчатый Самус"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/0a37dc1e72fde/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
    "ts": "2026-12-29T08:31:10.096000+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Переливчатый Самус</b>\n\nПеред грядущим Nintendo Direct в сети показали карту загрузки Metroid Ravenous для Switch 2. Главная фишка карточки — переливающийся линтикулярный арт, который меняет изображение Самус в зависимости от угла наклона.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/fc378fc3e9eb7/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+   "ts": "2026-12-29T10:30:56.739492+00:00",
    "tries": 0
   }
  ],
