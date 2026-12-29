@@ -5,6 +5,7 @@
 видео 1080x1920 и присылает его владельцу в Telegram вместе с текстами для загрузки.
 """
 import asyncio
+import glob
 import json
 import os
 import re
@@ -718,6 +719,7 @@ def send_to_owner(video, data, cover_path=None):
         f"YouTube — название:\n{data['yt_title']}\n\n"
         f"YouTube — описание:\n{desc}\nБольше новостей — в Telegram: {link}\n{tags}\n\n"
         f"Instagram — подпись:\n{desc}\nБольше новостей — в Telegram: {bot.TG_CHAT} (ссылка в профиле)\n{tags}"
+        + (f"\n\nИсточник видеоряда (проверь права на использование):\n{data['source_video_title']}\n{data['source_video_url']}" if data.get("source_video_url") else "")
     )
     requests.post(f"{base}/sendMessage", timeout=30, data={"chat_id": OWNER_ID, "text": text})
     return True
@@ -829,26 +831,116 @@ def clip_from_screens(shots, need, work, out):
     return True
 
 
-def get_game_clip(game, need, work):
-    """Возвращает (путь к видео, False) или (None, False), если видео игры не нашлось."""
+def is_gta6(text):
+    value = str(text or "").lower()
+    return bool(re.search(r"\b(?:gta\s*(?:6|vi)|grand theft auto\s*(?:6|vi))\b", value))
+
+
+def youtube_gta6_clip(need, work, out):
+    """Ищет только официальный трейлер Rockstar Games и скачивает его без аудио."""
+    try:
+        from yt_dlp import YoutubeDL
+    except ImportError:
+        print("YouTube GTA 6: yt-dlp не установлен")
+        return False, None
+
+    query = "ytsearch10:Grand Theft Auto VI official trailer Rockstar Games"
+    search_opts = {
+        "quiet": True,
+        "no_warnings": True,
+        "skip_download": True,
+        "noplaylist": True,
+        "playlistend": 10,
+        "socket_timeout": 25,
+    }
+    try:
+        with YoutubeDL(search_opts) as ydl:
+            result = ydl.extract_info(query, download=False)
+        entries = (result or {}).get("entries") or []
+    except Exception as ex:
+        print("YouTube GTA 6: поиск не удался:", str(ex)[:220])
+        return False, None
+
+    chosen = None
+    for entry in entries:
+        if not entry:
+            continue
+        title = str(entry.get("title") or "")
+        uploader = str(entry.get("channel") or entry.get("uploader") or "").strip().casefold()
+        channel_url = str(entry.get("channel_url") or "").lower().rstrip("/")
+        video_url = entry.get("webpage_url") or entry.get("url")
+        if not video_url and entry.get("id"):
+            video_url = "https://www.youtube.com/watch?v=" + str(entry["id"])
+        official_channel = channel_url.endswith("/@rockstargames")
+        official_name = uploader == "rockstar games"
+        relevant_title = is_gta6(title) and "trailer" in title.lower()
+        length = entry.get("duration")
+        if official_channel and official_name and relevant_title and video_url and (not length or length >= need + 8):
+            chosen = {"url": video_url, "title": title}
+            break
+
+    if not chosen:
+        print("YouTube GTA 6: официальный трейлер Rockstar Games не найден")
+        return False, None
+
+    print("YouTube GTA 6: найден официальный источник:", chosen["title"])
+    download_opts = {
+        "quiet": True,
+        "no_warnings": True,
+        "noplaylist": True,
+        "format": "bestvideo[height<=1080][ext=mp4]/best[height<=1080][ext=mp4]/best",
+        "outtmpl": os.path.join(work, "gta6_source.%(ext)s"),
+        "merge_output_format": "mp4",
+        "retries": 2,
+        "fragment_retries": 2,
+        "socket_timeout": 35,
+    }
+    try:
+        with YoutubeDL(download_opts) as ydl:
+            ydl.download([chosen["url"]])
+        candidates = [p for p in glob.glob(os.path.join(work, "gta6_source.*"))
+                      if not p.endswith((".part", ".ytdl"))]
+        if not candidates:
+            raise RuntimeError("yt-dlp не создал видеофайл")
+        source = max(candidates, key=os.path.getsize)
+        if os.path.getsize(source) < 100_000:
+            raise RuntimeError("скачанный файл слишком маленький")
+        if clip_from_trailer(source, need, out):
+            return True, chosen
+    except Exception as ex:
+        print("YouTube GTA 6: скачивание/обрезка не удались:", str(ex)[:220])
+    return False, None
+
+
+def get_game_clip(game, need, work, news_context=""):
+    """Для GTA 6 приоритет — официальный YouTube-ролик Rockstar; для остальных — Steam."""
+    combined = str(game or "") + " " + str(news_context or "")
+    out = os.path.join(work, "clip.mp4")
+    if is_gta6(combined):
+        ok, source = youtube_gta6_clip(need, work, out)
+        if ok:
+            print("Фон: официальный трейлер GTA 6 с YouTube")
+            return out, source
+        print("Фон GTA 6: видеоряд не найден, будет использована картинка новости")
+        return None, None
+
     if not USE_STEAM_VIDEO or not game:
-        return None, False
+        return None, None
     try:
         appid = steam_find(game)
         if not appid:
-            return None, False
+            return None, None
         trailers, shots = steam_media(appid)
-        out = os.path.join(work, "clip.mp4")
         for url in trailers[:2]:
             if clip_from_trailer(url, need, out):
                 print("Фон: трейлер из Steam")
-                return out, False
+                return out, None
         if clip_from_screens(shots, need, work, out):
             print("Фон: скриншоты из Steam")
-            return out, False
+            return out, None
     except Exception as ex:
         print("Steam недоступен:", str(ex)[:200])
-    return None, False
+    return None, None
 
 
 def make_overlay(title, channel_handle, path):
@@ -942,7 +1034,7 @@ def main():
         subs = build_subs(parts, work)
         total = duration(audio) + 1.0
         out = os.path.join(work, "short.mp4")
-        clip, _ = get_game_clip(str(data.get("game_en", "")).strip(), total, work)
+        clip, source_video = get_game_clip(str(data.get("game_en", "")).strip(), total, work, item["title"] + " " + item["text"])
         if clip:
             overlay = os.path.join(work, "overlay.png")
             make_overlay(data["screen_title"], channel, overlay)
@@ -962,6 +1054,9 @@ def main():
         except Exception as ex:
             print("Обложка не создана:", ex)
             cover_path = None
+        if source_video:
+            data["source_video_url"] = source_video["url"]
+            data["source_video_title"] = source_video["title"]
         sent = send_to_owner(out, data, cover_path)
 
     state["used"].append(item["id"])
@@ -1022,7 +1117,7 @@ def _keywords(title, game):
     """Слова, описывающие само событие (без названия игры)."""
     game_words = set(_norm(game).split()) | {"gta", "vi", "6"}
     words = re.findall(r"[a-z0-9]{3,}", str(title).lower())
-    return {w for w in words if w not in STOP and w not in game_words and not w.isdigit() or w.isdigit() and len(w) >= 2}
+    return {w for w in words if (w not in STOP and w not in game_words and (not w.isdigit() or len(w) >= 2))}
 
 
 def is_same_event(new_title, new_game, old):
