@@ -504,20 +504,29 @@ def synthesize(script, work):
     """Сначала живой голос Gemini, если не вышло — Microsoft, в крайнем случае Piper."""
     if bot.GEMINI_KEY and os.getenv("VIDEO_TTS", "gemini") == "gemini":
         try:
-            raw = os.path.join(work, "gemini_raw.wav")
-            gemini_say(script.replace("«", "").replace("»", ""), raw)
-            audio = os.path.join(work, "audio.wav")
-            run(["ffmpeg", "-y", "-v", "error", "-i", raw,
-                 "-af", "silenceremove=start_periods=1:start_threshold=-50dB,apad=pad_dur=0.3",
-                 "-ar", "44100", "-ac", "1", audio])
-            total = duration(audio)
+            # Озвучиваем каждое предложение отдельно: длительность субтитров берём
+            # из реального аудиофайла, а не угадываем по количеству символов.
             sents = sentences(script)
-            chars = sum(len(s) for s in sents) or 1
-            parts = [(s, total * len(s) / chars) for s in sents]  # субтитры по длине фраз
-            print("Озвучено голосом Gemini")
+            wavs, parts = [], []
+            for i, sentence in enumerate(sents):
+                raw = os.path.join(work, f"gemini_{i}.wav")
+                wav = os.path.join(work, f"gemini_norm_{i}.wav")
+                gemini_say(sentence.replace("«", "").replace("»", ""), raw)
+                run(["ffmpeg", "-y", "-v", "error", "-i", raw,
+                     "-af", "silenceremove=start_periods=1:start_threshold=-50dB,apad=pad_dur=0.18",
+                     "-ar", "44100", "-ac", "1", wav])
+                wavs.append(wav)
+                parts.append((sentence, duration(wav)))
+            lst = os.path.join(work, "gemini_audio.txt")
+            with open(lst, "w") as f:
+                f.writelines(f"file '{os.path.abspath(w)}'\n" for w in wavs)
+            audio = os.path.join(work, "audio.wav")
+            run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
+                 "-i", lst, "-c", "copy", audio])
+            print(f"Озвучено голосом Gemini по фразам: {len(parts)}")
             return audio, parts
         except Exception as ex:
-            print("Голос Gemini не сработал, пробую Microsoft:", ex)
+            print("Gemini TTS по фразам не сработал, пробую Microsoft:", ex)
     try:
         parts, wavs = speak_all(script, work, "edge")
         print("Озвучено голосом Microsoft")
