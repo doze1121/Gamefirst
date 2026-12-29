@@ -602,7 +602,7 @@ badge: короткая плашка до 14 символов: дата, чис�
     out = bot.ask_llm(prompt)
     m = re.search(r"\{.*\}", out, re.S)
     d = json.loads(m.group(0))
-    clean = {k: re.sub(r"\\s+", " ", str(d.get(k, "")).strip()).upper()
+    clean = {k: re.sub(r"\s+", " ", str(d.get(k, "")).strip()).upper()
              for k in ("top", "hl", "badge")}
     # Ограничиваем длину, чтобы текст не перегружал мобильную обложку.
     clean["top"] = clean["top"][:32]
