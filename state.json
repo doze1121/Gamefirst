@@ -1,9 +1,5 @@
 {
  "ids": [
-  "mm3pS3B8275aBxGDPpiEzQ",
-  "Pkf6SnDa8ec8btzfpSAcLG",
-  "https://www.eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
-  "https://www.rockpapershotgun.com/warhammer-40000-darktides-next-class-is-the-sisters-novitiate-a-group-who-love-staking-and-burning-people-for-the-god-emperor-and-its-out-next-month",
   "https://www.rockpapershotgun.com/conan-the-black-pyramid-shoves-the-titular-barbarian-into-a-very-hades-inspired-action-roguelite-with-the-addition-of-a-few-other-familiar-heroes",
   "https://www.gematsu.com/?p=1088201",
   "https://www.gematsu.com/?p=1088196",
@@ -2999,10 +2995,13 @@
   "https://www.pushsquare.com/#article-211044",
   "https://www.pushsquare.com/#article-211043",
   "https://www.nintendolife.com/#article-209975",
-  "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
+  "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+  "jf46J2rnFjPUrQAmy2EZmj",
+  "LJiSQAy7bUM2eCpXMB9um7",
+  "https://www.pushsquare.com/#article-210740",
+  "QTE3LsiB5gTUAWDHQYPYkA"
  ],
  "titles": [
-  "Гнев Doja Cat",
   "Праздничные планы Доктора Дума",
   "Неожиданные планы на классику BioWare",
   "Победа над картриджами-пустышками",
@@ -3021,7 +3020,8 @@
   "Переливчатый Самус",
   "Любимые игры редакции",
   "Праздничный выбор британцев",
-  "Долгий туман Silent Hill"
+  "Долгий туман Silent Hill",
+  "Любовь вопреки ценнику"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp",
    "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
    "ts": "2026-12-29T15:01:11.963407+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Любовь вопреки ценнику</b>\n\nАвторы PC Gamer тестировали много дорогих ноутбуков, но именно модульный Framework 13 Pro остался главным фаворитом года. Устройство подкупает своей ремонтопригодностью и вниманием к деталям, хотя ценник всё еще кусается.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/dJS3r5FV5hiLk4ko48x79G-1920-80.jpg",
+   "link": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
+   "ts": "2026-12-29T16:30:56.203613+00:00",
    "tries": 0
   }
  ],
