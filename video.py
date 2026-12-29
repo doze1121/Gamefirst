@@ -760,63 +760,6 @@ def notify(text):
                       data={"chat_id": OWNER_ID, "text": text})
 
 
-def main():
-    global FONT_BOLD, FONT_REG
-    state = load_state()
-    now = datetime.now(timezone.utc)
-    slot = "вручную " + now.astimezone(MSK).strftime("%Y-%m-%d %H:%M") if FORCE else due_slot(state, now)
-    if not slot:
-        print("Ролик сейчас не нужен")
-        save_state(state)
-        return
-
-    items = gather(state, now)
-    if not items:
-        print("Нет свежих новостей для ролика")
-        state["done"].append(slot)
-        save_state(state)
-        return
-
-    # одна попытка на слот: при ошибке не повторяем каждые 15 минут
-    state["done"].append(slot)
-    save_state(state)
-
-    ensure_ffmpeg()
-    FONT_BOLD, FONT_REG = find_font(True), find_font(False)
-    item, data = write_script(items)
-    print("Новость для ролика:", item["title"])
-
-    img = load_image(bot.find_image(item["entry"], item["link"])) or placeholder()
-    channel = bot.TG_CHAT if str(bot.TG_CHAT).startswith("@") else ""
-
-    with tempfile.TemporaryDirectory() as work:
-        bg, fg = os.path.join(work, "bg.png"), os.path.join(work, "fg.png")
-        make_background(img, data["screen_title"], channel, bg)
-        make_foreground(img, fg)
-        audio, parts = synthesize(data["script"], work)
-        subs = build_subs(parts, work)
-        total = duration(audio) + 1.0
-        out = os.path.join(work, "short.mp4")
-        render(bg, fg, subs, audio, total, out)
-        print(f"Ролик собран: {total:.1f} с, {os.path.getsize(out) / 1e6:.1f} МБ")
-        cover_path = os.path.join(work, "cover.jpg")
-        try:
-            try:
-                ct = cover_text(data)
-            except Exception as ex:
-                print("Текст обложки от ИИ не получен, беру заголовок:", ex)
-                ct = None
-            make_cover(img, data["screen_title"], channel, cover_path, ct)
-        except Exception as ex:
-            print("Обложка не создана:", ex)
-            cover_path = None
-        sent = send_to_owner(out, data, cover_path)
-
-    state["used"].append(item["id"])
-    save_state(state)
-    if not sent:
-        raise RuntimeError("ролик собран, но не отправлен в Telegram (нажмите Start у бота канала)")
-
 # ====== ВИДЕО ИГРЫ (дополнение) ======
 USE_STEAM_VIDEO = os.getenv("VIDEO_STEAM", "1") == "1"  # брать видео игры из Steam
 
