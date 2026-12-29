@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208832",
-  "https://news.xbox.com/en-us/?p=228151",
-  "https://news.xbox.com/en-us/?p=228128",
-  "https://www.rockpapershotgun.com/have-you-played-deaths-door",
   "6Rn69P2VTNymUA525Zmjeb",
   "SHwTkNpsLi2Vdy43avoA7C",
   "Jx3jwMD8A9MpqZ2DUmVPHf",
@@ -2999,10 +2995,13 @@
   "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
   "https://www.nintendolife.com/#article-210859",
   "A3NyJFYfciFePZPdTmd3Da",
-  "https://www.pushsquare.com/#article-210568"
+  "https://www.pushsquare.com/#article-210568",
+  "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+  "https://www.pushsquare.com/#article-211064",
+  "stRcVFyqAfhorKqg3QqpQX",
+  "https://www.nintendolife.com/#article-211059"
  ],
  "titles": [
-  "Не только рост цен",
   "Мобильный прыжок в фэнтези",
   "Гнев Doja Cat",
   "Праздничные планы Доктора Дума",
@@ -3021,7 +3020,8 @@
   "Pokémon Pokopia на вершине японского топа",
   "Бессмертный файтинг держит удар",
   "Переливчатый Самус",
-  "Любимые игры редакции"
+  "Любимые игры редакции",
+  "Праздничный выбор британцев"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.pushsquare.com/ff90169cfe1ea/1280x720.jpg",
    "link": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
    "ts": "2026-12-29T12:01:20.476379+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Праздничный выбор британцев</b>\n\nВ рождественском чарте Великобритании лидеры прежние — неувядающий GTA 6 и EA Sports FC 27 удерживают первые строчки. Тем временем среди релизов для Nintendo впереди оказалась Nintendo Switch Sports Resort, идеально подошедшая для семейных праздников.\n\n#Nintendo #индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/366e1af44a5c4/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
+   "ts": "2026-12-29T13:30:58.818405+00:00",
    "tries": 0
   }
  ],
