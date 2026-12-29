@@ -257,37 +257,6 @@ def gather(state, now):
     return items[:25]
 
 
-def write_script(items):
-    listing = "\n".join(f"{i}. [{it['source']}] {it['title']} — {it['text']}" for i, it in enumerate(items))
-    prompt = f"""Ты сценарист коротких вертикальных видео (YouTube Shorts, Instagram Reels) для игрового канала «{CHANNEL_NAME}».
-Свежие новости:
-{listing}
-
-1) Выбери ОДНУ новость, которая больше всего зацепит русскоязычных геймеров (громкий анонс, дата релиза, скандал, неожиданный поворот). Не выбирай скидки, гайды, подборки, рекламу.
-2) Напиши закадровый текст на русском своими словами: 45-65 слов, 3-5 коротких предложений, разговорный стиль.
-   Первое предложение — цепляющий крючок. Последнее предложение ровно такое: «Больше новостей — в телеграм-канале «{CHANNEL_NAME}».»
-   Названия игр и компаний пиши так, как их произносят по-русски (например, «Гта шесть», «Сони», «Нинтендо»), без латиницы, цифры — словами.
-   Не выдумывай факты, которых нет в новости.
-3) Короткий заголовок для экрана (до 60 символов, можно латиницей для названий игр).
-4) Название для YouTube (до 90 символов, в конце #Shorts), описание (1-2 предложения) и 5-7 хэштегов.
-
-Ответь ТОЛЬКО JSON без пояснений:
-{{"index": 0, "screen_title": "...", "script": "...", "yt_title": "...", "description": "...", "hashtags": ["#игры", "..."]}}"""
-    out = bot.ask_llm(prompt)
-    m = re.search(r"\{.*\}", out, re.S)
-    if not m:
-        raise RuntimeError("ИИ вернул не JSON: " + out[:200])
-    data = json.loads(m.group(0))
-    idx = int(data.get("index", 0))
-    if not 0 <= idx < len(items):
-        idx = 0
-    for k in ("screen_title", "script", "yt_title"):
-        if not str(data.get(k, "")).strip():
-            raise RuntimeError(f"В ответе ИИ нет поля {k}")
-    return items[idx], data
-
-
-# ====== ОЗВУЧКА ======
 def sentences(text):
     parts = re.split(r"(?<=[.!?…])\s+", text.strip())
     return [p.strip() for p in parts if p.strip()]
@@ -938,37 +907,6 @@ def render_clip(clip, overlay, subs, audio, total, out):
     ])
 
 
-def write_script(items):
-    listing = "\n".join(f"{i}. [{it['source']}] {it['title']} — {it['text']}" for i, it in enumerate(items))
-    prompt = f"""Ты сценарист коротких вертикальных видео (YouTube Shorts, Instagram Reels) для игрового канала «{CHANNEL_NAME}».
-Свежие новости:
-{listing}
-
-1) Выбери ОДНУ новость, которая больше всего зацепит русскоязычных геймеров (громкий анонс, дата релиза, скандал, неожиданный поворот). Не выбирай скидки, гайды, подборки, рекламу.
-2) Напиши закадровый текст на русском своими словами: 45-65 слов, 3-5 коротких предложений, разговорный стиль.
-   Первое предложение — цепляющий крючок. Последнее предложение ровно такое: «Больше новостей — в телеграм-канале «{CHANNEL_NAME}».»
-   Названия игр и компаний пиши так, как их произносят по-русски (например, «Гта шесть», «Сони», «Нинтендо»), без латиницы, цифры — словами.
-   Не выдумывай факты, которых нет в новости.
-3) Короткий заголовок для экрана (до 60 символов, можно латиницей для названий игр).
-4) Название для YouTube (до 90 символов, в конце #Shorts), описание (1-2 предложения) и 5-7 хэштегов.
-5) Официальное английское название ОДНОЙ игры, о которой новость (как в Steam). Если новость не про конкретную игру — пустая строка.
-
-Ответь ТОЛЬКО JSON без пояснений:
-{{"index": 0, "screen_title": "...", "script": "...", "yt_title": "...", "description": "...", "hashtags": ["#игры", "..."], "game_en": "..."}}"""
-    out = bot.ask_llm(prompt)
-    m = re.search(r"\{.*\}", out, re.S)
-    if not m:
-        raise RuntimeError("ИИ вернул не JSON: " + out[:200])
-    data = json.loads(m.group(0))
-    idx = int(data.get("index", 0))
-    if not 0 <= idx < len(items):
-        idx = 0
-    for k in ("screen_title", "script", "yt_title"):
-        if not str(data.get(k, "")).strip():
-            raise RuntimeError(f"В ответе ИИ нет поля {k}")
-    return items[idx], data
-
-
 def main():
     global FONT_BOLD, FONT_REG
     state = load_state()
@@ -1049,20 +987,6 @@ def _tolerant_json_loads(text, *args, **kwargs):
 
 
 json.loads = _tolerant_json_loads
-_write_script_once = write_script
-
-
-def write_script(items):
-    """До трёх попыток получить от ИИ сценарий в правильном виде."""
-    last = None
-    for attempt in range(3):
-        try:
-            return _write_script_once(items)
-        except Exception as ex:
-            last = ex
-            print(f"Сценарий не разобрался (попытка {attempt + 1}):", str(ex)[:150])
-    raise RuntimeError(f"ИИ трижды вернул сценарий с ошибкой: {last}")
-    
 # ====== РАЗНЫЕ ТЕМЫ РОЛИКОВ ======
 # Про одну игру можно делать ролики хоть каждый день,
 # но не про одно и то же событие (те же скриншоты, тот же трейлер) с разных сайтов.
