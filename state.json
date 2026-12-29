@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Бессмертный файтинг держит удар</b>\n\nBandai Namco неожиданно возвращается к поддержке Dragon Ball FighterZ. Несмотря на то, что после релиза Гоку в апреле громких анонсов не было, разработчики уже тизерят новый патч с правками баланса.\n\n#новости\n\n🎮 Первый игровой",
-   "image": "https://images.nintendolife.com/0a37dc1e72fde/1280x720.jpg",
-   "link": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
-   "ts": "2026-12-29T08:31:10.096000+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Переливчатый Самус</b>\n\nПеред грядущим Nintendo Direct в сети показали карту загрузки Metroid Ravenous для Switch 2. Главная фишка карточки — переливающийся линтикулярный арт, который меняет изображение Самус в зависимости от угла наклона.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
    "image": "https://images.nintendolife.com/fc378fc3e9eb7/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-29T11:46:02.264429+00:00",
+ "last_post": "2026-12-29T13:15:43.834983+00:00",
  "published": [
   {
    "ts": "2026-12-21T14:01:09.890622+00:00",
@@ -3477,6 +3470,11 @@
    "ts": "2026-12-29T11:46:02.264429+00:00",
    "title": "Pokémon Pokopia на вершине японского топа",
    "body": "Nintendo подводит итоги 2026 года и делится списком самых скачиваемых игр для Switch 2 в Японии. Первое место занял уютный симулятор жизни Pokémon Pokopia, обогнавший экшен Splatoon Raiders и ремейк Ocarina of Time. В то"
+  },
+  {
+   "ts": "2026-12-29T13:15:43.834983+00:00",
+   "title": "Бессмертный файтинг держит удар",
+   "body": "Bandai Namco неожиданно возвращается к поддержке Dragon Ball FighterZ. Несмотря на то, что после релиза Гоку в апреле громких анонсов не было, разработчики уже тизерят новый патч с правками баланса."
   }
  ],
  "last_digest": "2026-W52"
