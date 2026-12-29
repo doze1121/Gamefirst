@@ -871,7 +871,7 @@ def youtube_gta6_clip(need, work, out):
         video_url = entry.get("webpage_url") or entry.get("url")
         if not video_url and entry.get("id"):
             video_url = "https://www.youtube.com/watch?v=" + str(entry["id"])
-        official_channel = channel_url.endswith("/@rockstargames")
+        official_channel = (channel_url.endswith("/@rockstargames") or channel_url.endswith("/channel/uc6vcwc1raowdbcm0jxr rq3a".replace(" ", "")))
         official_name = uploader == "rockstar games"
         relevant_title = is_gta6(title) and "trailer" in title.lower()
         length = entry.get("duration")
