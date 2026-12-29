@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1088196",
   "https://www.pushsquare.com/#article-209051",
   "https://www.pushsquare.com/#article-208987",
   "https://www.nintendolife.com/#article-209053",
@@ -2999,10 +2998,10 @@
   "https://www.pushsquare.com/#article-210740",
   "QTE3LsiB5gTUAWDHQYPYkA",
   "https://www.gematsu.com/?p=1094691",
-  "https://news.xbox.com/en-us/?p=229662"
+  "https://news.xbox.com/en-us/?p=229662",
+  "2TThPxyTej9wov2348NioW"
  ],
  "titles": [
-  "Неожиданные планы на классику BioWare",
   "Победа над картриджами-пустышками",
   "Сюрприз на пит-стопе Sonic Racing",
   "Sony против собственной инструкции",
@@ -3021,7 +3020,8 @@
   "Праздничный выбор британцев",
   "Долгий туман Silent Hill",
   "Любовь вопреки ценнику",
-  "Красное золото Lunar New Year"
+  "Красное золото Lunar New Year",
+  "Обучение ИИ на данных игроков"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Breaker-Series-Image-b7333c61ca19ab4c9dc5-1024x576.jpg",
    "link": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
    "ts": "2026-12-29T18:01:20.632769+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Обучение ИИ на данных игроков</b>\n\nSony обновила политику конфиденциальности PlayStation. Теперь компания сможет использовать данные пользователей для обучения своих искусственных интеллектов, и отключить эту функцию нельзя.\n\n#индустрия #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-2560-80.jpg",
+   "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+   "ts": "2026-12-29T19:30:57.132251+00:00",
    "tries": 0
   }
  ],
