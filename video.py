@@ -811,7 +811,56 @@ def steam_media(appid):
 
 
 def clip_from_trailer(url, need, out):
-    """Берёт кусок трейлера без звука, пропуская логотипы в начале."""
+    """Собирает короткий ролик из нескольких разных фрагментов трейлера."""
+    try:
+        source_duration = duration(url)
+    except Exception as ex:
+        print("Не удалось определить длительность трейлера, беру обычный фрагмент:", str(ex)[:160])
+        source_duration = 0
+
+    # Первый кадр короче и энергичнее; остальные планы равномерно распределены по трейлеру.
+    shot_count = 4 if need >= 12 else 3
+    first_len = min(2.2, need * 0.18)
+    lengths = [first_len] + [(need - first_len) / (shot_count - 1)] * (shot_count - 1)
+    max_start = max(0.0, source_duration - max(lengths) - 0.25) if source_duration else 0.0
+    fractions = (0.04, 0.34, 0.64, 0.88)[:shot_count]
+    starts = [8.0 + f * max(0.0, max_start - 8.0) for f in fractions] if max_start > 8 else [f * max_start for f in fractions]
+    if not source_duration:
+        starts = [8.0, 0.0, 0.0, 0.0][:shot_count]
+
+    parts = []
+    for i, (start, length) in enumerate(zip(starts, lengths)):
+        if i and source_duration and any(abs(start - prev) < length * 0.7 for prev in starts[:i]):
+            continue
+        segment = os.path.join(os.path.dirname(out), f"trailer_cut_{i}.mp4")
+        cmd = [
+            "ffmpeg", "-y", "-v", "error", "-ss", f"{start:.2f}", "-i", url,
+            "-t", f"{length:.2f}", "-map", "0:v:0",
+            "-vf", "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=30,setsar=1",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an",
+            "-pix_fmt", "yuv420p", segment,
+        ]
+        try:
+            run(cmd)
+            if duration(segment) >= min(length * 0.75, 1.0):
+                parts.append(segment)
+        except Exception as ex:
+            print(f"Фрагмент трейлера {i + 1} пропущен:", str(ex)[:160])
+
+    if len(parts) >= 2:
+        listing = os.path.join(os.path.dirname(out), "trailer_cuts.txt")
+        with open(listing, "w", encoding="utf-8") as f:
+            f.writelines(f"file '{os.path.abspath(p)}'\\n" for p in parts)
+        try:
+            run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
+                 "-i", listing, "-c", "copy", out])
+            if duration(out) >= min(need * 0.65, 8):
+                print(f"Видеоряд: {len(parts)} смены сцен из трейлера")
+                return True
+        except Exception as ex:
+            print("Не удалось склеить сцены, использую один фрагмент:", str(ex)[:160])
+
+    # Надёжный запасной вариант: один фрагмент, как в прежней версии.
     for start in (8, 0):
         cmd = ["ffmpeg", "-y", "-v", "error", "-ss", str(start), "-i", url, "-t", f"{need:.1f}",
                "-map", "0:v:0", "-vf", "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=30,setsar=1",
