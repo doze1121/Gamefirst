@@ -86,33 +86,6 @@ def is_video(link):
     return "youtube.com" in link or "youtu.be" in link
 
 
-def find_image(e, link):
-    for key in ("media_thumbnail", "media_content"):
-        items = e.get(key)
-        if items and items[0].get("url"):
-            return items[0]["url"]
-    for enc in e.get("enclosures", []):
-        if str(enc.get("type", "")).startswith("image"):
-            return enc.get("href")
-    blob = (e.get("summary") or "") + " ".join(
-        c.get("value", "") for c in e.get("content", [])
-    )
-    m = re.search(r'<img[^>]+src="([^"]+)"', blob)
-    if m:
-        return m.group(1)
-    try:
-        page = requests.get(
-            link, timeout=10, headers={"User-Agent": "Mozilla/5.0"}
-        ).text
-        m = re.search(
-            r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', page
-        )
-        if m:
-            return html.unescape(m.group(1))
-    except Exception:
-        pass
-    return None
-
 def meta_image(page):
     """Достаёт большую обложку статьи (og:image / twitter:image) из кода страницы."""
     for prop in ("og:image", "twitter:image"):
@@ -216,26 +189,6 @@ def pick_gemini_model():
                 print("Выбрана модель:", _gemini_model)
                 return _gemini_model
     raise RuntimeError("Не нашёл подходящую модель Gemini")
-
-
-def ask_llm(prompt):
-    if GEMINI_KEY:
-        r = requests.post(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{pick_gemini_model()}:generateContent",
-            headers={"x-goog-api-key": GEMINI_KEY},
-            json={"contents": [{"parts": [{"text": prompt}]}]},
-            timeout=60,
-        )
-        r.raise_for_status()
-        return r.json()["candidates"][0]["content"]["parts"][0]["text"]
-    import anthropic  # нужен только если используется Claude
-
-    msg = anthropic.Anthropic().messages.create(
-        model=CLAUDE_MODEL,
-        max_tokens=500,
-        messages=[{"role": "user", "content": prompt}],
-    )
-    return msg.content[0].text
 
 
 # ====== ОТПРАВКА В TELEGRAM ======
@@ -468,30 +421,6 @@ def maybe_queue_digest(state, now):
     state["last_digest"] = week_id
     print("Дайджест поставлен в очередь")
 
-
-def publish_due(state, now):
-    """Публикует один пост из очереди, если с прошлой публикации прошла пауза."""
-    if not state["queue"]:
-        print("Очередь пуста")
-        return
-    last = state.get("last_post")
-    # допуск 5 минут: расписание GitHub срабатывает не секунда в секунду
-    need = timedelta(minutes=max(POST_INTERVAL_MIN - 5, 0))
-    if last and now - datetime.fromisoformat(last) < need:
-        print("Ещё рано публиковать, в очереди:", len(state["queue"]))
-        return
-    item = state["queue"][0]
-    if send_post(item["post"], item["image"], item.get("link")):
-        state["queue"].pop(0)
-        state["last_post"] = now.isoformat()
-        if not item.get("digest"):
-            title, body = post_parts(item["post"])
-            state["published"].append({"ts": now.isoformat(), "title": title, "body": body})
-        print("Опубликован пост, осталось в очереди:", len(state["queue"]))
-    else:
-        item["tries"] = item.get("tries", 0) + 1
-        if item["tries"] >= 3:
-            state["queue"].pop(0)  # не блокируем очередь из-за проблемного поста
 
 QUIET_START = os.getenv("QUIET_START", "23:30")  # начало тихих часов, по Москве
 QUIET_END = os.getenv("QUIET_END", "08:00")      # конец тихих часов, по Москве
