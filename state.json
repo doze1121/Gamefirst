@@ -1,6 +1,5 @@
 {
  "ids": [
-  "YQwaYh5WMwjYdv2Kd5oqgF",
   "b9gasxygxSoHfriiwtiL4d",
   "V5qdA9bBQVMVzGUNrYDCQg",
   "og6eDFBYEs3LJazQZ6uoBj",
@@ -2999,10 +2998,10 @@
   "398c9723-1eb7-4b03-9eea-54ecc0ce64c6",
   "https://www.nintendolife.com/#article-211037",
   "https://www.nintendolife.com/#article-211036",
-  "https://www.nintendolife.com/#article-211054"
+  "https://www.nintendolife.com/#article-211054",
+  "https://www.nintendolife.com/#article-211052"
  ],
  "titles": [
-  "За кулисами Nintendo",
   "Синий бомбер метит на юбилей",
   "Личный топ Роберта Рэмси",
   "Новый король клавиатур",
@@ -3021,7 +3020,8 @@
   "Наследие Тамриэля",
   "Идеально на один вечер",
   "Идеальная точка для Декстера",
-  "Новый контент для Ивалиса"
+  "Новый контент для Ивалиса",
+  "Pokémon Pokopia на вершине японского топа"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/af18023b04130/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
    "ts": "2026-12-29T05:15:44.991463+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Pokémon Pokopia на вершине японского топа</b>\n\nNintendo подводит итоги 2026 года и делится списком самых скачиваемых игр для Switch 2 в Японии. Первое место занял уютный симулятор жизни Pokémon Pokopia, обогнавший экшен Splatoon Raiders и ремейк Ocarina of Time. В топ-20 также попало немало хитов от сторонних издателей.\n\n#Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/4e25f426968e1/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+   "ts": "2026-12-29T06:45:48.747070+00:00",
    "tries": 0
   }
  ],
