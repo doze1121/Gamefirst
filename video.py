@@ -1189,8 +1189,8 @@ def _script_avoiding(items, avoid):
             raise RuntimeError(f"В ответе ИИ нет поля {k}")
     script = str(data["script"]).strip()
     spoken = sentences(script)
-    word_count = len(re.findall(r"\\S+", script))
-    hook_words = len(re.findall(r"\\S+", spoken[0])) if spoken else 0
+    word_count = len(re.findall(r"\S+", script))
+    hook_words = len(re.findall(r"\S+", spoken[0])) if spoken else 0
     if not 35 <= word_count <= 55:
         raise RuntimeError(f"Сценарий вне целевой длины: {word_count} слов")
     if not 4 <= hook_words <= 9:
