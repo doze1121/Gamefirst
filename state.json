@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Pokémon Pokopia на вершине японского топа</b>\n\nNintendo подводит итоги 2026 года и делится списком самых скачиваемых игр для Switch 2 в Японии. Первое место занял уютный симулятор жизни Pokémon Pokopia, обогнавший экшен Splatoon Raiders и ремейк Ocarina of Time. В топ-20 также попало немало хитов от сторонних издателей.\n\n#Nintendo\n\n🎮 Первый игровой",
-   "image": "https://images.nintendolife.com/4e25f426968e1/1280x720.jpg",
-   "link": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
-   "ts": "2026-12-29T06:45:48.747070+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Бессмертный файтинг держит удар</b>\n\nBandai Namco неожиданно возвращается к поддержке Dragon Ball FighterZ. Несмотря на то, что после релиза Гоку в апреле громких анонсов не было, разработчики уже тизерят новый патч с правками баланса.\n\n#новости\n\n🎮 Первый игровой",
    "image": "https://images.nintendolife.com/0a37dc1e72fde/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
@@ -3046,7 +3039,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-29T10:15:44.346990+00:00",
+ "last_post": "2026-12-29T11:46:02.264429+00:00",
  "published": [
   {
    "ts": "2026-12-21T12:31:01.737170+00:00",
@@ -3477,6 +3470,11 @@
    "ts": "2026-12-29T10:15:44.346990+00:00",
    "title": "Новый контент для Ивалиса",
    "body": "Команда разработчиков Final Fantasy Tactics: The Ivalice Chronicles готовит масштабное обновление для своей тактической RPG. По словам режиссера Кадзутоё Маэхиро, полноценный анонс новых материалов состоится аж в 2027 го"
+  },
+  {
+   "ts": "2026-12-29T11:46:02.264429+00:00",
+   "title": "Pokémon Pokopia на вершине японского топа",
+   "body": "Nintendo подводит итоги 2026 года и делится списком самых скачиваемых игр для Switch 2 в Японии. Первое место занял уютный симулятор жизни Pokémon Pokopia, обогнавший экшен Splatoon Raiders и ремейк Ocarina of Time. В то"
   }
  ],
  "last_digest": "2026-W52"
