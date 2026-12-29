@@ -1,11 +1,5 @@
 {
  "ids": [
-  "6Rn69P2VTNymUA525Zmjeb",
-  "SHwTkNpsLi2Vdy43avoA7C",
-  "Jx3jwMD8A9MpqZ2DUmVPHf",
-  "PH9LSQbTyMRjyiCpiV2WL7",
-  "L9rPwBJ4Zz7ZswTuvwVAUB",
-  "pQvwxmw4qZQUHMJTyCZxGH",
   "mm3pS3B8275aBxGDPpiEzQ",
   "Pkf6SnDa8ec8btzfpSAcLG",
   "https://www.eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
@@ -2999,10 +2993,15 @@
   "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
   "https://www.pushsquare.com/#article-211064",
   "stRcVFyqAfhorKqg3QqpQX",
-  "https://www.nintendolife.com/#article-211059"
+  "https://www.nintendolife.com/#article-211059",
+  "hYaehQim3AbP6HFXgKk6AZ",
+  "https://www.gematsu.com/?p=1078418",
+  "https://www.pushsquare.com/#article-211044",
+  "https://www.pushsquare.com/#article-211043",
+  "https://www.nintendolife.com/#article-209975",
+  "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
  ],
  "titles": [
-  "Мобильный прыжок в фэнтези",
   "Гнев Doja Cat",
   "Праздничные планы Доктора Дума",
   "Неожиданные планы на классику BioWare",
@@ -3021,7 +3020,8 @@
   "Бессмертный файтинг держит удар",
   "Переливчатый Самус",
   "Любимые игры редакции",
-  "Праздничный выбор британцев"
+  "Праздничный выбор британцев",
+  "Долгий туман Silent Hill"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://images.nintendolife.com/366e1af44a5c4/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
    "ts": "2026-12-29T13:30:58.818405+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Долгий туман Silent Hill</b>\n\nKonami не собирается останавливаться на текущих релизах и уже строит масштабные планы на будущее франшизы. Издатель рассчитывает выпустить целые серии новых проектов, а вдобавок обещает вскоре поделиться подробностями о ремейке первой части.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+   "ts": "2026-12-29T15:01:11.963407+00:00",
    "tries": 0
   }
  ],
