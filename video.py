@@ -212,22 +212,33 @@ def make_foreground(img, path):
 
 
 def make_sub(text, path):
+    """Короткая фраза с цветовым акцентом на первом слове для быстрого считывания."""
     im = Image.new("RGBA", (W, SUB_H), (0, 0, 0, 0))
     if text:
         d = ImageDraw.Draw(im)
         fnt, lines = fit_text(d, text, 900, 2, 72, 52)
         lh = int(fnt.size * 1.2)
+        widths = []
+        for line in lines:
+            words = line.split()
+            widths.append(sum(d.textlength(w, font=fnt) for w in words) + max(0, len(words) - 1) * d.textlength(" ", font=fnt))
+        widest = max(widths)
         total = lh * len(lines)
         y0 = (SUB_H - total) // 2
-        widest = max(d.textlength(l, font=fnt) for l in lines)
         d.rounded_rectangle(
             (W / 2 - widest / 2 - 30, y0 - 18, W / 2 + widest / 2 + 30, y0 + total + 10),
             26,
-            fill=(10, 10, 30, 190),
+            fill=(10, 10, 30, 205),
         )
         for i, line in enumerate(lines):
-            d.text((W // 2, y0 + i * lh), line, font=fnt, fill=WHITE, anchor="mt",
-                   stroke_width=3, stroke_fill=(0, 0, 0))
+            words = line.split()
+            x = (W - widths[i]) / 2
+            y = y0 + i * lh
+            for j, word in enumerate(words):
+                color = ACCENT if j == 0 else WHITE
+                d.text((x, y), word, font=fnt, fill=color, anchor="lt",
+                       stroke_width=3, stroke_fill=(0, 0, 0))
+                x += d.textlength(word, font=fnt) + d.textlength(" ", font=fnt)
     im.save(path)
 
 
@@ -1153,10 +1164,12 @@ def _script_avoiding(items, avoid):
 1) Выбери ОДНУ новость, которая больше всего зацепит русскоязычных геймеров (громкий анонс, дата релиза, скандал, неожиданный поворот). Не выбирай скидки, гайды, подборки, рекламу.
    ВАЖНО: не повторяй событие из списка выше (те же скриншоты, тот же трейлер, тот же анонс), даже если о нём пишет другой сайт.
    Про ту же игру выбирать можно, если это действительно новое событие.
-2) Напиши закадровый текст на русском своими словами: 45-65 слов, 3-5 коротких предложений, разговорный стиль.
-   Первое предложение — цепляющий крючок. Последнее предложение ровно такое: «Больше новостей — в телеграм-канале «{CHANNEL_NAME}».»
+2) Напиши закадровый текст на русском: 35-50 слов, 3-4 коротких предложения, разговорно и энергично.
+   ПЕРВЫЕ 1-2 СЕКУНДЫ РЕШАЮТ: первое предложение — хук длиной 4-8 слов. Сразу назови интригу, конфликт, неожиданность или сильную выгоду из новости. Не начинай с «Стало известно», «Компания объявила», «В мире игр» и других канцелярских вступлений. Не обещай того, чего нет в фактах.
+   Дальше — только самое важное: что произошло, почему это важно игрокам и конкретная деталь или последствие. Убирай повторы и вводные фразы.
+   Последнее предложение ровно такое: «Больше новостей — в телеграм-канале «{CHANNEL_NAME}».»
    Названия игр и компаний пиши так, как их произносят по-русски (например, «Гта шесть», «Сони», «Нинтендо»), без латиницы, цифры — словами.
-   Не выдумывай факты, которых нет в новости.
+   Не выдумывай факты, даты, цифры или цитаты, которых нет в новости.
 3) Короткий заголовок для экрана (до 60 символов, можно латиницей для названий игр).
 4) Название для YouTube (до 90 символов, в конце #Shorts), описание (1-2 предложения) и 5-7 хэштегов.
 5) Официальное английское название ОДНОЙ игры, о которой новость (как в Steam). Если новость не про конкретную игру — пустая строка.
@@ -1174,6 +1187,15 @@ def _script_avoiding(items, avoid):
     for k in ("screen_title", "script", "yt_title"):
         if not str(data.get(k, "")).strip():
             raise RuntimeError(f"В ответе ИИ нет поля {k}")
+    script = str(data["script"]).strip()
+    spoken = sentences(script)
+    word_count = len(re.findall(r"\\S+", script))
+    hook_words = len(re.findall(r"\\S+", spoken[0])) if spoken else 0
+    if not 35 <= word_count <= 55:
+        raise RuntimeError(f"Сценарий вне целевой длины: {word_count} слов")
+    if not 4 <= hook_words <= 9:
+        raise RuntimeError(f"Первый хук должен быть коротким (4-9 слов), сейчас: {hook_words}")
+    data["script"] = script
     return items[idx], data
 
 
