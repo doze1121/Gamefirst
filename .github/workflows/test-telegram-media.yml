@@ -19,3 +19,12 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m py_compile bot.py video.py
       - run: python -m unittest -v test_telegram_media
+
+      - name: Preview live news without publishing
+        run: python preview_telegram_media.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: telegram-media-preview
+          path: telegram_preview/
+          retention-days: 7
