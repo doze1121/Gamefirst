@@ -598,7 +598,7 @@ def cover_text(data):
 top: 1-3 слова, верхняя строка (например «НАКОНЕЦ-ТО», «РОCKSTAR СКОПИРОВАЛА»).
 hl: 1-2 слова, главная цепляющая фраза, можно с ?! или ! (например «БЕСПЛАТНОЙ!», «НОВЫЙ РЕКОРД!»). Не длиннее 14 символов в слове.
 badge: короткая плашка до 14 символов: дата, число или процент, которые ЕСТЬ в сценарии (например «11 ДЕКАБРЯ», «-42%»). Если такого нет, пустая строка.
-Русский язык, не выдумывай факты, названия игр можно латиницей. Буквы пиши заглавными."""
+Русский язык. Каждое утверждение должно прямо следовать из сценария. Не подменяй изменение политики обвинением в слежке, утечке или незаконных действиях. Не выдавай слухи и предположения за факты. Не выдумывай даты и цифры. Названия игр можно латиницей. Буквы пиши заглавными."""
     out = bot.ask_llm(prompt)
     m = re.search(r"\{.*\}", out, re.S)
     d = json.loads(m.group(0))
@@ -1085,6 +1085,34 @@ def render_clip(clip, overlay, subs, audio, total, out):
     ])
 
 
+def validate_short(path, expected_duration):
+    """Technical quality gate before delivery."""
+    probe = json.loads(run(["ffprobe", "-v", "error", "-show_streams",
+                            "-show_format", "-of", "json", path]).stdout)
+    streams = probe.get("streams", [])
+    v = next((x for x in streams if x.get("codec_type") == "video"), None)
+    a = next((x for x in streams if x.get("codec_type") == "audio"), None)
+    if not v or not a:
+        raise RuntimeError("QC: отсутствует видео или звук")
+    if (v.get("width"), v.get("height")) != (W, H):
+        raise RuntimeError("QC: неверное разрешение")
+    actual = float(probe["format"]["duration"])
+    if not 3 <= actual <= 180 or abs(actual - expected_duration) > 0.6:
+        raise RuntimeError(f"QC: неожиданная длительность {actual:.2f} с")
+    run(["ffmpeg", "-v", "error", "-xerror", "-i", path, "-map", "0:v:0",
+         "-map", "0:a:0", "-f", "null", "-"])
+    stats = run(["ffmpeg", "-hide_banner", "-i", path, "-vn",
+                 "-af", "volumedetect", "-f", "null", "-"]).stderr
+    peak = re.search(r"max_volume:\s*(-?[\d.]+) dB", stats)
+    mean = re.search(r"mean_volume:\s*(-?[\d.]+) dB", stats)
+    if not peak or not mean or float(peak.group(1)) < -40 or float(mean.group(1)) < -45:
+        raise RuntimeError("QC: отсутствует слышимая озвучка")
+    report = {"duration": round(actual, 2), "width": W, "height": H,
+              "peak_db": float(peak.group(1)), "mean_db": float(mean.group(1))}
+    print("QC_PASS:", json.dumps(report))
+    return report
+
+
 def main():
     global FONT_BOLD, FONT_REG
     state = load_state()
@@ -1143,14 +1171,14 @@ def main():
         if source_video:
             data["source_video_url"] = source_video["url"]
             data["source_video_title"] = source_video["title"]
+        validate_short(out, total)
         sent = send_to_owner(out, data, cover_path)
 
-    state["used"].append(item["id"])
-    save_state(state)
     if not sent:
         raise RuntimeError("ролик собран, но не отправлен в Telegram (нажмите Start у бота канала)")
 
-    # Слот закрываем только после успешной отправки ролика владельцу.
+    # Историю и слот обновляем только после успешной отправки.
+    state["used"].append(item["id"])
     state["done"].append(slot)
     save_state(state)
 
@@ -1241,7 +1269,7 @@ def _script_avoiding(items, avoid, category=""):
    Последнее предложение ровно такое: «Больше новостей — в телеграм-канале «{CHANNEL_NAME}».»
    Названия игр и компаний пиши так, как их произносят по-русски (например, «Гта шесть», «Сони», «Нинтендо»), без латиницы, цифры — словами.
    Не выдумывай факты, даты, цифры или цитаты, которых нет в новости.
-3) Короткий заголовок для экрана (до 60 символов, можно латиницей для названий игр).
+3) Заголовки должны точно отражать источник: не превращай слух в подтверждение, судебное обвинение в доказанный факт, изменение политики в слежку. Короткий заголовок для экрана (до 60 символов, можно латиницей для названий игр).
 4) Название для YouTube (до 90 символов, в конце #Shorts), описание (1-2 предложения) и 5-7 хэштегов.
 5) Официальное английское название ОДНОЙ игры, о которой новость (как в Steam). Если новость не про конкретную игру — пустая строка.
 
