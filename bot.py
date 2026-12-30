@@ -285,6 +285,10 @@ def find_post_media(entry, link, image=None):
                 for attr in ("data-src", "src", "data-lazy-src"):
                     add(attrs.get(attr), "embed")
             elif tag in ("div", "figure", "video-js", "jwplayer", "brightcove-player"):
+                if tag == "figure" and urlsplit(link).hostname in ("www.nintendolife.com", "www.pushsquare.com", "nintendolife.com", "pushsquare.com") and "youtube" in marker.split():
+                    vid = attrs.get("data-videoid") or ""
+                    if re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+                        add("https://www.youtube.com/watch?v=" + vid, "embed")
                 for attr in ("data-video-src", "data-video-url", "data-hls", "data-mp4", "data-stream-url", "data-content-url", "data-file"):
                     add(attrs.get(attr), "video")
             elif tag == "img":
@@ -411,10 +415,7 @@ def upload_article_video(path, text):
 def send_telegram_media(text, image, media=None):
     """Use direct MP4, then article album, then existing photo/text fallback."""
     media = media or {}
-    # Do not silently drop the original embedded video if a direct file is unavailable.
     embeds = media.get("embeds") or []
-    if embeds and embeds[0] not in text:
-        text += '\n\n<a href="' + html.escape(embeds[0], quote=True) + '">Смотреть видео</a>'
     if len(text) <= 1024:
         for url in (media.get("videos") or [])[:2]:
             response = tg("sendVideo", video=url, caption=text, parse_mode="HTML", supports_streaming="true")
@@ -434,6 +435,23 @@ def send_telegram_media(text, image, media=None):
                         return True
                     if response.status_code not in (400, 413, 415):
                         return False
+    # Telegram handles the YouTube preview; never download external embeds.
+    from urllib.parse import urlsplit, parse_qs
+    if embeds:
+        url = embeds[0]
+        p = urlsplit(url)
+        vid = parse_qs(p.query).get("v", [""])[0] if p.path == "/watch" else p.path.rsplit("/", 1)[-1]
+        if p.scheme == "https" and p.hostname in ("www.youtube.com", "youtube.com", "youtu.be", "www.youtube-nocookie.com") and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+            url = "https://www.youtube.com/watch?v=" + vid
+            response = tg("sendMessage", text=text, parse_mode="HTML",
+                          link_preview_options=json.dumps({"is_disabled": False, "url": url, "prefer_large_media": True, "show_above_text": True}))
+            if response.ok:
+                return True
+            if response.status_code not in (400, 413, 415):
+                return False
+        if url not in text:
+            text += '\n\n<a href="' + html.escape(url, quote=True) + '">Смотреть видео</a>'
+    if len(text) <= 1024:
         images = list(dict.fromkeys(([image] if image else []) + (media.get("images") or [])))[:4]
         if len(images) >= 2:
             album = [{"type": "photo", "media": url} for url in images]
