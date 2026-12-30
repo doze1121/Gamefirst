@@ -3025,26 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Новые звезды сцены</b>\n\nМобильный симулятор айдолов StarToU от студии Elementa обзавелся свежим геймплейным трейлером. Авторы показали новую виртуальную группу PH:X, за развитие которой предстоит взяться игрокам. Проект совмещает сюжетную историю и ритм-механики.\n\n#трейлер #анонс\n\n🎮 Первый игровой",
-   "image": "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/12/300130-7d758f35/01_PHX_Members.JPEG?w=360&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=7e0ee5a6c5f6922f2b8c4546c8a34ac0cce62a2792a4a6f611f5c164fab285d3",
-   "link": "https://www.gamespress.com/StarToU-Unveils-New-Idol-Group-PHX-The-Stargazer-Test-Set-for-Mid-Janu",
-   "media": {
-    "videos": [],
-    "streams": [],
-    "embeds": [
-     "https://www.youtube.com/watch?v=zkXyNNMxlU0"
-    ],
-    "images": [
-     "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/12/300130-7d758f35/01_PHX_Members.JPEG?w=360&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=7e0ee5a6c5f6922f2b8c4546c8a34ac0cce62a2792a4a6f611f5c164fab285d3",
-     "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/12/300130-7d758f35/02_PHX_Spiral.PNG?w=600&mode=max&otf=y&quality=90&format=png&bgcolor=transparent&sky=50cb61aca4a7535556fd4dbc146588df5b0b661a326d9e0428b331798a60c0f2",
-     "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/12/300130-7d758f35/03_Scoop_Trainees.PNG?w=600&mode=max&otf=y&quality=90&format=png&bgcolor=transparent&sky=dd75fa1f8cf95411480ada2f13e0b6d3fe84879210dd16b9f127d779333e3e31",
-     "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/12/300130-7d758f35/04_Social_Platform.JPEG?w=600&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=d9422df4835cdb8ef73351f4391b7f9633fc6054f41c785950e1f28eda4458e2"
-    ]
-   },
-   "ts": "2026-12-30T09:46:22.134102+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Охота за скидками</b>\n\nАналитика GAMIVO за 2026 год показала интересную тенденцию: геймеры массово экономят. Почти 79% проданных цифровых ключей стоили дешевле 20 евро, а самым популярным ценовым сегментом стали игры от 5 до 10 евро.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": null,
    "link": "https://www.gamespress.com/GTA-VI-Boosts-the-50-Share-by-30-While-Nearly-4-in-5-Games-Sell-for-Un",
@@ -3073,13 +3053,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-30T12:31:42.009125+00:00",
+ "last_post": "2026-12-30T14:01:45.096344+00:00",
  "published": [
-  {
-   "ts": "2026-12-22T14:01:12.429138+00:00",
-   "title": "Вкусная кибернетика",
-   "body": "Capcom показала необычный кроссовер Pragmata с брендом лапши быстрого приготовления Cup Noodle. Андроид Диана и ее напарник Хью примерили стильные тематические костюмы, превратившись в ходячую рекламу знаменитого супа."
-  },
   {
    "ts": "2026-12-22T15:45:46.505904+00:00",
    "title": "Двойные стандарты от Epic Games",
@@ -3504,6 +3479,11 @@
    "ts": "2026-12-30T12:31:42.009125+00:00",
    "title": "Карта мира Crimson Desert стала еще масштабнее",
    "body": "IGN обновил интерактивный гид по игре, добавив туда все свежие находки и секреты. Полезный инструмент поможет игрокам не заблудиться на просторах Pywel перед релизом."
+  },
+  {
+   "ts": "2026-12-30T14:01:45.096344+00:00",
+   "title": "Новые звезды сцены",
+   "body": "Мобильный симулятор айдолов StarToU от студии Elementa обзавелся свежим геймплейным трейлером. Авторы показали новую виртуальную группу PH:X, за развитие которой предстоит взяться игрокам. Проект совмещает сюжетную истор"
   }
  ],
  "last_digest": "2026-W52"
