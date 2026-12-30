@@ -4,7 +4,7 @@ on:
     branches:
       - gamefirst-2.0/telegram-media
     paths:
-      - '.github/youtube-preview-test-20261230'
+      - '.github/youtube-preview-above-20261230'
 permissions:
   contents: read
 jobs:
@@ -26,9 +26,9 @@ jobs:
           url = "https://www.youtube.com/watch?v=ZZPt34BFNOQ"
           payload = {
               "chat_id": os.environ["TELEGRAM_CHANNEL"],
-              "text": "🧪 ТЕСТ — предпросмотр YouTube в Telegram.\n\nТрейлер Digimon Story Time Stranger: A Hero's Eternal Legacy.\n\n<a href=\"" + url + "\">Смотреть трейлер</a>",
+              "text": "🧪 ТЕСТ — видео над текстом.\n\nВышел сюжетный трейлер дополнения A Hero’s Eternal Legacy для Digimon Story Time Stranger.\n\n🎮 Первый игровой",
               "parse_mode": "HTML",
-              "link_preview_options": {"is_disabled": False, "url": url, "prefer_large_media": True, "show_above_text": False}
+              "link_preview_options": {"is_disabled": False, "url": url, "prefer_large_media": True, "show_above_text": True}
           }
           req = urllib.request.Request("https://api.telegram.org/bot" + os.environ["TELEGRAM_TOKEN"] + "/sendMessage", data=json.dumps(payload).encode(), headers={"Content-Type":"application/json"})
           try:
