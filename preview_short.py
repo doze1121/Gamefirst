@@ -85,6 +85,9 @@ def build_one(item, data, category):
         else:
             video.render(bg, fg, subs, audio, total, out)
 
+        qc = video.validate_short(out, total)
+        with open(f"preview_output/{category}-qc.json", "w", encoding="utf-8") as f:
+            json.dump(qc, f, ensure_ascii=False, indent=2)
         cover_path = os.path.join(work, "cover.jpg")
         try:
             cover_text = video.cover_text(data)
