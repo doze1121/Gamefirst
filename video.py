@@ -34,8 +34,8 @@ LOGO_FILE = "logo.png"  # необязательно: загрузите лог�
 
 MSK = timezone(timedelta(hours=3))
 W, H, FPS = 1080, 1920, 30
-IMG_W, IMG_H, IMG_Y = 1000, 562, 270
-SUB_Y, SUB_H = 1150, 260
+IMG_W, IMG_H, IMG_Y = 1000, 760, 235
+SUB_Y, SUB_H = 1280, 260
 
 BG = (24, 25, 64)
 ACCENT = (46, 211, 198)
@@ -192,7 +192,7 @@ def make_background(img, title, channel_handle, path):
     d.rounded_rectangle((IMG_X - 6, IMG_Y - 6, IMG_X + IMG_W + 5, IMG_Y + IMG_H + 5), 28, fill=ACCENT)
 
     # заголовок
-    fnt, lines = fit_text(d, title, 980, 3, 66, 46)
+    fnt, lines = fit_text(d, title, 980, 2, 66, 46)
     y = IMG_Y + IMG_H + 50
     lh = int(fnt.size * 1.18)
     for line in lines:
@@ -200,8 +200,8 @@ def make_background(img, title, channel_handle, path):
         y += lh
 
     # подвал с призывом
-    d.text((W // 2, 1440), "Больше новостей — в Telegram", font=font(40, False), fill=(210, 214, 255), anchor="mm")
-    d.text((W // 2, 1505), channel_handle or CHANNEL_NAME, font=font(54), fill=ACCENT, anchor="mm")
+    d.text((W // 2, 1570), "Больше новостей — в Telegram", font=font(40, False), fill=(210, 214, 255), anchor="mm")
+    d.text((W // 2, 1630), channel_handle or CHANNEL_NAME, font=font(54), fill=ACCENT, anchor="mm")
     bg.save(path)
 
 
@@ -689,7 +689,7 @@ def make_cover(img, title, channel_handle, path, ct=None):
     hl_layer = hl_layer.rotate(4, resample=Image.BICUBIC, expand=True)
 
     badge_h = 120 if badge else 0
-    bottom = H - 330 - (badge_h + 30 if badge else 0)
+    bottom = H - 570 - (badge_h + 30 if badge else 0)
     hl_y = bottom - hl_layer.height
     base.alpha_composite(hl_layer, ((W - hl_layer.width) // 2, hl_y))
 
@@ -704,7 +704,7 @@ def make_cover(img, title, channel_handle, path, ct=None):
     if badge:
         bf = font(70)
         bw = d.textlength(badge, font=bf) + 110
-        by = H - 330 - badge_h
+        by = H - 570 - badge_h
         d.rounded_rectangle(((W - bw) / 2, by, (W + bw) / 2, by + badge_h), 30,
                             fill=(225, 30, 55), outline=(255, 255, 255), width=6)
         d.text((W / 2, by + badge_h / 2), badge, font=bf, fill=(255, 255, 255), anchor="mm")
@@ -1043,15 +1043,15 @@ def make_overlay(title, channel_handle, path):
     date = datetime.now(MSK).strftime("%d.%m.%Y")
     d.text((W - 40, 155), date, font=font(36, False), fill=(200, 205, 255), anchor="rm")
     d.rounded_rectangle((IMG_X - 6, IMG_Y - 6, IMG_X + IMG_W + 5, IMG_Y + IMG_H + 5), 12, outline=ACCENT, width=8)
-    fnt, lines = fit_text(d, title, 980, 3, 66, 46)
+    fnt, lines = fit_text(d, title, 980, 2, 66, 46)
     y = IMG_Y + IMG_H + 50
     lh = int(fnt.size * 1.18)
     for line in lines:
         d.text((W // 2, y), line, font=fnt, fill=WHITE, anchor="mt", stroke_width=3, stroke_fill=(10, 10, 30))
         y += lh
-    d.text((W // 2, 1440), "Больше новостей — в Telegram", font=font(40, False), fill=(225, 228, 255), anchor="mm",
+    d.text((W // 2, 1570), "Больше новостей — в Telegram", font=font(40, False), fill=(225, 228, 255), anchor="mm",
            stroke_width=2, stroke_fill=(10, 10, 30))
-    d.text((W // 2, 1505), channel_handle or CHANNEL_NAME, font=font(54), fill=ACCENT, anchor="mm",
+    d.text((W // 2, 1630), channel_handle or CHANNEL_NAME, font=font(54), fill=ACCENT, anchor="mm",
            stroke_width=3, stroke_fill=(10, 10, 30))
     ov.save(path)
 
@@ -1221,12 +1221,13 @@ def recent_topics():
     return [t for t in TOPICS if datetime.fromisoformat(t["ts"]) >= border]
 
 
-def _script_avoiding(items, avoid):
+def _script_avoiding(items, avoid, category=""):
     listing = "\n".join(f"{i}. [{it['source']}] {it['title']} — {it['text']}" for i, it in enumerate(items))
     avoid_txt = "\n".join(f"- {t['game'] or '—'}: {t.get('src') or t['title']}" for t in avoid) or "—"
     prompt = f"""Ты сценарист коротких вертикальных видео (YouTube Shorts, Instagram Reels) для игрового канала «{CHANNEL_NAME}».
 Свежие новости:
 {listing}
+Категория теста (если задана, строго соблюдай): {category or "любая"}
 
 Недавно уже вышли ролики про эти события (игра: новость):
 {avoid_txt}
