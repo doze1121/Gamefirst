@@ -327,6 +327,45 @@ def find_post_media(entry, link, image=None):
     return {"videos": videos[:2], "embeds": embeds[:1], "images": images[:4]}
 
 
+def download_article_video(url, directory):
+    """Fetch only the explicitly embedded video, without searching or bypassing access controls."""
+    import subprocess
+    from pathlib import Path
+    from urllib.parse import urlsplit
+    p = urlsplit(url)
+    if p.scheme != "https" or p.hostname not in ("www.youtube.com", "youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com"):
+        return None
+    # Keep original duration and audio; select a small compatible MP4 rendition.
+    command = [
+        "python", "-m", "yt_dlp", "--no-playlist", "--no-progress",
+        "--no-warnings", "--socket-timeout", "10", "--retries", "0",
+        "--extractor-retries", "0", "--max-filesize", "45M",
+        "-f", "b[ext=mp4][height<=720][vcodec^=avc1][acodec^=mp4a]",
+        "-o", str(Path(directory) / "article.%(ext)s"), "--", url
+    ]
+    try:
+        result = subprocess.run(command, capture_output=True, text=True, timeout=60)
+        file = Path(directory) / "article.mp4"
+        if result.returncode or not file.is_file() or not 0 < file.stat().st_size <= 45 * 1024 * 1024:
+            print("Article video unavailable:", (result.stderr or "no compatible file").splitlines()[-1][:250])
+            return None
+        check = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0", str(file)], capture_output=True, text=True, timeout=10)
+        if check.returncode == 0 and check.stdout.strip() == "h264":
+            return str(file)
+    except (OSError, subprocess.TimeoutExpired) as ex:
+        print("Article video unavailable:", type(ex).__name__)
+    return None
+
+
+def upload_article_video(path, text):
+    with open(path, "rb") as file:
+        return requests.post(
+            f"https://api.telegram.org/bot{TG_TOKEN}/sendVideo",
+            data={"chat_id": TG_CHAT, "caption": text, "parse_mode": "HTML", "supports_streaming": "true"},
+            files={"video": ("article.mp4", file, "video/mp4")}, timeout=90,
+        )
+
+
 def send_telegram_media(text, image, media=None):
     """Use direct MP4, then article album, then existing photo/text fallback."""
     media = media or {}
@@ -342,6 +381,16 @@ def send_telegram_media(text, image, media=None):
             # Only definite client rejection allows a fallback; ambiguous errors could duplicate posts.
             if response.status_code not in (400, 413, 415):
                 return False
+        if embeds:
+            import tempfile
+            with tempfile.TemporaryDirectory() as work:
+                video_path = download_article_video(embeds[0], work)
+                if video_path:
+                    response = upload_article_video(video_path, text)
+                    if response.ok:
+                        return True
+                    if response.status_code not in (400, 413, 415):
+                        return False
         images = list(dict.fromkeys(([image] if image else []) + (media.get("images") or [])))[:4]
         if len(images) >= 2:
             album = [{"type": "photo", "media": url} for url in images]
