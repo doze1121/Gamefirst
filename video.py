@@ -1259,7 +1259,7 @@ def _script_avoiding(items, avoid):
             if quoted:
                 if escaped:
                     escaped = False
-                elif ch == "\\\\":
+                elif ch == "\\":
                     escaped = True
                 elif ch == '"' :
                     quoted = False
