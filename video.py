@@ -211,34 +211,32 @@ def make_foreground(img, path):
     fg.save(path)
 
 
-def make_sub(text, path):
-    """Короткая фраза с цветовым акцентом на первом слове для быстрого считывания."""
+def make_sub(text, path, active=-1):
+    """Фиксированная подложка и размер; меняется только цвет слова."""
     im = Image.new("RGBA", (W, SUB_H), (0, 0, 0, 0))
     if text:
         d = ImageDraw.Draw(im)
-        fnt, lines = fit_text(d, text, 900, 2, 72, 52)
-        lh = int(fnt.size * 1.2)
-        widths = []
-        for line in lines:
-            words = line.split()
-            widths.append(sum(d.textlength(w, font=fnt) for w in words) + max(0, len(words) - 1) * d.textlength(" ", font=fnt))
-        widest = max(widths)
-        total = lh * len(lines)
-        y0 = (SUB_H - total) // 2
-        d.rounded_rectangle(
-            (W / 2 - widest / 2 - 30, y0 - 18, W / 2 + widest / 2 + 30, y0 + total + 10),
-            26,
-            fill=(10, 10, 30, 205),
-        )
+        fnt = font(58)
+        lines, line = [], ""
+        for word in text.split():
+            test = (line + " " + word).strip()
+            if line and d.textlength(test, font=fnt) > 880:
+                lines.append(line)
+                line = word
+            else:
+                line = test
+        if line:
+            lines.append(line)
+        d.rounded_rectangle((65, 20, W-65, 220), 26, fill=(10, 10, 30, 205))
+        idx = 0
         for i, line in enumerate(lines):
-            words = line.split()
-            x = (W - widths[i]) / 2
-            y = y0 + i * lh
-            for j, word in enumerate(words):
-                color = ACCENT if j == 0 else WHITE
-                d.text((x, y), word, font=fnt, fill=color, anchor="lt",
-                       stroke_width=3, stroke_fill=(0, 0, 0))
-                x += d.textlength(word, font=fnt) + d.textlength(" ", font=fnt)
+            x = (W - d.textlength(line, font=fnt)) / 2
+            for word in line.split():
+                d.text((x, 43 + i*70), word, font=fnt,
+                       fill=ACCENT if idx == active else WHITE, anchor="lt",
+                       stroke_width=2, stroke_fill=(0, 0, 0))
+                x += d.textlength(word + " ", font=fnt)
+                idx += 1
     im.save(path)
 
 
@@ -316,43 +314,39 @@ def synthesize(script, work):
     return audio, parts
 
 
-def chunks_for(sentence, max_chars=15):
-    """Делит речь на короткие субтитровые фразы, не разрывая слова."""
-    words, out, cur = sentence.split(), [], ""
-    for w in words:
-        test = f"{cur} {w}".strip()
-        if len(test) <= max_chars or not cur:
-            cur = test
-        else:
-            out.append(cur)
-            cur = w
+def chunks_for(sentence, max_chars=46):
+    words, out, cur = sentence.split(), [], []
+    for word in words:
+        if cur and (len(cur) >= 5 or len(" ".join(cur + [word])) > max_chars):
+            out.append(" ".join(cur))
+            cur = []
+        cur.append(word)
     if cur:
-        out.append(cur)
+        out.append(" ".join(cur))
     return out
 
 
 def build_subs(parts, work):
-    """Готовит картинки субтитров и список для ffmpeg (по куску фразы за раз)."""
     blank = os.path.abspath(os.path.join(work, "sub_blank.png"))
     make_sub("", blank)
     lines, n = [], 0
     for sentence, dur in parts:
-        speech = max(dur - 0.18, 0.3)
+        speech = max(dur - 0.18, dur * 0.5)
         pieces = chunks_for(sentence)
-        # Знаки препинания дают небольшую дополнительную паузу перед следующей фразой.
-        weights = [len(p) + (2 if re.search(r"[,;:!?…]$", p) else 0) for p in pieces]
-        total = sum(weights) or 1
-        for p, weight in zip(pieces, weights):
-            png = os.path.join(work, f"sub{n}.png")
-            make_sub(p, png)
-            lines.append(f"file '{os.path.abspath(png)}'\nduration {speech * weight / total:.3f}\n")
-            n += 1
+        total = sum(max(2, len(w)) for p in pieces for w in p.split()) or 1
+        for p in pieces:
+            for j, word in enumerate(p.split()):
+                png = os.path.join(work, f"sub{n}.png")
+                make_sub(p, png, j)
+                lines.append(f"file '{os.path.abspath(png)}'\nduration {speech * max(2, len(word)) / total:.3f}\n")
+                n += 1
         lines.append(f"file '{blank}'\nduration {dur - speech:.3f}\n")
     lines.append(f"file '{blank}'\nduration 1.0\nfile '{blank}'\n")
     lst = os.path.join(work, "subs.txt")
     with open(lst, "w") as f:
         f.writelines(lines)
     return lst
+
 
 async def tts_one(text, path, rate):
     import edge_tts
@@ -513,7 +507,7 @@ def synthesize(script, work):
                 wav = os.path.join(work, f"gemini_norm_{i}.wav")
                 gemini_say(sentence.replace("«", "").replace("»", ""), raw)
                 run(["ffmpeg", "-y", "-v", "error", "-i", raw,
-                     "-af", "silenceremove=start_periods=1:start_threshold=-50dB,apad=pad_dur=0.18",
+                     "-af", "highpass=f=80,lowpass=f=8500,afftdn=nr=8:nf=-45,silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse,afade=t=in:d=0.015,areverse,afade=t=in:d=0.06,areverse,dynaudnorm=f=150:g=7,apad=pad_dur=0.18",
                      "-ar", "44100", "-ac", "1", wav])
                 wavs.append(wav)
                 parts.append((sentence, duration(wav)))
