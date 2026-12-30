@@ -1,6 +1,9 @@
 name: Build Gamefirst Shorts preview
 
 on:
+  push:
+    branches:
+      - "gamefirst-2.0/stability"
   workflow_dispatch:
 
 permissions:
