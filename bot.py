@@ -283,8 +283,8 @@ def find_post_media(entry, link, image=None):
             elif tag == "iframe":
                 for attr in ("data-src", "src", "data-lazy-src"):
                     add(attrs.get(attr), "embed")
-            elif tag in ("div", "figure"):
-                for attr in ("data-video-src", "data-video-url", "data-hls", "data-mp4"):
+            elif tag in ("div", "figure", "video-js", "jwplayer", "brightcove-player"):
+                for attr in ("data-video-src", "data-video-url", "data-hls", "data-mp4", "data-stream-url", "data-content-url", "data-file"):
                     add(attrs.get(attr), "video")
             elif tag == "img":
                 try:
@@ -339,17 +339,14 @@ def find_post_media(entry, link, image=None):
                         if isinstance(obj, dict) and "VideoObject" in str(obj.get("@type", "")):
                             add(obj.get("contentUrl"), "video")
                             add(obj.get("embedUrl"), "embed")
-            # Some CMS place the player inside a promotional wrapper. Restore only
-            # explicit YouTube embeds for articles whose title is about video.
-            if not embeds and re.search(r"trailer|gameplay|footage|video|teaser", str(entry.get("title", "")), re.I):
-                for url in re.findall(r'(?:https:)?//(?:www\.)?youtube(?:-nocookie)?\.com/embed/[A-Za-z0-9_-]{11}', response.text):
-                    add(url, "embed")
+            # Native player URLs inside article content only; do not scan related
+            # stories or arbitrary page-wide recommendations for video.
         except requests.RequestException:
             pass
     return {"videos": videos[:2], "streams": streams[:1], "embeds": embeds[:1], "images": images[:4]}
 
 
-def download_article_video(url, directory):
+def download_article_video(url, directory, native_only=False):
     """Fetch only the explicitly embedded video, without searching or bypassing access controls."""
     import subprocess
     from pathlib import Path
@@ -357,7 +354,10 @@ def download_article_video(url, directory):
     p = urlsplit(url)
     if p.scheme != "https" or not p.hostname or p.username or p.password:
         return None
-    if p.hostname not in ("www.youtube.com", "youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com") and not p.path.lower().endswith(".m3u8"):
+    if p.hostname not in ("www.youtube.com", "youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com") and not p.path.lower().endswith((".m3u8", ".mp4")):
+        return None
+    native = p.path.lower().endswith((".m3u8", ".mp4"))
+    if native_only and not native:
         return None
     # Keep original duration and audio; select a small compatible MP4 rendition.
     command = [
@@ -367,10 +367,27 @@ def download_article_video(url, directory):
         "-f", "b[ext=mp4][height<=720][vcodec^=avc1][acodec^=mp4a]",
         "-o", str(Path(directory) / "article.%(ext)s"), "--", url
     ]
+    if native:
+        # ffmpeg remuxes the public source without changing duration or sound.
+        # Reject encrypted or live HLS rather than bypassing restrictions or truncating.
+        if p.path.lower().endswith(".m3u8"):
+            try:
+                manifest = requests.get(url, timeout=10)
+                manifest.raise_for_status()
+                if not manifest.text.startswith("#EXTM3U") or "#EXT-X-KEY" in manifest.text or "#EXT-X-SESSION-KEY" in manifest.text:
+                    return None
+                if "#EXT-X-ENDLIST" not in manifest.text:
+                    return None  # conservative: finite media playlists only
+            except requests.RequestException:
+                return None
+        command = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-rw_timeout", "10000000",
+                   "-protocol_whitelist", "https,tls,tcp,crypto", "-i", url,
+                   "-map", "0:v:0", "-map", "0:a:0?", "-c", "copy", "-movflags", "+faststart",
+                   "-fs", "47185920", str(Path(directory) / "article.mp4")]
     try:
         result = subprocess.run(command, capture_output=True, text=True, timeout=60)
         file = Path(directory) / "article.mp4"
-        if result.returncode or not file.is_file() or not 0 < file.stat().st_size <= 45 * 1024 * 1024:
+        if result.returncode or not file.is_file() or not 0 < file.stat().st_size < 45 * 1024 * 1024:
             print("Article video unavailable:", (result.stderr or "no compatible file").splitlines()[-1][:250])
             return None
         check = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0", str(file)], capture_output=True, text=True, timeout=10)
@@ -405,11 +422,11 @@ def send_telegram_media(text, image, media=None):
             # Only definite client rejection allows a fallback; ambiguous errors could duplicate posts.
             if response.status_code not in (400, 413, 415):
                 return False
-        candidates = (media.get("streams") or [])[:1] + embeds[:1]
+        candidates = (media.get("streams") or [])[:1]
         if candidates:
             import tempfile
             with tempfile.TemporaryDirectory() as work:
-                video_path = download_article_video(candidates[0], work)
+                video_path = download_article_video(candidates[0], work, native_only=True)
                 if video_path:
                     response = upload_article_video(video_path, text)
                     if response.ok:
