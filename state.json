@@ -1,8 +1,5 @@
 {
  "ids": [
-  "3bbeYPFNcYoUpbh4cSshTf",
-  "https://www.rockpapershotgun.com/slay-the-spire-2s-biggest-beta-patch-yet-adds-its-first-new-early-access-and-foolish-character-two-game-modes-and-more-tweaks-than-you-can-shake-a-stick-at",
-  "https://www.rockpapershotgun.com/cover-your-robot-body-in-magical-fungus-aplenty-and-galavant-across-a-mystical-soulslike-world-in-mycorelic-now-out-in-10",
   "https://www.gematsu.com/?p=1088240",
   "https://www.gematsu.com/?p=1088236",
   "https://www.gematsu.com/?p=1088228",
@@ -2999,10 +2996,12 @@
   "https://www.gamespress.com/New-Guide-Shows-Indie-Developers-How-to-Pitch-Japanese-Gaming-Media",
   "https://www.gamespress.com/Snappuru-a-2003-Japanese-feature-phone-puzzle-game-reborn-on-iPhone-an",
   "https://www.gamespress.com/Dice-Nights-is-available-now-on-Nintendo-Switch",
-  "https://www.gamespress.com/GTA-VI-Boosts-the-50-Share-by-30-While-Nearly-4-in-5-Games-Sell-for-Un"
+  "https://www.gamespress.com/GTA-VI-Boosts-the-50-Share-by-30-While-Nearly-4-in-5-Games-Sell-for-Un",
+  "https://www.nintendolife.com/#article-196012",
+  "https://www.gamespress.com/Revenant-XSparks-Pranav-Venkatesh-Wins-FIDE-World-Rapid-Championship-B",
+  "https://www.pushsquare.com/#article-211083"
  ],
  "titles": [
-  "Планы Bethesda на десятилетие",
   "Сила фанарта и Deadlock",
   "Наследие Тамриэля",
   "Идеально на один вечер",
@@ -3021,7 +3020,8 @@
   "Ударная подготовка к юбилею",
   "Карта мира Crimson Desert стала еще масштабнее",
   "Новые звезды сцены",
-  "Охота за скидками"
+  "Охота за скидками",
+  "Отношения Джейсона и Люсии под угрозой"
  ],
  "queue": [
   {
@@ -3055,6 +3055,21 @@
     "images": []
    },
    "ts": "2026-12-30T11:16:04.116187+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Отношения Джейсона и Люсии под угрозой</b>\n\nВ GTA 6 разработчики усложнили поддержание романтических отношений между главными героями. Теперь за совместные активности начисляются скрытые очки, но стоит персонажам разлучиться, как шкала начинает падать — и это напрямую повлияет на финал игры.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/ea104c207e1dc/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.pushsquare.com/ea104c207e1dc/1280x720.jpg"
+    ]
+   },
+   "ts": "2026-12-30T12:46:04.094640+00:00",
    "tries": 0
   }
  ],
