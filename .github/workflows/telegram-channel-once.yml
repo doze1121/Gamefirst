@@ -4,7 +4,7 @@ on:
     branches:
       - gamefirst-2.0/telegram-media
     paths:
-      - '.github/telegram-test-once-20261230'
+      - '.github/telegram-test-retry-20261230'
 permissions:
   contents: read
 concurrency:
@@ -21,6 +21,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version
       - name: Send four clearly marked technical posts
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
