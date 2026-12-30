@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209045",
   "https://www.nintendolife.com/#article-209034",
   "https://www.eurogamer.net/crimson-desert-ai-pipeline-dokev-2028",
   "5fiYryLyN88ECFApAHNDoQ",
@@ -2999,10 +2998,10 @@
   "2TThPxyTej9wov2348NioW",
   "wb8kEAKD5CMttUAXB2AeFW",
   "https://www.nintendolife.com/#article-211049",
-  "https://www.gematsu.com/?p=1094670"
+  "https://www.gematsu.com/?p=1094670",
+  "https://www.nintendolife.com/#article-211077"
  ],
  "titles": [
-  "Сюрприз на пит-стопе Sonic Racing",
   "Sony против собственной инструкции",
   "Личный топ Стивена Тейлби",
   "Покемоны держат удар",
@@ -3021,7 +3020,8 @@
   "Любовь вопреки ценнику",
   "Красное золото Lunar New Year",
   "Обучение ИИ на данных игроков",
-  "Звезды сцены ждут теста"
+  "Звезды сцены ждут теста",
+  "Ударная подготовка к юбилею"
  ],
  "queue": [
   {
@@ -3036,6 +3036,13 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/StarToU-Test_12-29-26.jpg",
    "link": "https://www.gematsu.com/2026/12/startou-stargazer-test-begins-january-11-2027",
    "ts": "2026-12-30T05:15:47.714815+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Ударная подготовка к юбилею</b>\n\nCapcom планирует начать празднование сороковой годовщины серии Street Fighter задолго до официальной даты в августе. Торжества стартуют сразу после наступления нового года, обещая фанатам множество сюрпризов.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/2426f8e6dcaed/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+   "ts": "2026-12-30T06:45:42.176042+00:00",
    "tries": 0
   }
  ],
