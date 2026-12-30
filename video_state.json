@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-12-03 12:00",
   "2026-12-03 19:00",
   "2026-12-04 12:00",
   "вручную 2026-12-04 14:29",
@@ -59,7 +58,8 @@
   "2026-12-28 12:00",
   "2026-12-28 19:00",
   "2026-12-29 12:00",
-  "2026-12-29 19:00"
+  "2026-12-29 19:00",
+  "2026-12-30 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -204,15 +204,10 @@
   "69b2afd8-9b06-4fb6-8431-6cc2f49f4772",
   "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
   "4a4a6ada-dfc0-4d71-a8c4-d99018d0fbcb",
-  "940fd77f-bb7a-41da-aeb7-ecc7de52191c"
+  "940fd77f-bb7a-41da-aeb7-ecc7de52191c",
+  "2TThPxyTej9wov2348NioW"
  ],
  "topics": [
-  {
-   "ts": "2026-12-12T09:01:21.431277+00:00",
-   "game": "The Witcher 4",
-   "title": "Леди Гага в Witcher 4!",
-   "src": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video"
-  },
   {
    "ts": "2026-12-12T16:01:27.218328+00:00",
    "game": "",
@@ -446,6 +441,12 @@
    "game": "Grand Theft Auto VI",
    "title": "Секреты GTA 6: слив NDA",
    "src": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway"
+  },
+  {
+   "ts": "2026-12-30T09:01:32.192150+00:00",
+   "game": "",
+   "title": "Sony AI собирает данные игроков",
+   "src": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
   }
  ]
 }
