@@ -77,6 +77,8 @@ def build_one(item, data, category):
             work,
             item["title"] + " " + item["text"],
         )
+        if not clip and category != "gta6":
+            clip = video.article_clip(item, total, work)
         print("VIDEO_SOURCE:", source_video, "clip:", bool(clip))
         if clip:
             overlay = os.path.join(work, "overlay.png")
