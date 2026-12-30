@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209034",
   "https://www.eurogamer.net/crimson-desert-ai-pipeline-dokev-2028",
   "5fiYryLyN88ECFApAHNDoQ",
   "mg8EwmCt3K2gDqMQfTiqXj",
@@ -2999,10 +2998,10 @@
   "wb8kEAKD5CMttUAXB2AeFW",
   "https://www.nintendolife.com/#article-211049",
   "https://www.gematsu.com/?p=1094670",
-  "https://www.nintendolife.com/#article-211077"
+  "https://www.nintendolife.com/#article-211077",
+  "fe017560-0b4d-4c09-9301-e949a5a39d16"
  ],
  "titles": [
-  "Sony против собственной инструкции",
   "Личный топ Стивена Тейлби",
   "Покемоны держат удар",
   "Планы Bethesda на десятилетие",
@@ -3021,7 +3020,8 @@
   "Красное золото Lunar New Year",
   "Обучение ИИ на данных игроков",
   "Звезды сцены ждут теста",
-  "Ударная подготовка к юбилею"
+  "Ударная подготовка к юбилею",
+  "Карта мира Crimson Desert стала еще масштабнее"
  ],
  "queue": [
   {
@@ -3037,15 +3037,17 @@
    "link": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
    "ts": "2026-12-30T06:45:42.176042+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Карта мира Crimson Desert стала еще масштабнее</b>\n\nIGN обновил интерактивный гид по игре, добавив туда все свежие находки и секреты. Полезный инструмент поможет игрокам не заблудиться на просторах Pywel перед релизом.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/12/29/crimson-desert-charting-the-unknown-ign-map-guide-1798575030519.jpg",
+   "link": "https://www.ign.com/articles/complete-crimson-deserts-charting-the-unknown-dlc-with-our-updated-map-and-guide",
+   "ts": "2026-12-30T08:15:49.724755+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-30T08:01:05.985902+00:00",
  "published": [
-  {
-   "ts": "2026-12-22T08:01:27.123619+00:00",
-   "title": "Секреты отцов Doom",
-   "body": "Глава id Software Марти Страттон развеял слухи о разработке шутера по вселенной Fallout силами студии. Зато разработчики подтвердили, что в прошлом экспериментировали с концептом новой части Perfect Dark."
-  },
   {
    "ts": "2026-12-22T09:31:19.685732+00:00",
    "title": "Исторический старт и триумф Nintendo",
