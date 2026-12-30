@@ -1,0 +1,1 @@
+Retry authorized channel test after confirmed failure before any send.
