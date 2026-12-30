@@ -71,12 +71,31 @@ class MediaTests(unittest.TestCase):
         self.assertEqual(media["streams"], ["https://cdn.example/video.m3u8"])
         self.assertEqual(media["videos"], [])
 
-    def test_external_embed_stays_link(self):
+    def test_external_embed_preview_above_text(self):
+        import json
         with patch.object(bot, "download_article_video") as download, patch.object(bot, "tg", return_value=response()) as tg:
             self.assertTrue(bot.send_telegram_media("News", "https://news.example/photo.jpg",
                 {"embeds": ["https://www.youtube.com/watch?v=ZZPt34BFNOQ"]}))
         download.assert_not_called()
-        self.assertEqual(tg.call_args.args[0], "sendPhoto")
+        self.assertEqual(tg.call_args.args[0], "sendMessage")
+        self.assertEqual(tg.call_args.kwargs["text"], "News")
+        self.assertEqual(json.loads(tg.call_args.kwargs["link_preview_options"]), {
+            "is_disabled": False, "url": "https://www.youtube.com/watch?v=ZZPt34BFNOQ",
+            "prefer_large_media": True, "show_above_text": True})
+
+    def test_preview_rejected_fallback(self):
+        with patch.object(bot, "tg", side_effect=[response(400), response()]) as tg:
+            self.assertTrue(bot.send_telegram_media("News", "https://news.example/photo.jpg",
+                {"embeds": ["https://www.youtube.com/watch?v=ZZPt34BFNOQ"]}))
+        self.assertEqual([x.args[0] for x in tg.call_args_list], ["sendMessage", "sendPhoto"])
+        self.assertIn("Смотреть видео", tg.call_args.kwargs["caption"])
+
+    def test_article_youtube_figure(self):
+        page = response()
+        page.text = '<article><figure class="youtube with-primis" data-videoid="ZZPt34BFNOQ"></figure><aside><figure class="youtube" data-videoid="8i2vvu-qeBQ"></figure></aside></article>'
+        with patch.object(bot.requests, "get", return_value=page):
+            media = bot.find_post_media({}, "https://www.nintendolife.com/news/example")
+        self.assertEqual(media["embeds"], ["https://www.youtube.com/watch?v=ZZPt34BFNOQ"])
 
     def test_reject_unrelated_download_host(self):
         self.assertIsNone(bot.download_article_video("https://news.example/other", "/tmp"))
