@@ -97,6 +97,20 @@ class MediaTests(unittest.TestCase):
             media = bot.find_post_media({}, "https://www.nintendolife.com/news/example")
         self.assertEqual(media["embeds"], ["https://www.youtube.com/watch?v=ZZPt34BFNOQ"])
 
+    def test_article_body_without_article_tag(self):
+        page = response()
+        page.text = '<main><div class="article-body"><figure class="youtube" data-videoid="ZZPt34BFNOQ"></figure></div><div class="related"><div class="article-body"><figure class="youtube" data-videoid="8i2vvu-qeBQ"></figure></div></div></main>'
+        with patch.object(bot.requests, "get", return_value=page):
+            media = bot.find_post_media({}, "https://www.nintendolife.com/news/example")
+        self.assertEqual(media["embeds"], ["https://www.youtube.com/watch?v=ZZPt34BFNOQ"])
+
+    def test_gematsu_entry_content(self):
+        page = response()
+        page.text = '<div class="entry-content"><iframe src="https://www.youtube.com/embed/OHRt2vSwaGs?feature=oembed"></iframe></div>'
+        with patch.object(bot.requests, "get", return_value=page):
+            media = bot.find_post_media({}, "https://www.gematsu.com/example")
+        self.assertEqual(media["embeds"], ["https://www.youtube.com/watch?v=OHRt2vSwaGs"])
+
     def test_reject_unrelated_download_host(self):
         self.assertIsNone(bot.download_article_video("https://news.example/other", "/tmp"))
 
