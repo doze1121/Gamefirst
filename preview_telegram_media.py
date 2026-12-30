@@ -25,6 +25,17 @@ def main():
             kind = "video" if media["videos"] else "album" if len(images) >= 2 else "photo" if images else "text"
             row = {"source": source, "title": bot.clean(entry.get("title")), "link": link,
                    "format_candidate": kind, "videos": media["videos"], "embeds": media["embeds"], "images": images}
+            if media["embeds"] and not any(x.get("download_attempted") for x in results):
+                import tempfile
+                import shutil
+                with tempfile.TemporaryDirectory() as work:
+                    row["download_attempted"] = True
+                    path = bot.download_article_video(media["embeds"][0], work)
+                    row["download_ok"] = bool(path)
+                    print("EMBED_DOWNLOAD", row["download_ok"])
+                    if path:
+                        shutil.copy2(path, "telegram_preview/article.mp4")
+                        row["local_video"] = "article.mp4"
             results.append(row)
             counts[kind] = counts.get(kind, 0) + 1
             print("MEDIA_PREVIEW", json.dumps(row, ensure_ascii=False))
@@ -35,7 +46,9 @@ def main():
     cards = []
     for item in results:
         media = ""
-        if item["videos"]:
+        if item.get("local_video"):
+            media = '<video controls preload="metadata" src="article.mp4"></video>'
+        elif item["videos"]:
             media = '<video controls preload="none" src="' + escape(item["videos"][0], quote=True) + '"></video>'
         else:
             media = "".join('<img loading="lazy" src="' + escape(u, quote=True) + '">' for u in item["images"])
