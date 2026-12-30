@@ -29,39 +29,41 @@ def get(url):
 def main():
     os.makedirs("telegram_preview", exist_ok=True)
     records = []
-    for home in ["https://www.ign.com/videos", "https://www.pcgamer.com/videos/"]:
+    # Select individual editorial articles from RSS, never tag/archive pages.
+    from datetime import datetime, timezone, timedelta
+    from unittest.mock import patch
+    candidates = bot.collect_candidates({"ids":[]}, set(), datetime.now(timezone.utc)-timedelta(days=14))
+    selected = []
+    for _, source, entry, _ in candidates:
+        url = entry.get("link","")
+        title = entry.get("title","")
+        if not re.search(r"\b(trailer|gameplay|footage|teaser|video)\b", title, re.I):
+            continue
+        if not url.startswith("https://") or re.search(r"/(?:tag|page|category)/",urlsplit(url).path):
+            continue
+        if url not in [x[1] for x in selected]:
+            selected.append((source,url,entry))
+    print("TARGETED_ARTICLES",len(selected))
+    for source,url,entry in selected[:12]:
         try:
+            page = get(url)
             p = Probe()
-            p.feed(get(home))
-            host = urlsplit(home).hostname
-            candidates = []
-            for href in p.links:
-                u = urljoin(home, href)
-                q = urlsplit(u)
-                if q.hostname != host or not re.search(r"/videos/[^/]+|trailer|gameplay|footage", q.path, re.I):
-                    continue
-                u = u.split("#")[0].split("?")[0]
-                if u not in candidates:
-                    candidates.append(u)
-            print("SOURCE_CANDIDATES", home, len(candidates))
-            for url in candidates[:4]:
-                try:
-                    page = get(url)
-                    p = Probe()
-                    p.feed(page)
-                    with __import__("unittest.mock", fromlist=["patch"]).patch.object(bot.requests, "get") as mock_get:
-                        mock_get.return_value.text = page
-                        media = bot.find_post_media({}, url)
-                    # Report only domains and paths, not signed URL query parameters.
-                    urls = re.findall(r'https?://[^"\'<>\s\\]+?\.(?:mp4|m3u8)(?:\?[^"\'<>\s\\]*)?', page.replace("\\/", "/"), re.I)
-                    assets = list(dict.fromkeys(u.split("?")[0] for u in urls))[:12]
-                    record = {"page":url,"media":media,"players":p.players[:12],"asset_candidates":assets}
-                    records.append(record)
-                    print("PLAYER_PROBE", json.dumps(record, ensure_ascii=False))
-                except Exception as ex:
-                    print("SOURCE_ERROR", url, type(ex).__name__)
+            p.feed(page)
+            with patch.object(bot.requests,"get") as mock_get:
+                mock_get.return_value.text = page
+                media = bot.find_post_media(entry,url)
+            # Page-wide assets are diagnostics ONLY, never eligible for publication.
+            urls = re.findall(r'https?://[^"\'<>\s\\]+?\.(?:mp4|m3u8)(?:\?[^"\'<>\s\\]*)?',page.replace("\\/","/"),re.I)
+            assets = list(dict.fromkeys(u.split("?")[0] for u in urls))[:12]
+            record = {"source":source,"title":entry.get("title"),"page":url,"media":media,"players":p.players[:30],"asset_candidates":assets}
+            records.append(record)
+            print("PLAYER_PROBE",json.dumps(record,ensure_ascii=False))
         except Exception as ex:
-            print("SOURCE_ERROR", home, type(ex).__name__)
+            print("SOURCE_ERROR",url,type(ex).__name__)
+    # Identify repeated page-wide assets as possible common site content.
+    from collections import Counter
+    counts = Counter(u for record in records for u in record["asset_candidates"])
+    print("COMMON_ASSETS",json.dumps([u for u,n in counts.items() if n>1]))
     with open("telegram_preview/player-probe.json","w",encoding="utf-8") as f:
         json.dump(records,f,ensure_ascii=False,indent=2)
     print("PROBE_TOTAL",len(records))
