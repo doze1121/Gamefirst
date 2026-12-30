@@ -234,7 +234,7 @@ def find_post_media(entry, link, image=None):
             target = streams
         elif kind in ("video", "embed") and host in ("youtube.com", "www.youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com"):
             from urllib.parse import parse_qs
-            vid = (path.split("/")[-1] if host == "youtu.be" or path.startswith("/embed/") else parse_qs(p.query).get("v", [""])[0])
+            vid = (p.path.split("/")[-1] if host == "youtu.be" or path.startswith("/embed/") else parse_qs(p.query).get("v", [""])[0])
             if host != "player.vimeo.com" and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
                 # Preserve case-sensitive video ID from the original path.
                 vid = p.path.split("/")[-1] if host == "youtu.be" or path.startswith("/embed/") else vid
@@ -264,20 +264,21 @@ def find_post_media(entry, link, image=None):
             # Match block names, not arbitrary substrings such as video-advertisement-player.
             blocked = tag in ("aside", "nav", "footer", "header") or bool(re.search(r"(?:^|[\s_-])(?:related|recommend(?:ed|ations)?|read[-_ ]more|popular|sidebar|advert(?:isement|ising|s)?|sponsor(?:ed)?|newsletter|outbrain|taboola|trending|social[-_ ]share)(?:$|[\s_-])", marker))
             if tag not in self.VOID:
-                self.stack.append((tag, blocked))
-            if blocked or any(flag for _, flag in self.stack):
+                self.stack.append((tag, blocked, bool(re.search(r"(?:^|\s)(?:article[-_]{1,2}(?:body|content)|entry-content|post-content|content-body|articleBody)(?:$|\s)", marker, re.I)) or str(attrs.get("itemprop") or "").lower() == "articlebody"))
+            if blocked or any(flag for _, flag, _ in self.stack):
                 return
             if tag == "meta":
                 prop = attrs.get("property", "").lower()
                 if prop in ("og:video", "og:video:url", "og:video:secure_url"):
                     add(attrs.get("content"), "video")
                 return
-            if not (self.inside or any(t == "article" for t, _ in self.stack)):
+            in_article = self.inside or any(t == "article" or body for t, _, body in self.stack)
+            if not in_article:
                 return
             if tag == "video":
                 for attr in ("src", "data-src", "data-video-src", "data-hls"):
                     add(attrs.get(attr), "video")
-            elif tag == "source" and any(t == "video" for t, _ in self.stack):
+            elif tag == "source" and any(t == "video" for t, _, _ in self.stack):
                 add(attrs.get("src"), "video")
             elif tag == "a":
                 add(attrs.get("href"), "video")
@@ -413,7 +414,7 @@ def upload_article_video(path, text):
 
 
 def send_telegram_media(text, image, media=None):
-    """Use direct MP4, then article album, then existing photo/text fallback."""
+    """Use native video, then YouTube preview, then article album or photo."""
     media = media or {}
     embeds = media.get("embeds") or []
     if len(text) <= 1024:
