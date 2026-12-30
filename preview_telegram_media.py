@@ -24,18 +24,19 @@ def main():
             images = list(dict.fromkeys(([image] if image else []) + media["images"]))[:4]
             kind = "video" if media["videos"] else "album" if len(images) >= 2 else "photo" if images else "text"
             row = {"source": source, "title": bot.clean(entry.get("title")), "link": link,
-                   "format_candidate": kind, "videos": media["videos"], "embeds": media["embeds"], "images": images}
-            if media["embeds"] and not any(x.get("download_attempted") for x in results):
+                   "format_candidate": kind, "videos": media["videos"], "streams": media.get("streams", []), "embeds": media["embeds"], "images": images}
+            if (media["videos"] or media.get("streams")) and not any(x.get("download_attempted") for x in results):
                 import tempfile
                 import shutil
                 with tempfile.TemporaryDirectory() as work:
                     row["download_attempted"] = True
-                    path = bot.download_article_video(media["embeds"][0], work)
+                    path = bot.download_article_video((media["videos"] + media.get("streams", []))[0], work, native_only=True)
                     row["download_ok"] = bool(path)
-                    print("EMBED_DOWNLOAD", row["download_ok"])
+                    print("NATIVE_DOWNLOAD", row["download_ok"])
                     if path:
                         shutil.copy2(path, "telegram_preview/article.mp4")
                         row["local_video"] = "article.mp4"
+                        row["format_candidate"] = kind = "video"
             results.append(row)
             counts[kind] = counts.get(kind, 0) + 1
             print("MEDIA_PREVIEW", json.dumps(row, ensure_ascii=False))
