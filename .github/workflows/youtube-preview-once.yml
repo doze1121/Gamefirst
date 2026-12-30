@@ -1,0 +1,49 @@
+name: One-time YouTube preview test
+on:
+  push:
+    branches:
+      - gamefirst-2.0/telegram-media
+    paths:
+      - '.github/youtube-preview-test-20261230'
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Send one labeled preview test
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.error
+          url = "https://www.youtube.com/watch?v=ZZPt34BFNOQ"
+          payload = {
+              "chat_id": os.environ["TELEGRAM_CHANNEL"],
+              "text": "🧪 ТЕСТ — предпросмотр YouTube в Telegram.\n\nТрейлер Digimon Story Time Stranger: A Hero's Eternal Legacy.\n\n<a href=\"" + url + "\">Смотреть трейлер</a>",
+              "parse_mode": "HTML",
+              "link_preview_options": {"is_disabled": False, "url": url, "prefer_large_media": True, "show_above_text": False}
+          }
+          req = urllib.request.Request("https://api.telegram.org/bot" + os.environ["TELEGRAM_TOKEN"] + "/sendMessage", data=json.dumps(payload).encode(), headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req, timeout=40) as response:
+                  result = json.load(response)
+          except urllib.error.HTTPError as ex:
+              print("PREVIEW_TEST_HTTP", ex.code)
+              raise SystemExit(1)
+          except Exception as ex:
+              print("PREVIEW_TEST_ERROR", type(ex).__name__)
+              raise SystemExit(1)
+          if not result.get("ok"):
+              print("PREVIEW_TEST_REJECTED")
+              raise SystemExit(1)
+          message = result["result"]
+          print("PREVIEW_TEST_OK", message["message_id"])
+          print("PREVIEW_OPTIONS", json.dumps(message.get("link_preview_options", {})))
+          PY
