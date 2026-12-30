@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209122",
-  "JsyZXWA2pzaTqyYzZK2jSD",
-  "https://www.rockpapershotgun.com/wolfenstein-3-and-new-id-software-game-confirmed-as-xbox-boss-somehow-unrelatedly-shouts-about-one-person-soon-wieldling-capabilities-that-once-required-entire-nations",
-  "https://www.nintendolife.com/#article-208988",
-  "https://www.eurogamer.net/call-of-duty-endowment-valor-pack-remembrance-day-veterans",
-  "99W6DhXGzzcZioSi8Bx8hd",
-  "MSABPjHgSxaXJRUrjXD22B",
   "eQCaHhydC593wM8geUTdWQ",
   "https://www.eurogamer.net/rainbow-six-vegas-new-game-ubisoft-spades-report",
   "m5cbYb9CREWScTUyh7c5rK",
@@ -2999,10 +2992,16 @@
   "https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launch-Delayed-to-February-25th",
   "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
   "4Wg2ta9sUDHm6ULeiHfEDZ",
-  "https://www.nintendolife.com/#article-211065"
+  "https://www.nintendolife.com/#article-211065",
+  "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+  "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
+  "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
+  "https://www.pushsquare.com/#article-210591",
+  "https://www.nintendolife.com/#article-210886",
+  "https://news.xbox.com/en-us/?p=228904",
+  "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
  ],
  "titles": [
-  "Идеально на один вечер",
   "Идеальная точка для Декстера",
   "Новый контент для Ивалиса",
   "Pokémon Pokopia на вершине японского топа",
@@ -3021,7 +3020,8 @@
   "Охота за скидками",
   "Отношения Джейсона и Люсии под угрозой",
   "Лучший корпус года",
-  "Главные ожидания Алекса"
+  "Главные ожидания Алекса",
+  "Еще немного полировки для инквизиторов"
  ],
  "queue": [
   {
@@ -3056,15 +3056,25 @@
    },
    "ts": "2026-12-30T15:46:16.476993+00:00",
    "tries": 0
+  },
+  {
+   "post": "<b>Еще немного полировки для инквизиторов</b>\n\nOwlcat Games решили потратить чуть больше времени на доработку Warhammer 40,000: Dark Heresy. Релиз амбициозной ролевой игры сдвигается всего на четыре недели, чтобы команда успела довести проект до идеального состояния.\n\n#релиз #индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp"
+    ]
+   },
+   "ts": "2026-12-30T17:16:03.726495+00:00",
+   "tries": 0
   }
  ],
  "last_post": "2026-12-30T17:12:05.136591+00:00",
  "published": [
-  {
-   "ts": "2026-12-22T17:15:44.418765+00:00",
-   "title": "Лапшичный апокалипсис в Capcom",
-   "body": "Кажется, звание самого абсурдного бесплатного DLC 2026 года уже нашло своего героя. Теперь главная героиня Pragmata по имени Diana может нарядиться в культовый стаканчик Nissin Cup Noodle прямо посреди футуристического э"
-  },
   {
    "ts": "2026-12-22T18:45:45.047431+00:00",
    "title": "Игры оживают на большом экране",
