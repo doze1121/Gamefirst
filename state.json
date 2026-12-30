@@ -1,9 +1,5 @@
 {
  "ids": [
-  "SwzF5Z3SKWHQCLxM5ovPPg",
-  "uj5H89qHVyc84b2iDpUKBj",
-  "UZghoAVFiCW92nW4mVuNtF",
-  "v35ePtoibLLp99D4JukRrE",
   "3bbeYPFNcYoUpbh4cSshTf",
   "https://www.rockpapershotgun.com/slay-the-spire-2s-biggest-beta-patch-yet-adds-its-first-new-early-access-and-foolish-character-two-game-modes-and-more-tweaks-than-you-can-shake-a-stick-at",
   "https://www.rockpapershotgun.com/cover-your-robot-body-in-magical-fungus-aplenty-and-galavant-across-a-mystical-soulslike-world-in-mycorelic-now-out-in-10",
@@ -2999,10 +2995,13 @@
   "https://www.gamespress.com/VRtistry-launches-in-Early-Access-on-Meta-Quest",
   "https://www.gamespress.com/Americana-The-Dead-Years-launches-January-22-with-four-player-online-c",
   "https://www.gamespress.com/Idle-army-builder-Send-More-Squires-launches-January-27-on-Steam-new-t",
-  "https://www.gamespress.com/StarToU-Unveils-New-Idol-Group-PHX-The-Stargazer-Test-Set-for-Mid-Janu"
+  "https://www.gamespress.com/StarToU-Unveils-New-Idol-Group-PHX-The-Stargazer-Test-Set-for-Mid-Janu",
+  "https://www.gamespress.com/New-Guide-Shows-Indie-Developers-How-to-Pitch-Japanese-Gaming-Media",
+  "https://www.gamespress.com/Snappuru-a-2003-Japanese-feature-phone-puzzle-game-reborn-on-iPhone-an",
+  "https://www.gamespress.com/Dice-Nights-is-available-now-on-Nintendo-Switch",
+  "https://www.gamespress.com/GTA-VI-Boosts-the-50-Share-by-30-While-Nearly-4-in-5-Games-Sell-for-Un"
  ],
  "titles": [
-  "Покемоны держат удар",
   "Планы Bethesda на десятилетие",
   "Сила фанарта и Deadlock",
   "Наследие Тамриэля",
@@ -3021,7 +3020,8 @@
   "Звезды сцены ждут теста",
   "Ударная подготовка к юбилею",
   "Карта мира Crimson Desert стала еще масштабнее",
-  "Новые звезды сцены"
+  "Новые звезды сцены",
+  "Охота за скидками"
  ],
  "queue": [
   {
@@ -3049,6 +3049,19 @@
     ]
    },
    "ts": "2026-12-30T09:46:22.134102+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Охота за скидками</b>\n\nАналитика GAMIVO за 2026 год показала интересную тенденцию: геймеры массово экономят. Почти 79% проданных цифровых ключей стоили дешевле 20 евро, а самым популярным ценовым сегментом стали игры от 5 до 10 евро.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": null,
+   "link": "https://www.gamespress.com/GTA-VI-Boosts-the-50-Share-by-30-While-Nearly-4-in-5-Games-Sell-for-Un",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": []
+   },
+   "ts": "2026-12-30T11:16:04.116187+00:00",
    "tries": 0
   }
  ],
