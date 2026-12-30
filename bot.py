@@ -242,38 +242,35 @@ def find_post_media(entry, link, image=None):
             target.append(url)
 
     class Parser(HTMLParser):
+        VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
         def __init__(self, inside=False):
             super().__init__()
-            self.article = int(inside)
-            self.video = 0
+            self.inside = inside
             self.stack = []
-            self.blocked = 0
 
         def handle_starttag(self, tag, attrs):
             attrs = dict(attrs)
             marker = " ".join(str(attrs.get(k) or "") for k in ("class", "id", "role")).lower()
-            blocked = tag in ("aside", "nav", "footer", "header") or bool(re.search(r"related|recommend|read.more|popular|sidebar|advert|sponsor|newsletter|outbrain|taboola|trending|social.share|promo", marker))
-            if tag not in ("area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"):
+            # Match block names, not arbitrary substrings such as video-advertisement-player.
+            blocked = tag in ("aside", "nav", "footer", "header") or bool(re.search(r"(?:^|[\s_-])(?:related|recommend(?:ed|ations)?|read[-_ ]more|popular|sidebar|advert(?:isement|ising|s)?|sponsor(?:ed)?|newsletter|outbrain|taboola|trending|social[-_ ]share)(?:$|[\s_-])", marker))
+            if tag not in self.VOID:
                 self.stack.append((tag, blocked))
-                self.blocked += int(blocked)
-            if self.blocked or blocked:
+            if blocked or any(flag for _, flag in self.stack):
                 return
-            if tag == "article":
-                self.article += 1
             if tag == "meta":
                 prop = attrs.get("property", "").lower()
                 if prop in ("og:video", "og:video:url", "og:video:secure_url"):
                     add(attrs.get("content"), "video")
                 return
-            if not self.article:
+            if not (self.inside or any(t == "article" for t, _ in self.stack)):
                 return
             if tag == "video":
-                self.video += 1
                 add(attrs.get("src"), "video")
-            elif tag == "source" and self.video:
+            elif tag == "source" and any(t == "video" for t, _ in self.stack):
                 add(attrs.get("src"), "video")
             elif tag == "iframe":
-                add(attrs.get("src") or attrs.get("data-src"), "embed")
+                add(attrs.get("data-src") or attrs.get("src"), "embed")
             elif tag == "img":
                 try:
                     if int(attrs.get("width") or 800) < 400 or re.search(r"[-.]\d{2,3}x\d{2,3}\.", str(attrs.get("src") or "")):
@@ -284,18 +281,16 @@ def find_post_media(entry, link, image=None):
                     pass
                 add(attrs.get("data-src") or attrs.get("src"), "image")
 
+        def handle_startendtag(self, tag, attrs):
+            self.handle_starttag(tag, attrs)
+            if tag not in self.VOID:
+                self.handle_endtag(tag)
+
         def handle_endtag(self, tag):
             for i in range(len(self.stack) - 1, -1, -1):
                 if self.stack[i][0] == tag:
-                    self.blocked -= sum(int(flag) for _, flag in self.stack[i:])
                     del self.stack[i:]
                     break
-            if self.blocked:
-                return
-            if tag == "article":
-                self.article = max(0, self.article - 1)
-            elif tag == "video":
-                self.video = max(0, self.video - 1)
 
     add(image, "image")
     if is_video(link):
