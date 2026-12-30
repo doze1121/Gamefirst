@@ -27,6 +27,8 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
       - name: Preview live news without publishing
         run: python preview_telegram_media.py
+      - name: Probe native source players
+        run: python probe_source_players.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
