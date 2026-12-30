@@ -1248,11 +1248,33 @@ def _script_avoiding(items, avoid):
 {{"index": 0, "screen_title": "...", "script": "...", "yt_title": "...", "description": "...", "hashtags": ["#игры", "..."], "game_en": "..."}}"""
     def parse_model_json(raw):
         cleaned = str(raw or "").strip()
-        cleaned = re.sub(r"^\\s*\`\`\`(?:json)?\\s*", "", cleaned, flags=re.I)
-        cleaned = re.sub(r"\\s*\`\`\`$", "", cleaned)
-        start_json, end_json = cleaned.find("{"), cleaned.rfind("}")
-        if start_json < 0 or end_json <= start_json:
+        cleaned = re.sub(r"^\s*\x60\x60\x60(?:json)?\s*", "", cleaned, flags=re.I)
+        cleaned = re.sub(r"\s*\x60\x60\x60$", "", cleaned)
+        start_json = cleaned.find("{")
+        if start_json < 0:
             raise RuntimeError("ИИ вернул не JSON: " + cleaned[:200])
+        depth, quoted, escaped, end_json = 0, False, False, -1
+        for pos in range(start_json, len(cleaned)):
+            ch = cleaned[pos]
+            if quoted:
+                if escaped:
+                    escaped = False
+                elif ch == "\\\\":
+                    escaped = True
+                elif ch == '"' :
+                    quoted = False
+                continue
+            if ch == '"' :
+                quoted = True
+            elif ch == "{":
+                depth += 1
+            elif ch == "}":
+                depth -= 1
+                if depth == 0:
+                    end_json = pos
+                    break
+        if end_json < 0:
+            raise RuntimeError("ИИ вернул обрезанный JSON: " + cleaned[:200])
         return json.loads(cleaned[start_json:end_json + 1])
 
     data = parse_model_json(bot.ask_llm(prompt))
@@ -1262,8 +1284,8 @@ def _script_avoiding(items, avoid):
     for repair in range(2):
         script = str(data.get("script", "")).strip()
         spoken = sentences(script)
-        word_count = len(re.findall(r"\\S+", script))
-        hook_words = len(re.findall(r"\\S+", spoken[0])) if spoken else 0
+        word_count = len(re.findall(r"\S+", script))
+        hook_words = len(re.findall(r"\S+", spoken[0])) if spoken else 0
         if 35 <= word_count <= 55 and 4 <= hook_words <= 9:
             break
         item_for_repair = items[idx]
@@ -1282,8 +1304,8 @@ def _script_avoiding(items, avoid):
             raise RuntimeError(f"В ответе ИИ нет поля {k}")
     script = str(data["script"]).strip()
     spoken = sentences(script)
-    word_count = len(re.findall(r"\\S+", script))
-    hook_words = len(re.findall(r"\\S+", spoken[0])) if spoken else 0
+    word_count = len(re.findall(r"\S+", script))
+    hook_words = len(re.findall(r"\S+", spoken[0])) if spoken else 0
     if not 35 <= word_count <= 55:
         raise RuntimeError(f"Сценарий вне целевой длины после исправления: {word_count} слов")
     if not 4 <= hook_words <= 9:
