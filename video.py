@@ -1403,7 +1403,7 @@ def _script_avoiding(items, avoid, category=""):
             raise RuntimeError("ИИ вернул обрезанный JSON: " + cleaned[:200])
         return json.loads(cleaned[start_json:end_json + 1])
 
-    data = parse_model_json(bot.ask_llm(prompt))
+    data = parse_model_json(bot.ask_llm(prompt, json_mode=True))
     idx = int(data.get("index", 0))
     if not 0 <= idx < len(items):
         idx = 0
