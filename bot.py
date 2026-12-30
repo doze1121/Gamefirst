@@ -472,7 +472,7 @@ def publish_due(state, now):
 GEMINI_FALLBACKS = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"]
 
 
-def ask_llm(prompt):
+def ask_llm(prompt, json_mode=False):
     """Если модель перегружена (503) или упёрлась в лимит (429), ждёт и пробует другие модели."""
     if not GEMINI_KEY:
         import anthropic
@@ -490,7 +490,9 @@ def ask_llm(prompt):
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                     headers={"x-goog-api-key": GEMINI_KEY},
-                    json={"contents": [{"parts": [{"text": prompt}]}]},
+                    json={"contents": [{"parts": [{"text": prompt}]}],
+                          **({"generationConfig": {"responseMimeType": "application/json",
+                                                   "maxOutputTokens": 8192}} if json_mode else {})},
                     timeout=90,
                 )
             except requests.RequestException as ex:
@@ -504,7 +506,26 @@ def ask_llm(prompt):
                 last = f"{model}: нет такой модели"
                 break  # сразу к следующей модели
             r.raise_for_status()
-            return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            if not json_mode:
+                return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            candidates = r.json().get("candidates") or []
+            candidate = candidates[0] if candidates else {}
+            reason = candidate.get("finishReason", "")
+            parts = candidate.get("content", {}).get("parts", [])
+            result = "".join(part.get("text", "") for part in parts if not part.get("thought"))
+            if reason not in ("STOP", "") or not result.strip():
+                last = f"{model}: неполный JSON, finishReason={reason}"
+                print(last)
+                continue
+            try:
+                parsed = json.loads(result)
+                if not isinstance(parsed, dict):
+                    raise ValueError("JSON root is not an object")
+            except (ValueError, TypeError) as ex:
+                last = f"{model}: некорректный JSON: {ex}"
+                print(last)
+                continue
+            return result
     raise RuntimeError(f"Gemini недоступен: {last}")
     
 def main():
