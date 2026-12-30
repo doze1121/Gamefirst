@@ -230,10 +230,10 @@ def make_sub(text, path, active=-1):
         d.rounded_rectangle((65, 20, W-65, 220), 26, fill=(10, 10, 30, 205))
         idx = 0
         for i, line in enumerate(lines):
-            x = (W - d.textlength(line, font=fnt)) / 2
+            x = 100
             for word in line.split():
-                d.text((x, 43 + i*70), word, font=fnt,
-                       fill=ACCENT if idx == active else WHITE, anchor="lt",
+                d.text((x, 95 + i*70), word, font=fnt,
+                       fill=ACCENT if idx == active else WHITE, anchor="ls",
                        stroke_width=2, stroke_fill=(0, 0, 0))
                 x += d.textlength(word + " ", font=fnt)
                 idx += 1
@@ -495,32 +495,24 @@ def gemini_say(text, path):
 
 
 def synthesize(script, work):
-    """Сначала живой голос Gemini, если не вышло — Microsoft, в крайнем случае Piper."""
+    """Цельная озвучка Gemini без стыков между предложениями."""
     if bot.GEMINI_KEY and os.getenv("VIDEO_TTS", "gemini") == "gemini":
         try:
-            # Озвучиваем каждое предложение отдельно: длительность субтитров берём
-            # из реального аудиофайла, а не угадываем по количеству символов.
-            sents = sentences(script)
-            wavs, parts = [], []
-            for i, sentence in enumerate(sents):
-                raw = os.path.join(work, f"gemini_{i}.wav")
-                wav = os.path.join(work, f"gemini_norm_{i}.wav")
-                gemini_say(sentence.replace("«", "").replace("»", ""), raw)
-                run(["ffmpeg", "-y", "-v", "error", "-i", raw,
-                     "-af", "highpass=f=80,lowpass=f=8500,afftdn=nr=8:nf=-45,silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse,afade=t=in:d=0.015,areverse,afade=t=in:d=0.06,areverse,dynaudnorm=f=150:g=7,apad=pad_dur=0.18",
-                     "-ar", "44100", "-ac", "1", wav])
-                wavs.append(wav)
-                parts.append((sentence, duration(wav)))
-            lst = os.path.join(work, "gemini_audio.txt")
-            with open(lst, "w") as f:
-                f.writelines(f"file '{os.path.abspath(w)}'\n" for w in wavs)
+            raw = os.path.join(work, "gemini_full.wav")
             audio = os.path.join(work, "audio.wav")
-            run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
-                 "-i", lst, "-c", "copy", audio])
-            print(f"Озвучено голосом Gemini по фразам: {len(parts)}")
+            gemini_say(script.replace("«", "").replace("»", ""), raw)
+            run(["ffmpeg", "-y", "-v", "error", "-i", raw,
+                 "-af", "highpass=f=80,lowpass=f=8500,afftdn=nr=8:nf=-45,silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,afade=t=in:d=0.08,areverse,apad=pad_dur=0.18",
+                 "-ar", "44100", "-ac", "1", audio])
+            sents = sentences(script)
+            weights = [max(1, len(sentence)) for sentence in sents]
+            total = duration(audio)
+            parts = [(sentence, total * weight / sum(weights))
+                     for sentence, weight in zip(sents, weights)]
+            print("Gemini TTS: цельная озвучка, приблизительные тайминги")
             return audio, parts
         except Exception as ex:
-            print("Gemini TTS по фразам не сработал, пробую Microsoft:", ex)
+            print("Gemini TTS не сработал, пробую Microsoft:", ex)
     try:
         parts, wavs = speak_all(script, work, "edge")
         print("Озвучено голосом Microsoft")
