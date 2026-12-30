@@ -50,11 +50,21 @@ class MediaTests(unittest.TestCase):
         self.assertNotIn("caption", album[1])
 
     def test_embed_link_fallback(self):
-        with patch.object(bot, "tg", return_value=response()) as tg:
+        with patch.object(bot, "download_article_video", return_value=None), patch.object(bot, "tg", return_value=response()) as tg:
             self.assertTrue(bot.send_telegram_media("News", "https://news.example/photo.jpg",
                 {"embeds": ["https://www.youtube.com/embed/example"]}))
         self.assertEqual(tg.call_args.args[0], "sendPhoto")
         self.assertIn("Смотреть видео", tg.call_args.kwargs["caption"])
+
+    def test_embedded_upload(self):
+        with patch.object(bot, "download_article_video", return_value="/tmp/article.mp4") as download, patch.object(bot, "upload_article_video", return_value=response()) as upload, patch.object(bot, "tg") as tg:
+            self.assertTrue(bot.send_telegram_media("News", None, {"embeds": ["https://www.youtube.com/watch?v=ZZPt34BFNOQ"]}))
+        self.assertEqual(download.call_args.args[0], "https://www.youtube.com/watch?v=ZZPt34BFNOQ")
+        upload.assert_called_once()
+        tg.assert_not_called()
+
+    def test_reject_unrelated_download_host(self):
+        self.assertIsNone(bot.download_article_video("https://news.example/other", "/tmp"))
 
     def test_ambiguous_error(self):
         with patch.object(bot, "tg", return_value=response(503)) as tg:
