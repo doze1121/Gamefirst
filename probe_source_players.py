@@ -43,6 +43,19 @@ def main():
             continue
         if url not in [x[1] for x in selected]:
             selected.append((source,url,entry))
+    # Known first-party article with an explicit MP4, used as historical fixture only.
+    selected.insert(0, ("Xbox Wire fixture", "https://news.xbox.com/en-us/2022/10/18/personalize-elite-series-2-controller-xbox-design-lab/amp/", {"title": "Xbox Design Lab video"}))
+    # Evaluate official press RSS separately before adding it to the publishing queue.
+    for source, url in [("Games Press", "https://www.gamespress.com/News/RSS"), ("Xbox Wire", "https://news.xbox.com/en-us/feed/")]:
+        try:
+            feed = bot.feedparser.parse(url)
+            print("PRESS_FEED", source, len(feed.entries))
+            for entry in feed.entries[:4]:
+                link = entry.get("link", "")
+                if link.startswith("https://") and link not in [x[1] for x in selected]:
+                    selected.insert(1, (source, link, entry))
+        except Exception as ex:
+            print("PRESS_FEED_ERROR", source, type(ex).__name__)
     print("TARGETED_ARTICLES",len(selected))
     for source,url,entry in selected[:12]:
         try:
@@ -56,6 +69,12 @@ def main():
             urls = re.findall(r'https?://[^"\'<>\s\\]+?\.(?:mp4|m3u8)(?:\?[^"\'<>\s\\]*)?',page.replace("\\/","/"),re.I)
             assets = list(dict.fromkeys(u.split("?")[0] for u in urls))[:12]
             record = {"source":source,"title":entry.get("title"),"page":url,"media":media,"players":p.players[:30],"asset_candidates":assets}
+            if source == "Xbox Wire fixture":
+                import tempfile
+                with tempfile.TemporaryDirectory() as work:
+                    candidates = media["videos"] + media["streams"]
+                    record["fixture_download_ok"] = bool(candidates and bot.download_article_video(candidates[0], work, native_only=True))
+                    print("OFFICIAL_FIXTURE_DOWNLOAD", record["fixture_download_ok"])
             records.append(record)
             print("PLAYER_PROBE",json.dumps(record,ensure_ascii=False))
         except Exception as ex:
