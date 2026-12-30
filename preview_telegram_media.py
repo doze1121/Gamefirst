@@ -22,7 +22,7 @@ def main():
             image = bot.find_image(entry, link)
             media = bot.find_post_media(entry, link, image)
             images = list(dict.fromkeys(([image] if image else []) + media["images"]))[:4]
-            kind = "video" if media["videos"] else "album" if len(images) >= 2 else "photo" if images else "text"
+            kind = "video" if media["videos"] or media.get("streams") else "youtube-preview" if media["embeds"] else "album" if len(images) >= 2 else "photo" if images else "text"
             row = {"source": source, "title": bot.clean(entry.get("title")), "link": link,
                    "format_candidate": kind, "videos": media["videos"], "streams": media.get("streams", []), "embeds": media["embeds"], "images": images}
             if (media["videos"] or media.get("streams")) and not any(x.get("download_attempted") for x in results):
