@@ -1246,23 +1246,46 @@ def _script_avoiding(items, avoid):
 
 Ответь ТОЛЬКО JSON без пояснений:
 {{"index": 0, "screen_title": "...", "script": "...", "yt_title": "...", "description": "...", "hashtags": ["#игры", "..."], "game_en": "..."}}"""
-    out = bot.ask_llm(prompt)
-    m = re.search(r"\{.*\}", out, re.S)
-    if not m:
-        raise RuntimeError("ИИ вернул не JSON: " + out[:200])
-    data = json.loads(m.group(0))
+    def parse_model_json(raw):
+        cleaned = str(raw or "").strip()
+        cleaned = re.sub(r"^\\s*\`\`\`(?:json)?\\s*", "", cleaned, flags=re.I)
+        cleaned = re.sub(r"\\s*\`\`\`$", "", cleaned)
+        start_json, end_json = cleaned.find("{"), cleaned.rfind("}")
+        if start_json < 0 or end_json <= start_json:
+            raise RuntimeError("ИИ вернул не JSON: " + cleaned[:200])
+        return json.loads(cleaned[start_json:end_json + 1])
+
+    data = parse_model_json(bot.ask_llm(prompt))
     idx = int(data.get("index", 0))
     if not 0 <= idx < len(items):
         idx = 0
+    for repair in range(2):
+        script = str(data.get("script", "")).strip()
+        spoken = sentences(script)
+        word_count = len(re.findall(r"\\S+", script))
+        hook_words = len(re.findall(r"\\S+", spoken[0])) if spoken else 0
+        if 35 <= word_count <= 55 and 4 <= hook_words <= 9:
+            break
+        item_for_repair = items[idx]
+        repair_prompt = f"""Исправь только закадровый текст для YouTube Shorts.
+Новость: {item_for_repair['title']}
+Факты источника: {item_for_repair['text']}
+Текущий текст: {script}
+Нужен русский текст строго 35-50 слов, 3-4 коротких предложения. Первое предложение — хук 4-8 слов. Последнее предложение дословно: «Больше новостей — в телеграм-канале «{CHANNEL_NAME}».»
+Не добавляй фактов, дат, чисел или цитат, которых нет в источнике. Если фактов мало, не выдумывай.
+Верни только JSON-объект с полем script, без Markdown и пояснений."""
+        repaired = parse_model_json(bot.ask_llm(repair_prompt))
+        data["script"] = repaired.get("script", script)
+
     for k in ("screen_title", "script", "yt_title"):
         if not str(data.get(k, "")).strip():
             raise RuntimeError(f"В ответе ИИ нет поля {k}")
     script = str(data["script"]).strip()
     spoken = sentences(script)
-    word_count = len(re.findall(r"\S+", script))
-    hook_words = len(re.findall(r"\S+", spoken[0])) if spoken else 0
+    word_count = len(re.findall(r"\\S+", script))
+    hook_words = len(re.findall(r"\\S+", spoken[0])) if spoken else 0
     if not 35 <= word_count <= 55:
-        raise RuntimeError(f"Сценарий вне целевой длины: {word_count} слов")
+        raise RuntimeError(f"Сценарий вне целевой длины после исправления: {word_count} слов")
     if not 4 <= hook_words <= 9:
         raise RuntimeError(f"Первый хук должен быть коротким (4-9 слов), сейчас: {hook_words}")
     data["script"] = script
