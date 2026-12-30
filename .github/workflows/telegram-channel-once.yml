@@ -1,0 +1,59 @@
+name: One-time Telegram channel media test
+on:
+  push:
+    branches:
+      - gamefirst-2.0/telegram-media
+    paths:
+      - '.github/telegram-test-once-20261230'
+permissions:
+  contents: read
+concurrency:
+  group: telegram-test-once-20261230
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Send four clearly marked technical posts
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+        run: |
+          python - <<'PY'
+          import bot, os, json, subprocess, tempfile
+          from pathlib import Path
+          from contextlib import ExitStack
+          def send(method, data, files=None):
+              try:
+                  r = bot.requests.post("https://api.telegram.org/bot"+bot.TG_TOKEN+"/"+method,
+                      data={"chat_id":bot.TG_CHAT, **data}, files=files, timeout=60)
+              except bot.requests.RequestException:
+                  print("TELEGRAM_TEST",method,"transport error; stop without retry")
+                  raise SystemExit(1)
+              if not r.ok or not r.json().get("ok"):
+                  print("TELEGRAM_TEST",method,"HTTP",r.status_code)
+                  raise SystemExit(1)
+              result = r.json()["result"]
+              print("TELEGRAM_TEST",method,"OK", [x["message_id"] for x in result] if isinstance(result,list) else result["message_id"])
+          with tempfile.TemporaryDirectory() as work:
+              a,b,v = [str(Path(work)/name) for name in ("a.jpg","b.jpg","sample.mp4")]
+              for color,path in [("0x283b65",a),("0x6a367c",b)]:
+                  subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i","color=c="+color+":s=1280x720","-frames:v","1","-threads","1","-y",path],check=True)
+              subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i","testsrc2=size=1280x720:rate=25","-f","lavfi","-i","sine=frequency=440:sample_rate=44100","-t","5","-c:v","libx264","-pix_fmt","yuv420p","-c:a","aac","-af","volume=0.08","-movflags","+faststart","-y",v],check=True)
+              with open(a,"rb") as f:
+                  send("sendPhoto",{"caption":"🧪 ТЕСТ 1/4 — одиночное изображение. Техническая проверка Gamefirst."},{"photo":f})
+              with ExitStack() as stack:
+                  files={"a":stack.enter_context(open(a,"rb")),"b":stack.enter_context(open(b,"rb"))}
+                  send("sendMediaGroup",{"media":json.dumps([{"type":"photo","media":"attach://a","caption":"🧪 ТЕСТ 2/4 — альбом из двух изображений."},{"type":"photo","media":"attach://b"}])},files)
+              with open(a,"rb") as f:
+                  send("sendPhoto",{"caption":"🧪 ТЕСТ 3/4 — изображение и ссылка на трейлер Digimon Story Time Stranger.\n\n<a href=\"https://www.youtube.com/watch?v=ZZPt34BFNOQ\">Смотреть видео</a>","parse_mode":"HTML"},{"photo":f})
+              with open(v,"rb") as f:
+                  send("sendVideo",{"caption":"🧪 ТЕСТ 4/4 — технический MP4, 5 секунд, тестовый звук. Не игровая новость.","supports_streaming":"true"},{"video":("sample.mp4",f,"video/mp4")})
+          PY
