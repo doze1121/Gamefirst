@@ -19,6 +19,7 @@ FEEDS = [
     ("Push Square", "https://www.pushsquare.com/feeds/latest"),
     ("Nintendo Life", "https://www.nintendolife.com/feeds/latest"),
     ("Xbox Wire", "https://news.xbox.com/en-us/feed/"),
+    ("Games Press", "https://www.gamespress.com/News/RSS"),
     # Трейлеры с YouTube: подставьте ID канала (UC...) и уберите #
     # ("IGN Video", "https://www.youtube.com/feeds/videos.xml?channel_id=ID_КАНАЛА"),
 ]
@@ -200,6 +201,270 @@ def tg(method, **data):
     )
 
 
+def find_post_media(entry, link, image=None):
+    """Only explicit media in the RSS entry or article; never search unrelated videos."""
+    from html.parser import HTMLParser
+    from urllib.parse import urljoin, urlsplit
+    videos, embeds, images, streams = [], [], [], []
+    image_keys = set()
+
+    def image_key(url):
+        p = urlsplit(url)
+        path = p.path.lower()
+        # Nintendo Life / Push Square use a stable asset directory.
+        if p.hostname in ("images.nintendolife.com", "images.pushsquare.com"):
+            return p.hostname + "/" + path.split("/")[1]
+        # Future CDN and WordPress use size suffixes for the same image.
+        path = re.sub(r"-\d+x\d+(?=\.[a-z]+$)|-\d{3,5}-\d{2}(?=\.[a-z]+$)", "", path)
+        return p.hostname + path
+
+    def add(raw, kind):
+        if not raw:
+            return
+        url = urljoin(link, html.unescape(str(raw)))
+        p = urlsplit(url)
+        if p.scheme != "https" or not p.hostname or p.username or p.password:
+            return
+        path = p.path.lower()
+        host = p.hostname.lower()
+        target = None
+        if kind == "video" and path.endswith(".mp4"):
+            target = videos
+        elif kind == "video" and path.endswith(".m3u8"):
+            target = streams
+        elif kind in ("video", "embed") and host in ("youtube.com", "www.youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com"):
+            from urllib.parse import parse_qs
+            vid = (p.path.split("/")[-1] if host == "youtu.be" or path.startswith("/embed/") else parse_qs(p.query).get("v", [""])[0])
+            if host != "player.vimeo.com" and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+                # Preserve case-sensitive video ID from the original path.
+                vid = p.path.split("/")[-1] if host == "youtu.be" or path.startswith("/embed/") else vid
+                url = "https://www.youtube.com/watch?v=" + vid
+            target = embeds
+        elif kind == "image" and path.endswith((".jpg", ".jpeg", ".png", ".webp")) and not re.search(r"logo|avatar|icon|sprite|advert|banner|pixel", path):
+            target = images
+        if target is images:
+            key = image_key(url)
+            if key in image_keys:
+                return
+            image_keys.add(key)
+        if target is not None and url not in target:
+            target.append(url)
+
+    class Parser(HTMLParser):
+        VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
+        def __init__(self, inside=False):
+            super().__init__()
+            self.inside = inside
+            self.stack = []
+
+        def handle_starttag(self, tag, attrs):
+            attrs = dict(attrs)
+            marker = " ".join(str(attrs.get(k) or "") for k in ("class", "id", "role")).lower()
+            # Match block names, not arbitrary substrings such as video-advertisement-player.
+            blocked = tag in ("aside", "nav", "footer", "header") or bool(re.search(r"(?:^|[\s_-])(?:related|recommend(?:ed|ations)?|read[-_ ]more|popular|sidebar|advert(?:isement|ising|s)?|sponsor(?:ed)?|newsletter|outbrain|taboola|trending|social[-_ ]share)(?:$|[\s_-])", marker))
+            if tag not in self.VOID:
+                self.stack.append((tag, blocked, bool(re.search(r"(?:^|\s)(?:article[-_]{1,2}(?:body|content)|entry-content|post-content|content-body|articleBody)(?:$|\s)", marker, re.I)) or str(attrs.get("itemprop") or "").lower() == "articlebody"))
+            if blocked or any(flag for _, flag, _ in self.stack):
+                return
+            if tag == "meta":
+                prop = attrs.get("property", "").lower()
+                if prop in ("og:video", "og:video:url", "og:video:secure_url"):
+                    add(attrs.get("content"), "video")
+                return
+            in_article = self.inside or any(t == "article" or body for t, _, body in self.stack)
+            if not in_article:
+                return
+            if tag == "video":
+                for attr in ("src", "data-src", "data-video-src", "data-hls"):
+                    add(attrs.get(attr), "video")
+            elif tag == "source" and any(t == "video" for t, _, _ in self.stack):
+                add(attrs.get("src"), "video")
+            elif tag == "a":
+                add(attrs.get("href"), "video")
+            elif tag == "iframe":
+                for attr in ("data-src", "src", "data-lazy-src"):
+                    add(attrs.get(attr), "embed")
+            elif tag in ("div", "figure", "video-js", "jwplayer", "brightcove-player"):
+                if tag == "figure" and urlsplit(link).hostname in ("www.nintendolife.com", "www.pushsquare.com", "nintendolife.com", "pushsquare.com") and "youtube" in marker.split():
+                    vid = attrs.get("data-videoid") or ""
+                    if re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+                        add("https://www.youtube.com/watch?v=" + vid, "embed")
+                for attr in ("data-video-src", "data-video-url", "data-hls", "data-mp4", "data-stream-url", "data-content-url", "data-file"):
+                    add(attrs.get(attr), "video")
+            elif tag == "img":
+                try:
+                    if int(attrs.get("width") or 800) < 400 or re.search(r"[-.]\d{2,3}x\d{2,3}\.", str(attrs.get("src") or "")):
+                        return
+                    if int(attrs.get("height") or 600) < 220:
+                        return
+                except ValueError:
+                    pass
+                add(attrs.get("data-src") or attrs.get("src"), "image")
+
+        def handle_startendtag(self, tag, attrs):
+            self.handle_starttag(tag, attrs)
+            if tag not in self.VOID:
+                self.handle_endtag(tag)
+
+        def handle_endtag(self, tag):
+            for i in range(len(self.stack) - 1, -1, -1):
+                if self.stack[i][0] == tag:
+                    del self.stack[i:]
+                    break
+
+    add(image, "image")
+    if is_video(link):
+        add(link, "embed")
+    for item in (entry.get("media_content") or []) + (entry.get("enclosures") or []):
+        mime = str(item.get("type") or "")
+        kind = str(item.get("medium") or "")
+        url = item.get("url") or item.get("href")
+        if mime.startswith("video/") or kind == "video":
+            add(url, "video")
+        elif mime.startswith("image/") or kind == "image":
+            add(url, "image")
+    parser = Parser(inside=True)
+    parser.feed((entry.get("summary") or "") + " ".join(c.get("value", "") for c in entry.get("content", [])))
+    if link and not is_video(link):
+        try:
+            response = requests.get(link, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
+            response.raise_for_status()
+            Parser().feed(response.text)
+            # Structured video metadata explicitly associated with the page.
+            for blob in re.findall(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', response.text, re.I | re.S):
+                try:
+                    root = json.loads(blob)
+                except ValueError:
+                    continue
+                nodes = root if isinstance(root, list) else [root]
+                for node in nodes:
+                    if not isinstance(node, dict):
+                        continue
+                    for obj in [node] + (node.get("@graph") or []) + ([node["video"]] if isinstance(node.get("video"), dict) else []):
+                        if isinstance(obj, dict) and "VideoObject" in str(obj.get("@type", "")):
+                            add(obj.get("contentUrl"), "video")
+                            add(obj.get("embedUrl"), "embed")
+            # Native player URLs inside article content only; do not scan related
+            # stories or arbitrary page-wide recommendations for video.
+        except requests.RequestException:
+            pass
+    return {"videos": videos[:2], "streams": streams[:1], "embeds": embeds[:1], "images": images[:4]}
+
+
+def download_article_video(url, directory, native_only=False):
+    """Fetch only the explicitly embedded video, without searching or bypassing access controls."""
+    import subprocess
+    from pathlib import Path
+    from urllib.parse import urlsplit
+    p = urlsplit(url)
+    if p.scheme != "https" or not p.hostname or p.username or p.password:
+        return None
+    if p.hostname not in ("www.youtube.com", "youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com") and not p.path.lower().endswith((".m3u8", ".mp4")):
+        return None
+    native = p.path.lower().endswith((".m3u8", ".mp4"))
+    if native_only and not native:
+        return None
+    # Keep original duration and audio; select a small compatible MP4 rendition.
+    command = [
+        "python", "-m", "yt_dlp", "--no-playlist", "--no-progress",
+        "--no-warnings", "--socket-timeout", "10", "--retries", "0",
+        "--extractor-retries", "0", "--max-filesize", "45M",
+        "-f", "b[ext=mp4][height<=720][vcodec^=avc1][acodec^=mp4a]",
+        "-o", str(Path(directory) / "article.%(ext)s"), "--", url
+    ]
+    if native:
+        # ffmpeg remuxes the public source without changing duration or sound.
+        # Reject encrypted or live HLS rather than bypassing restrictions or truncating.
+        if p.path.lower().endswith(".m3u8"):
+            try:
+                manifest = requests.get(url, timeout=10)
+                manifest.raise_for_status()
+                if not manifest.text.startswith("#EXTM3U") or "#EXT-X-KEY" in manifest.text or "#EXT-X-SESSION-KEY" in manifest.text:
+                    return None
+                if "#EXT-X-ENDLIST" not in manifest.text:
+                    return None  # conservative: finite media playlists only
+            except requests.RequestException:
+                return None
+        command = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-rw_timeout", "10000000",
+                   "-protocol_whitelist", "https,tls,tcp,crypto", "-i", url,
+                   "-map", "0:v:0", "-map", "0:a:0?", "-c", "copy", "-movflags", "+faststart",
+                   "-fs", "47185920", str(Path(directory) / "article.mp4")]
+    try:
+        result = subprocess.run(command, capture_output=True, text=True, timeout=60)
+        file = Path(directory) / "article.mp4"
+        if result.returncode or not file.is_file() or not 0 < file.stat().st_size < 45 * 1024 * 1024:
+            print("Article video unavailable:", (result.stderr or "no compatible file").splitlines()[-1][:250])
+            return None
+        check = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0", str(file)], capture_output=True, text=True, timeout=10)
+        if check.returncode == 0 and check.stdout.strip() == "h264":
+            return str(file)
+    except (OSError, subprocess.TimeoutExpired) as ex:
+        print("Article video unavailable:", type(ex).__name__)
+    return None
+
+
+def upload_article_video(path, text):
+    with open(path, "rb") as file:
+        return requests.post(
+            f"https://api.telegram.org/bot{TG_TOKEN}/sendVideo",
+            data={"chat_id": TG_CHAT, "caption": text, "parse_mode": "HTML", "supports_streaming": "true"},
+            files={"video": ("article.mp4", file, "video/mp4")}, timeout=90,
+        )
+
+
+def send_telegram_media(text, image, media=None):
+    """Use native video, then YouTube preview, then article album or photo."""
+    media = media or {}
+    embeds = media.get("embeds") or []
+    if len(text) <= 1024:
+        for url in (media.get("videos") or [])[:2]:
+            response = tg("sendVideo", video=url, caption=text, parse_mode="HTML", supports_streaming="true")
+            if response.ok:
+                return True
+            # Only definite client rejection allows a fallback; ambiguous errors could duplicate posts.
+            if response.status_code not in (400, 413, 415):
+                return False
+        candidates = (media.get("streams") or [])[:1]
+        if candidates:
+            import tempfile
+            with tempfile.TemporaryDirectory() as work:
+                video_path = download_article_video(candidates[0], work, native_only=True)
+                if video_path:
+                    response = upload_article_video(video_path, text)
+                    if response.ok:
+                        return True
+                    if response.status_code not in (400, 413, 415):
+                        return False
+    # Telegram handles the YouTube preview; never download external embeds.
+    from urllib.parse import urlsplit, parse_qs
+    if embeds:
+        url = embeds[0]
+        p = urlsplit(url)
+        vid = parse_qs(p.query).get("v", [""])[0] if p.path == "/watch" else p.path.rsplit("/", 1)[-1]
+        if p.scheme == "https" and p.hostname in ("www.youtube.com", "youtube.com", "youtu.be", "www.youtube-nocookie.com") and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+            url = "https://www.youtube.com/watch?v=" + vid
+            response = tg("sendMessage", text=text, parse_mode="HTML",
+                          link_preview_options=json.dumps({"is_disabled": False, "url": url, "prefer_large_media": True, "show_above_text": True}))
+            if response.ok:
+                return True
+            if response.status_code not in (400, 413, 415):
+                return False
+        if url not in text:
+            text += '\n\n<a href="' + html.escape(url, quote=True) + '">Смотреть видео</a>'
+    if len(text) <= 1024:
+        images = list(dict.fromkeys(([image] if image else []) + (media.get("images") or [])))[:4]
+        if len(images) >= 2:
+            album = [{"type": "photo", "media": url} for url in images]
+            album[0].update(caption=text, parse_mode="HTML")
+            response = tg("sendMediaGroup", media=json.dumps(album, ensure_ascii=False))
+            if response.ok:
+                return True
+            if response.status_code not in (400, 413, 415):
+                return False
+    return send_telegram(text, image or next(iter(media.get("images") or []), None))
+
+
 def send_telegram(text, image):
     if image and len(text) <= 1024:
         r = tg("sendPhoto", photo=image, caption=text, parse_mode="HTML")
@@ -313,9 +578,9 @@ def send_vk(text, image, link=None):
         return False
 
 
-def send_post(text, image, link=None):
+def send_post(text, image, link=None, media=None):
     """Публикует пост в Telegram, а при успехе дублирует его в группу ВК."""
-    ok = send_telegram(text, image)
+    ok = send_telegram_media(text, image, media)
     if ok:
         send_vk(text, image, link)  # сбой ВК не должен повторять отправку в Telegram
     return ok
@@ -371,7 +636,8 @@ def fill_queue(state, now):
             post += f'\n\n<a href="{html.escape(link, quote=True)}">Смотреть трейлер</a>'
         post += f"\n\n{SIGNATURE}"
         image = None if video else find_image(e, link)
-        state["queue"].append({"post": post, "image": image, "link": link, "ts": now.isoformat(), "tries": 0})
+        media = find_post_media(e, link, image)
+        state["queue"].append({"post": post, "image": image, "link": link, "media": media, "ts": now.isoformat(), "tries": 0})
         state["titles"].append(re.sub(r"<[^>]+>", "", post.split("\n")[0]))
 
 
@@ -456,7 +722,7 @@ def publish_due(state, now):
         print("Ещё рано публиковать, в очереди:", len(state["queue"]))
         return
     item = state["queue"][0]
-    if send_post(item["post"], item["image"], item.get("link")):
+    if send_post(item["post"], item["image"], item.get("link"), item.get("media")):
         state["queue"].pop(0)
         state["last_post"] = now.isoformat()
         if not item.get("digest"):
