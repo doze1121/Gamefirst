@@ -20,6 +20,11 @@ jobs:
       - run: python -m py_compile bot.py video.py
       - run: python -m unittest -v test_telegram_media
 
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
       - name: Preview live news without publishing
         run: python preview_telegram_media.py
       - uses: actions/upload-artifact@v4
