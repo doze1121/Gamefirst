@@ -200,6 +200,119 @@ def tg(method, **data):
     )
 
 
+def find_post_media(entry, link, image=None):
+    """Only explicit media in the RSS entry or article; never search unrelated videos."""
+    from html.parser import HTMLParser
+    from urllib.parse import urljoin, urlsplit
+    videos, embeds, images = [], [], []
+
+    def add(raw, kind):
+        if not raw:
+            return
+        url = urljoin(link, html.unescape(str(raw)))
+        p = urlsplit(url)
+        if p.scheme != "https" or not p.hostname or p.username or p.password:
+            return
+        path = p.path.lower()
+        host = p.hostname.lower()
+        target = None
+        if kind == "video" and path.endswith(".mp4"):
+            target = videos
+        elif kind in ("video", "embed") and host in ("youtube.com", "www.youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com"):
+            target = embeds
+        elif kind == "image" and path.endswith((".jpg", ".jpeg", ".png", ".webp")) and not re.search(r"logo|avatar|icon|sprite|advert|banner|pixel", path):
+            target = images
+        if target is not None and url not in target:
+            target.append(url)
+
+    class Parser(HTMLParser):
+        def __init__(self, inside=False):
+            super().__init__()
+            self.article = int(inside)
+            self.video = 0
+
+        def handle_starttag(self, tag, attrs):
+            attrs = dict(attrs)
+            if tag == "article":
+                self.article += 1
+            if tag == "meta":
+                prop = attrs.get("property", "").lower()
+                if prop in ("og:video", "og:video:url", "og:video:secure_url"):
+                    add(attrs.get("content"), "video")
+                return
+            if not self.article:
+                return
+            if tag == "video":
+                self.video += 1
+                add(attrs.get("src"), "video")
+            elif tag == "source" and self.video:
+                add(attrs.get("src"), "video")
+            elif tag == "iframe":
+                add(attrs.get("src") or attrs.get("data-src"), "embed")
+            elif tag == "img":
+                try:
+                    if int(attrs.get("width") or 800) < 400:
+                        return
+                except ValueError:
+                    pass
+                add(attrs.get("data-src") or attrs.get("src"), "image")
+
+        def handle_endtag(self, tag):
+            if tag == "article":
+                self.article = max(0, self.article - 1)
+            elif tag == "video":
+                self.video = max(0, self.video - 1)
+
+    add(image, "image")
+    if is_video(link):
+        add(link, "embed")
+    for item in (entry.get("media_content") or []) + (entry.get("enclosures") or []):
+        mime = str(item.get("type") or "")
+        kind = str(item.get("medium") or "")
+        url = item.get("url") or item.get("href")
+        if mime.startswith("video/") or kind == "video":
+            add(url, "video")
+        elif mime.startswith("image/") or kind == "image":
+            add(url, "image")
+    parser = Parser(inside=True)
+    parser.feed((entry.get("summary") or "") + " ".join(c.get("value", "") for c in entry.get("content", [])))
+    if link and not is_video(link):
+        try:
+            response = requests.get(link, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
+            response.raise_for_status()
+            Parser().feed(response.text)
+        except requests.RequestException:
+            pass
+    return {"videos": videos[:2], "embeds": embeds[:1], "images": images[:4]}
+
+
+def send_telegram_media(text, image, media=None):
+    """Use direct MP4, then article album, then existing photo/text fallback."""
+    media = media or {}
+    # Do not silently drop the original embedded video if a direct file is unavailable.
+    embeds = media.get("embeds") or []
+    if embeds and embeds[0] not in text:
+        text += '\n\n<a href="' + html.escape(embeds[0], quote=True) + '">Смотреть видео</a>'
+    if len(text) <= 1024:
+        for url in (media.get("videos") or [])[:2]:
+            response = tg("sendVideo", video=url, caption=text, parse_mode="HTML", supports_streaming="true")
+            if response.ok:
+                return True
+            # Only definite client rejection allows a fallback; ambiguous errors could duplicate posts.
+            if response.status_code not in (400, 413, 415):
+                return False
+        images = list(dict.fromkeys(([image] if image else []) + (media.get("images") or [])))[:4]
+        if len(images) >= 2:
+            album = [{"type": "photo", "media": url} for url in images]
+            album[0].update(caption=text, parse_mode="HTML")
+            response = tg("sendMediaGroup", media=json.dumps(album, ensure_ascii=False))
+            if response.ok:
+                return True
+            if response.status_code not in (400, 413, 415):
+                return False
+    return send_telegram(text, image or next(iter(media.get("images") or []), None))
+
+
 def send_telegram(text, image):
     if image and len(text) <= 1024:
         r = tg("sendPhoto", photo=image, caption=text, parse_mode="HTML")
@@ -313,9 +426,9 @@ def send_vk(text, image, link=None):
         return False
 
 
-def send_post(text, image, link=None):
+def send_post(text, image, link=None, media=None):
     """Публикует пост в Telegram, а при успехе дублирует его в группу ВК."""
-    ok = send_telegram(text, image)
+    ok = send_telegram_media(text, image, media)
     if ok:
         send_vk(text, image, link)  # сбой ВК не должен повторять отправку в Telegram
     return ok
@@ -371,7 +484,8 @@ def fill_queue(state, now):
             post += f'\n\n<a href="{html.escape(link, quote=True)}">Смотреть трейлер</a>'
         post += f"\n\n{SIGNATURE}"
         image = None if video else find_image(e, link)
-        state["queue"].append({"post": post, "image": image, "link": link, "ts": now.isoformat(), "tries": 0})
+        media = find_post_media(e, link, image)
+        state["queue"].append({"post": post, "image": image, "link": link, "media": media, "ts": now.isoformat(), "tries": 0})
         state["titles"].append(re.sub(r"<[^>]+>", "", post.split("\n")[0]))
 
 
@@ -456,7 +570,7 @@ def publish_due(state, now):
         print("Ещё рано публиковать, в очереди:", len(state["queue"]))
         return
     item = state["queue"][0]
-    if send_post(item["post"], item["image"], item.get("link")):
+    if send_post(item["post"], item["image"], item.get("link"), item.get("media")):
         state["queue"].pop(0)
         state["last_post"] = now.isoformat()
         if not item.get("digest"):
