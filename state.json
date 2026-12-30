@@ -1,10 +1,5 @@
 {
  "ids": [
-  "eQCaHhydC593wM8geUTdWQ",
-  "https://www.eurogamer.net/rainbow-six-vegas-new-game-ubisoft-spades-report",
-  "m5cbYb9CREWScTUyh7c5rK",
-  "jEQzERmGH4TVroK9NJNiz8",
-  "https://www.rockpapershotgun.com/microsoft-suffer-system-outage-affecting-outlook-teams-and-copilot-exec-says-theres-no-indication-this-is-the-result-of-malicious-or-cyber-activity",
   "https://www.gematsu.com/?p=1088011",
   "https://www.gematsu.com/?p=1088256",
   "https://www.pushsquare.com/#article-208960",
@@ -2999,10 +2994,14 @@
   "https://www.pushsquare.com/#article-210591",
   "https://www.nintendolife.com/#article-210886",
   "https://news.xbox.com/en-us/?p=228904",
-  "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
+  "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+  "7e6d20f2-e2df-4795-843e-0f12a9859d3d",
+  "57a29648-7b56-493a-8ed1-1e92a303a3d5",
+  "76c855eb-a9d4-432e-a3e3-18a1f96b8399",
+  "CjSriPBfK5ZWxGNi9GAAK",
+  "https://www.gamespress.com/Uruguayan-historical-RTS-Byzen-Embers-of-Revolution-takes-3rd-place-in"
  ],
  "titles": [
-  "Идеальная точка для Декстера",
   "Новый контент для Ивалиса",
   "Pokémon Pokopia на вершине японского топа",
   "Бессмертный файтинг держит удар",
@@ -3021,7 +3020,8 @@
   "Отношения Джейсона и Люсии под угрозой",
   "Лучший корпус года",
   "Главные ожидания Алекса",
-  "Еще немного полировки для инквизиторов"
+  "Еще немного полировки для инквизиторов",
+  "Угольки южноамериканской революции"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2026-12-30T17:16:03.726495+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Угольки южноамериканской революции</b>\n\nСтратегия в реальном времени Byzen: Embers of Revolution от разработчиков из Уругвая неожиданно ворвалась в топ ожидаемых проектов по версии IndieDB. Игра погрузит геймеров в драматичные войны за независимость Южной Америки.\n\n#новости #индустрия\n\n🎮 Первый игровой",
+   "image": null,
+   "link": "https://www.gamespress.com/Uruguayan-historical-RTS-Byzen-Embers-of-Revolution-takes-3rd-place-in",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [
+     "https://www.youtube.com/watch?v=ElXwT7PzsL8"
+    ],
+    "images": []
+   },
+   "ts": "2026-12-30T19:01:47.260526+00:00",
    "tries": 0
   }
  ],
