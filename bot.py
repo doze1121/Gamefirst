@@ -205,6 +205,17 @@ def find_post_media(entry, link, image=None):
     from html.parser import HTMLParser
     from urllib.parse import urljoin, urlsplit
     videos, embeds, images = [], [], []
+    image_keys = set()
+
+    def image_key(url):
+        p = urlsplit(url)
+        path = p.path.lower()
+        # Nintendo Life / Push Square use a stable asset directory.
+        if p.hostname in ("images.nintendolife.com", "images.pushsquare.com"):
+            return p.hostname + "/" + path.split("/")[1]
+        # Future CDN and WordPress use size suffixes for the same image.
+        path = re.sub(r"-\d+x\d+(?=\.[a-z]+$)|-\d{3,5}-\d{2}(?=\.[a-z]+$)", "", path)
+        return p.hostname + path
 
     def add(raw, kind):
         if not raw:
@@ -222,6 +233,11 @@ def find_post_media(entry, link, image=None):
             target = embeds
         elif kind == "image" and path.endswith((".jpg", ".jpeg", ".png", ".webp")) and not re.search(r"logo|avatar|icon|sprite|advert|banner|pixel", path):
             target = images
+        if target is images:
+            key = image_key(url)
+            if key in image_keys:
+                return
+            image_keys.add(key)
         if target is not None and url not in target:
             target.append(url)
 
@@ -230,9 +246,18 @@ def find_post_media(entry, link, image=None):
             super().__init__()
             self.article = int(inside)
             self.video = 0
+            self.stack = []
+            self.blocked = 0
 
         def handle_starttag(self, tag, attrs):
             attrs = dict(attrs)
+            marker = " ".join(str(attrs.get(k) or "") for k in ("class", "id", "role")).lower()
+            blocked = tag in ("aside", "nav", "footer", "header") or bool(re.search(r"related|recommend|read.more|popular|sidebar|advert|sponsor|newsletter|outbrain|taboola|trending|social.share|promo", marker))
+            if tag not in ("area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"):
+                self.stack.append((tag, blocked))
+                self.blocked += int(blocked)
+            if self.blocked or blocked:
+                return
             if tag == "article":
                 self.article += 1
             if tag == "meta":
@@ -251,13 +276,22 @@ def find_post_media(entry, link, image=None):
                 add(attrs.get("src") or attrs.get("data-src"), "embed")
             elif tag == "img":
                 try:
-                    if int(attrs.get("width") or 800) < 400:
+                    if int(attrs.get("width") or 800) < 400 or re.search(r"[-.]\d{2,3}x\d{2,3}\.", str(attrs.get("src") or "")):
+                        return
+                    if int(attrs.get("height") or 600) < 220:
                         return
                 except ValueError:
                     pass
                 add(attrs.get("data-src") or attrs.get("src"), "image")
 
         def handle_endtag(self, tag):
+            for i in range(len(self.stack) - 1, -1, -1):
+                if self.stack[i][0] == tag:
+                    self.blocked -= sum(int(flag) for _, flag in self.stack[i:])
+                    del self.stack[i:]
+                    break
+            if self.blocked:
+                return
             if tag == "article":
                 self.article = max(0, self.article - 1)
             elif tag == "video":
