@@ -1,16 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1088240",
-  "https://www.gematsu.com/?p=1088236",
-  "https://www.gematsu.com/?p=1088228",
-  "https://www.gematsu.com/?p=1088000",
-  "https://www.gematsu.com/?p=1088056",
-  "https://www.gematsu.com/?p=1088221",
-  "https://www.gematsu.com/?p=1088213",
-  "https://www.pushsquare.com/#article-209064",
-  "https://www.pushsquare.com/#article-209061",
-  "https://www.pushsquare.com/#article-209058",
-  "https://www.nintendolife.com/#article-209066",
   "https://www.nintendolife.com/#article-209065",
   "https://news.xbox.com/en-us/?p=228210",
   "https://news.xbox.com/en-us/?p=228205",
@@ -2999,10 +2988,20 @@
   "https://www.gamespress.com/GTA-VI-Boosts-the-50-Share-by-30-While-Nearly-4-in-5-Games-Sell-for-Un",
   "https://www.nintendolife.com/#article-196012",
   "https://www.gamespress.com/Revenant-XSparks-Pranav-Venkatesh-Wins-FIDE-World-Rapid-Championship-B",
-  "https://www.pushsquare.com/#article-211083"
+  "https://www.pushsquare.com/#article-211083",
+  "qR7RfvRFudKr9u9HsgboR6",
+  "AsU9382UDRyjz4mkFtL2FF",
+  "https://www.gematsu.com/?p=1094666",
+  "https://www.nintendolife.com/#article-211063",
+  "https://www.gamespress.com/Puzzle-Dragons-Brews-Up-a-Collaboration-With-The-Apothecary-Diaries",
+  "https://www.gamespress.com/Arknights-Endfield-Version-20-Takes-Players-Aboard-the-Iconic-Rhodes-I",
+  "https://www.gamespress.com/Monster-Taming-RPG-Dokimon-Quest-II-Announces-Free-One-Hour-Demo-Along",
+  "https://www.gamespress.com/Ghost-Keeper-is-now-available-Quest-Craft",
+  "https://www.gamespress.com/Survival-Driving-Adventure-Impossible-Race-Announced-for-PC-Launching-",
+  "wUY7fvCjWHZy2XJSanJEMn",
+  "meexc9qHbuJrdAGHxeKfuc"
  ],
  "titles": [
-  "Сила фанарта и Deadlock",
   "Наследие Тамриэля",
   "Идеально на один вечер",
   "Идеальная точка для Декстера",
@@ -3021,7 +3020,8 @@
   "Карта мира Crimson Desert стала еще масштабнее",
   "Новые звезды сцены",
   "Охота за скидками",
-  "Отношения Джейсона и Люсии под угрозой"
+  "Отношения Джейсона и Люсии под угрозой",
+  "Лучший корпус года"
  ],
  "queue": [
   {
@@ -3050,6 +3050,24 @@
     ]
    },
    "ts": "2026-12-30T12:46:04.094640+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Лучший корпус года</b>\n\nPC Gamer подвели итоги железобетонного рейтинга и назвали главного триумфатора среди корпусов. В 2026 году этот титул забрал Corsair Air 5400, в котором культовая классика получила второе дыхание и стала еще удобнее для мощных сборки.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/oWZwFUNxnZ83K698A2KX4U-1920-80.png",
+   "link": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://cdn.mos.cms.futurecdn.net/oWZwFUNxnZ83K698A2KX4U-1920-80.png",
+     "https://cdn.mos.cms.futurecdn.net/z9zsu7kZKyrRRWQ44E8eW3-1920-80.webp",
+     "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png",
+     "https://cdn.mos.cms.futurecdn.net/aFogRGRWMdgwwNobvQ2oiT-1920-80.jpg"
+    ]
+   },
+   "ts": "2026-12-30T14:16:36.718724+00:00",
    "tries": 0
   }
  ],
