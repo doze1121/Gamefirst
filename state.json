@@ -3025,13 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Красное золото Lunar New Year</b>\n\nMicrosoft представила финального четвертого участника линейки Breaker Series — беспроводной геймпад Xbox\n\n🎮 Первый игровой",
-   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Breaker-Series-Image-b7333c61ca19ab4c9dc5-1024x576.jpg",
-   "link": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
-   "ts": "2026-12-29T18:01:20.632769+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Обучение ИИ на данных игроков</b>\n\nSony обновила политику конфиденциальности PlayStation. Теперь компания сможет использовать данные пользователей для обучения своих искусственных интеллектов, и отключить эту функцию нельзя.\n\n#индустрия #PlayStation\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-2560-80.jpg",
    "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
@@ -3046,13 +3039,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-30T05:01:23.567705+00:00",
+ "last_post": "2026-12-30T06:30:57.884315+00:00",
  "published": [
-  {
-   "ts": "2026-12-22T06:30:57.098087+00:00",
-   "title": "Призраки отмененной BioWare",
-   "body": "Спустя два месяца после внезапного закрытия BioWare в сети продолжают всплывать кадры отмененной Mass Effect Universe. На этот раз энтузиасты получили возможность взглянуть на ранние и незакон"
-  },
   {
    "ts": "2026-12-22T08:01:27.123619+00:00",
    "title": "Секреты отцов Doom",
@@ -3477,6 +3465,11 @@
    "ts": "2026-12-30T05:01:23.567705+00:00",
    "title": "Любовь вопреки ценнику",
    "body": "Авторы PC Gamer тестировали много дорогих ноутбуков, но именно модульный Framework 13 Pro остался главным фаворитом года. Устройство подкупает своей ремонтопригодностью и вниманием к деталям, хотя ценник всё еще кусается"
+  },
+  {
+   "ts": "2026-12-30T06:30:57.884315+00:00",
+   "title": "Красное золото Lunar New Year",
+   "body": "Microsoft представила финального четвертого участника линейки Breaker Series — беспроводной геймпад Xbox"
   }
  ],
  "last_digest": "2026-W52"
