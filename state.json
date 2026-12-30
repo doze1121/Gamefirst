@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1088011",
-  "https://www.gematsu.com/?p=1088256",
-  "https://www.pushsquare.com/#article-208960",
-  "https://www.pushsquare.com/#article-209086",
-  "https://www.nintendolife.com/#article-209024",
   "https://www.nintendolife.com/#article-209092",
   "8xYPkiFh8k6xMVSscxHa8P",
   "ddrF4tPN2WrNPqoUuTE8dX",
@@ -2999,10 +2994,14 @@
   "57a29648-7b56-493a-8ed1-1e92a303a3d5",
   "76c855eb-a9d4-432e-a3e3-18a1f96b8399",
   "CjSriPBfK5ZWxGNi9GAAK",
-  "https://www.gamespress.com/Uruguayan-historical-RTS-Byzen-Embers-of-Revolution-takes-3rd-place-in"
+  "https://www.gamespress.com/Uruguayan-historical-RTS-Byzen-Embers-of-Revolution-takes-3rd-place-in",
+  "P3AUu64upwVRAqXUosLqKR",
+  "https://www.pushsquare.com/#article-210647",
+  "https://www.pushsquare.com/#article-210686",
+  "372d302b-aaab-4bbc-bbd1-c5dbbd99a74e",
+  "401ce05e-7256-4f47-809e-83f11847f33a"
  ],
  "titles": [
-  "Новый контент для Ивалиса",
   "Pokémon Pokopia на вершине японского топа",
   "Бессмертный файтинг держит удар",
   "Переливчатый Самус",
@@ -3021,7 +3020,8 @@
   "Лучший корпус года",
   "Главные ожидания Алекса",
   "Еще немного полировки для инквизиторов",
-  "Угольки южноамериканской революции"
+  "Угольки южноамериканской революции",
+  "Карманная читалка для геймеров"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     "images": []
    },
    "ts": "2026-12-30T19:01:47.260526+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Карманная читалка для геймеров</b>\n\nУльтратонкий ридер XTEINK X4 Classic с экраном 4.3 дюйма неожиданно подешевел на Amazon до 58 долларов с учетом доставки. Малыш весит меньше 85 граммов и легко помещается в любой карман, так что его удобно брать с собой на долгие сессии с любимыми игромикс-тайтлами или книгами по лору.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assets-prd.ignimgs.com/2026/12/28/xteinkx4-1798485851893.jpg",
+   "link": "https://www.ign.com/articles/xteink-x4-ebook-reader-deal-december-2026",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://assets-prd.ignimgs.com/2026/12/28/xteinkx4-1798485851893.jpg"
+    ]
+   },
+   "ts": "2026-12-30T20:31:06.720132+00:00",
    "tries": 0
   }
  ],
