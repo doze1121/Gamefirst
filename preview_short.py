@@ -1,5 +1,6 @@
 """Безопасная сборка тестового Shorts без отправки в Telegram и без изменения state-файлов."""
 import os
+import json
 import shutil
 import tempfile
 from datetime import datetime, timezone
@@ -18,7 +19,41 @@ def main():
     if not items:
         raise RuntimeError("Не нашёл свежих новостей за последние 18 часов.")
 
-    item, data = video.write_script(items)
+    results = []
+    used = set()
+    for category, label in [
+        ("game", "новость о конкретной игре, кроме GTA VI"),
+        ("industry", "новость об игровой индустрии, компании или платформе, не о конкретной игре"),
+        ("gta6", "новость о GTA VI"),
+    ]:
+        pool = [i for i in items if i["id"] not in used
+                and video.is_gta6(i["title"] + " " + i["text"]) == (category == "gta6")]
+        try:
+            if not pool:
+                raise RuntimeError("Нет подходящей свежей новости")
+            for attempt in range(4):
+                item, data = video._script_avoiding(pool, [], label)
+                game = str(data.get("game_en", "")).strip()
+                if category == "gta6" or bool(game) == (category == "game"):
+                    break
+                pool = [i for i in pool if i["id"] != item["id"]]
+                if not pool:
+                    raise RuntimeError("Нет новости нужной категории")
+            else:
+                raise RuntimeError("Не удалось выбрать категорию")
+            used.add(item["id"])
+            build_one(item, data, category)
+            results.append({"category": category, "title": item["title"], "status": "ok"})
+        except Exception as ex:
+            print(category, ":", ex)
+            results.append({"category": category, "status": "failed", "error": str(ex)})
+    with open("preview_output/results.json", "w", encoding="utf-8") as f:
+        json.dump(results, f, ensure_ascii=False, indent=2)
+    if not any(r["status"] == "ok" for r in results):
+        raise RuntimeError("Ни один тестовый ролик не создан")
+
+
+def build_one(item, data, category):
     print("ТЕСТОВАЯ НОВОСТЬ:", item["title"])
     print("СЦЕНАРИЙ:", data["script"])
 
@@ -42,6 +77,7 @@ def main():
             work,
             item["title"] + " " + item["text"],
         )
+        print("VIDEO_SOURCE:", source_video, "clip:", bool(clip))
         if clip:
             overlay = os.path.join(work, "overlay.png")
             video.make_overlay(data["screen_title"], channel, overlay)
@@ -57,8 +93,8 @@ def main():
             cover_text = None
         video.make_cover(img, data["screen_title"], channel, cover_path, cover_text)
 
-        shutil.copy2(out, "preview_output/gamefirst-preview.mp4")
-        shutil.copy2(cover_path, "preview_output/gamefirst-cover.jpg")
+        shutil.copy2(out, f"preview_output/{category}-preview.mp4")
+        shutil.copy2(cover_path, f"preview_output/{category}-cover.jpg")
 
     print("PREVIEW_READY: видео и обложка сохранены. Публикации и отправки не выполнялись.")
 
