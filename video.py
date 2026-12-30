@@ -315,9 +315,23 @@ def synthesize(script, work):
 
 
 def chunks_for(sentence, max_chars=46):
-    words, out, cur = sentence.split(), [], []
-    for word in words:
-        if cur and (len(cur) >= 5 or len(" ".join(cur + [word])) > max_chars):
+    # Проверяем реальную ширину текста, а не только число символов.
+    d = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    fnt = font(58)
+    def fits(words):
+        rows, line = 1, ""
+        for word in words:
+            test = (line + " " + word).strip()
+            if line and d.textlength(test, font=fnt) > 880:
+                rows += 1
+                line = word
+            else:
+                line = test
+        return rows <= 2
+    out, cur = [], []
+    for word in sentence.split():
+        if cur and (len(cur) >= 5 or len(" ".join(cur + [word])) > max_chars
+                    or not fits(cur + [word])):
             out.append(" ".join(cur))
             cur = []
         cur.append(word)
@@ -502,7 +516,7 @@ def synthesize(script, work):
             audio = os.path.join(work, "audio.wav")
             gemini_say(script.replace("«", "").replace("»", ""), raw)
             run(["ffmpeg", "-y", "-v", "error", "-i", raw,
-                 "-af", "highpass=f=80,lowpass=f=8500,afftdn=nr=8:nf=-45,silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,afade=t=in:d=0.08,areverse,apad=pad_dur=0.18",
+                 "-af", "highpass=f=80,lowpass=f=8500,afftdn=nr=8:nf=-45,silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_duration=0.10:start_threshold=-32dB:start_silence=0.12,afade=t=in:d=0.12,areverse,apad=pad_dur=0.18",
                  "-ar", "44100", "-ac", "1", audio])
             sents = sentences(script)
             weights = [max(1, len(sentence)) for sentence in sents]
@@ -557,7 +571,7 @@ def render(bg, fg, subs, audio, total, out):
         "-filter_complex", graph,
         "-map", "[v]", "-map", "3:a",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", str(FPS),
-        "-c:a", "aac", "-b:a", "160k",
+        "-af", "apad", "-c:a", "aac", "-b:a", "160k",
         "-t", f"{total:.2f}", "-movflags", "+faststart", out,
     ])
 
@@ -1066,7 +1080,7 @@ def render_clip(clip, overlay, subs, audio, total, out):
         "-filter_complex", graph,
         "-map", "[v]", "-map", "3:a",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", str(FPS),
-        "-c:a", "aac", "-b:a", "160k",
+        "-af", "apad", "-c:a", "aac", "-b:a", "160k",
         "-t", f"{total:.2f}", "-movflags", "+faststart", out,
     ])
 
