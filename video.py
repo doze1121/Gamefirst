@@ -995,11 +995,106 @@ def youtube_gta6_clip(need, work, out):
     return False, None
 
 
+def media_urls(page, official=False):
+    """Extract actual media links from HTML, not invented asset URLs."""
+    from html import unescape
+    from urllib.parse import urljoin, urlsplit
+    from html.parser import HTMLParser
+    class MediaParser(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.urls = []
+            self.article = 0
+        def handle_starttag(self, tag, attrs):
+            if tag == "article":
+                self.article += 1
+            if not official and not self.article:
+                return
+            attrs = dict(attrs)
+            if tag in ("img", "source", "video", "a"):
+                for key in ("src", "data-src", "data-original", "href"):
+                    if attrs.get(key):
+                        self.urls.append(attrs[key])
+                if attrs.get("srcset"):
+                    self.urls.extend(x.strip().split()[0] for x in attrs["srcset"].split(",") if x.strip())
+        def handle_endtag(self, tag):
+            if tag == "article":
+                self.article = max(0, self.article - 1)
+    response = requests.get(page, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+    response.raise_for_status()
+    parser = MediaParser()
+    parser.feed(response.text)
+    raw = parser.urls
+    if official:
+        # Next.js may embed media links in serialized page data.
+        body = unescape(response.text).replace(r"\/", "/").replace(r"\u0026", "&")
+        raw += re.findall(r'https?://[^\s"<>\\]+?\.(?:mp4|webm|jpg|jpeg|png|webp)(?:\?[^"\s<>\\]*)?', body, re.I)
+    result = []
+    for value in raw:
+        url = urljoin(response.url, unescape(value))
+        p = urlsplit(url)
+        if p.scheme != "https" or not p.hostname:
+            continue
+        if official and not (p.hostname == "rockstargames.com" or p.hostname.endswith(".rockstargames.com")):
+            continue
+        if not re.search(r"\.(mp4|webm|jpg|jpeg|png|webp)$", p.path, re.I):
+            continue
+        if re.search(r"logo|avatar|favicon|sprite|icon|banner|store|thumbnail", p.path, re.I):
+            continue
+        if url not in result:
+            result.append(url)
+    return result
+
+
+def rockstar_gta6_clip(need, work, out):
+    """Try official downloadable media before falling back to YouTube."""
+    base = "https://www.rockstargames.com/VI/media"
+    try:
+        urls = media_urls(base + "/videos", official=True)
+        for url in [u for u in urls if re.search(r"\.(mp4|webm)(?:\?|$)", u, re.I)][:3]:
+            try:
+                if clip_from_trailer(url, need, out):
+                    print("GTA VI: видео из медиатеки Rockstar")
+                    return True, {"url": url, "title": "Rockstar Games — GTA VI official media"}
+            except Exception as ex:
+                print("Rockstar video:", str(ex)[:160])
+    except Exception as ex:
+        print("Rockstar media:", str(ex)[:160])
+    try:
+        shots = media_urls(base + "/screenshots", official=True)
+        shots = [u for u in shots if re.search(r"\.(jpg|jpeg|png|webp)(?:\?|$)", u, re.I)]
+        if clip_from_screens(shots, need, work, out):
+            print("GTA VI: слайд-шоу из официальной медиатеки")
+            return True, {"url": base + "/screenshots", "title": "Rockstar Games — GTA VI screenshots"}
+    except Exception as ex:
+        print("Rockstar screenshots:", str(ex)[:160])
+    return False, None
+
+
+def article_clip(item, need, work):
+    """Use images from the source article only; never unrelated search results."""
+    try:
+        urls = [bot.find_image(item["entry"], item["link"])]
+        urls += media_urls(item["link"])
+        urls = list(dict.fromkeys(u for u in urls if u))
+        urls = [u for u in urls if not re.search(r"\.(mp4|webm)(?:\?|$)", u, re.I)]
+        out = os.path.join(work, "article_clip.mp4")
+        if clip_from_screens(urls, need, work, out):
+            print("Фон: несколько изображений исходной статьи")
+            return out
+    except Exception as ex:
+        print("Article images:", str(ex)[:180])
+    return None
+
+
 def get_game_clip(game, need, work, news_context=""):
     """Для GTA 6 приоритет — официальный YouTube-ролик Rockstar; для остальных — Steam."""
     combined = str(game or "") + " " + str(news_context or "")
     out = os.path.join(work, "clip.mp4")
     if is_gta6(combined):
+        ok, source = rockstar_gta6_clip(need, work, out)
+        if ok:
+            return out, source
         ok, source = youtube_gta6_clip(need, work, out)
         if ok:
             print("Фон: официальный трейлер GTA 6 с YouTube")
@@ -1149,6 +1244,8 @@ def main():
         total = duration(audio) + 1.0
         out = os.path.join(work, "short.mp4")
         clip, source_video = get_game_clip(str(data.get("game_en", "")).strip(), total, work, item["title"] + " " + item["text"])
+        if not clip and not is_gta6(item["title"] + " " + item["text"]):
+            clip = article_clip(item, total, work)
         if clip:
             overlay = os.path.join(work, "overlay.png")
             make_overlay(data["screen_title"], channel, overlay)
