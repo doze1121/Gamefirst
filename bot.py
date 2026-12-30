@@ -19,6 +19,7 @@ FEEDS = [
     ("Push Square", "https://www.pushsquare.com/feeds/latest"),
     ("Nintendo Life", "https://www.nintendolife.com/feeds/latest"),
     ("Xbox Wire", "https://news.xbox.com/en-us/feed/"),
+    ("Games Press", "https://www.gamespress.com/News/RSS"),
     # Трейлеры с YouTube: подставьте ID канала (UC...) и уберите #
     # ("IGN Video", "https://www.youtube.com/feeds/videos.xml?channel_id=ID_КАНАЛА"),
 ]
