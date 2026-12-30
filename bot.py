@@ -204,7 +204,7 @@ def find_post_media(entry, link, image=None):
     """Only explicit media in the RSS entry or article; never search unrelated videos."""
     from html.parser import HTMLParser
     from urllib.parse import urljoin, urlsplit
-    videos, embeds, images = [], [], []
+    videos, embeds, images, streams = [], [], [], []
     image_keys = set()
 
     def image_key(url):
@@ -229,6 +229,8 @@ def find_post_media(entry, link, image=None):
         target = None
         if kind == "video" and path.endswith(".mp4"):
             target = videos
+        elif kind == "video" and path.endswith(".m3u8"):
+            target = streams
         elif kind in ("video", "embed") and host in ("youtube.com", "www.youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com"):
             from urllib.parse import parse_qs
             vid = (path.split("/")[-1] if host == "youtu.be" or path.startswith("/embed/") else parse_qs(p.query).get("v", [""])[0])
@@ -272,12 +274,18 @@ def find_post_media(entry, link, image=None):
             if not (self.inside or any(t == "article" for t, _ in self.stack)):
                 return
             if tag == "video":
-                add(attrs.get("src"), "video")
+                for attr in ("src", "data-src", "data-video-src", "data-hls"):
+                    add(attrs.get(attr), "video")
             elif tag == "source" and any(t == "video" for t, _ in self.stack):
                 add(attrs.get("src"), "video")
+            elif tag == "a":
+                add(attrs.get("href"), "video")
             elif tag == "iframe":
                 for attr in ("data-src", "src", "data-lazy-src"):
                     add(attrs.get(attr), "embed")
+            elif tag in ("div", "figure"):
+                for attr in ("data-video-src", "data-video-url", "data-hls", "data-mp4"):
+                    add(attrs.get(attr), "video")
             elif tag == "img":
                 try:
                     if int(attrs.get("width") or 800) < 400 or re.search(r"[-.]\d{2,3}x\d{2,3}\.", str(attrs.get("src") or "")):
@@ -317,6 +325,20 @@ def find_post_media(entry, link, image=None):
             response = requests.get(link, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
             response.raise_for_status()
             Parser().feed(response.text)
+            # Structured video metadata explicitly associated with the page.
+            for blob in re.findall(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', response.text, re.I | re.S):
+                try:
+                    root = json.loads(blob)
+                except ValueError:
+                    continue
+                nodes = root if isinstance(root, list) else [root]
+                for node in nodes:
+                    if not isinstance(node, dict):
+                        continue
+                    for obj in [node] + (node.get("@graph") or []) + ([node["video"]] if isinstance(node.get("video"), dict) else []):
+                        if isinstance(obj, dict) and "VideoObject" in str(obj.get("@type", "")):
+                            add(obj.get("contentUrl"), "video")
+                            add(obj.get("embedUrl"), "embed")
             # Some CMS place the player inside a promotional wrapper. Restore only
             # explicit YouTube embeds for articles whose title is about video.
             if not embeds and re.search(r"trailer|gameplay|footage|video|teaser", str(entry.get("title", "")), re.I):
@@ -324,7 +346,7 @@ def find_post_media(entry, link, image=None):
                     add(url, "embed")
         except requests.RequestException:
             pass
-    return {"videos": videos[:2], "embeds": embeds[:1], "images": images[:4]}
+    return {"videos": videos[:2], "streams": streams[:1], "embeds": embeds[:1], "images": images[:4]}
 
 
 def download_article_video(url, directory):
@@ -333,7 +355,9 @@ def download_article_video(url, directory):
     from pathlib import Path
     from urllib.parse import urlsplit
     p = urlsplit(url)
-    if p.scheme != "https" or p.hostname not in ("www.youtube.com", "youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com"):
+    if p.scheme != "https" or not p.hostname or p.username or p.password:
+        return None
+    if p.hostname not in ("www.youtube.com", "youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com") and not p.path.lower().endswith(".m3u8"):
         return None
     # Keep original duration and audio; select a small compatible MP4 rendition.
     command = [
@@ -381,10 +405,11 @@ def send_telegram_media(text, image, media=None):
             # Only definite client rejection allows a fallback; ambiguous errors could duplicate posts.
             if response.status_code not in (400, 413, 415):
                 return False
-        if embeds:
+        candidates = (media.get("streams") or [])[:1] + embeds[:1]
+        if candidates:
             import tempfile
             with tempfile.TemporaryDirectory() as work:
-                video_path = download_article_video(embeds[0], work)
+                video_path = download_article_video(candidates[0], work)
                 if video_path:
                     response = upload_article_video(video_path, text)
                     if response.ok:
