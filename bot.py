@@ -230,6 +230,12 @@ def find_post_media(entry, link, image=None):
         if kind == "video" and path.endswith(".mp4"):
             target = videos
         elif kind in ("video", "embed") and host in ("youtube.com", "www.youtube.com", "youtu.be", "www.youtube-nocookie.com", "player.vimeo.com"):
+            from urllib.parse import parse_qs
+            vid = (path.split("/")[-1] if host == "youtu.be" or path.startswith("/embed/") else parse_qs(p.query).get("v", [""])[0])
+            if host != "player.vimeo.com" and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+                # Preserve case-sensitive video ID from the original path.
+                vid = p.path.split("/")[-1] if host == "youtu.be" or path.startswith("/embed/") else vid
+                url = "https://www.youtube.com/watch?v=" + vid
             target = embeds
         elif kind == "image" and path.endswith((".jpg", ".jpeg", ".png", ".webp")) and not re.search(r"logo|avatar|icon|sprite|advert|banner|pixel", path):
             target = images
@@ -270,7 +276,8 @@ def find_post_media(entry, link, image=None):
             elif tag == "source" and any(t == "video" for t, _ in self.stack):
                 add(attrs.get("src"), "video")
             elif tag == "iframe":
-                add(attrs.get("data-src") or attrs.get("src"), "embed")
+                for attr in ("data-src", "src", "data-lazy-src"):
+                    add(attrs.get(attr), "embed")
             elif tag == "img":
                 try:
                     if int(attrs.get("width") or 800) < 400 or re.search(r"[-.]\d{2,3}x\d{2,3}\.", str(attrs.get("src") or "")):
@@ -310,6 +317,11 @@ def find_post_media(entry, link, image=None):
             response = requests.get(link, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
             response.raise_for_status()
             Parser().feed(response.text)
+            # Some CMS place the player inside a promotional wrapper. Restore only
+            # explicit YouTube embeds for articles whose title is about video.
+            if not embeds and re.search(r"trailer|gameplay|footage|video|teaser", str(entry.get("title", "")), re.I):
+                for url in re.findall(r'(?:https:)?//(?:www\.)?youtube(?:-nocookie)?\.com/embed/[A-Za-z0-9_-]{11}', response.text):
+                    add(url, "embed")
         except requests.RequestException:
             pass
     return {"videos": videos[:2], "embeds": embeds[:1], "images": images[:4]}
