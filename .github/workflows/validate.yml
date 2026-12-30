@@ -28,6 +28,6 @@ jobs:
         run: pip install -r requirements.txt
       - name: Check Python syntax and YouTube dependency
         run: |
-          python -m py_compile bot.py video.py
+          python -m py_compile bot.py video.py preview_short.py
           python -c "import yt_dlp; print('yt-dlp', yt_dlp.version.__version__)"
           deno --version
