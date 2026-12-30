@@ -1047,7 +1047,7 @@ def media_urls(page, official=False):
 
 
 def rockstar_gta6_clip(need, work, out):
-    """Try official downloadable media before falling back to YouTube."""
+    """Try official video only; never substitute unrelated gallery screenshots."""
     base = "https://www.rockstargames.com/VI/media"
     try:
         urls = media_urls(base + "/videos", official=True)
@@ -1060,14 +1060,6 @@ def rockstar_gta6_clip(need, work, out):
                 print("Rockstar video:", str(ex)[:160])
     except Exception as ex:
         print("Rockstar media:", str(ex)[:160])
-    try:
-        shots = media_urls(base + "/screenshots", official=True)
-        shots = [u for u in shots if re.search(r"\.(jpg|jpeg|png|webp)(?:\?|$)", u, re.I)]
-        if clip_from_screens(shots, need, work, out):
-            print("GTA VI: слайд-шоу из официальной медиатеки")
-            return True, {"url": base + "/screenshots", "title": "Rockstar Games — GTA VI screenshots"}
-    except Exception as ex:
-        print("Rockstar screenshots:", str(ex)[:160])
     return False, None
 
 
