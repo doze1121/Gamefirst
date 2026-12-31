@@ -1,6 +1,5 @@
 {
  "done": [
-  "вручную 2026-12-04 14:29",
   "2026-12-04 19:00",
   "2026-12-05 12:00",
   "2026-12-05 19:00",
@@ -59,7 +58,8 @@
   "2026-12-29 19:00",
   "2026-12-30 12:00",
   "2026-12-30 19:00",
-  "2026-12-31 12:00"
+  "2026-12-31 12:00",
+  "2026-12-31 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -207,15 +207,10 @@
   "940fd77f-bb7a-41da-aeb7-ecc7de52191c",
   "2TThPxyTej9wov2348NioW",
   "e140ffff-dfaf-49b7-8843-1a4a3b98cf4d",
-  "https://www.pushsquare.com/#article-211094"
+  "https://www.pushsquare.com/#article-211094",
+  "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg"
  ],
  "topics": [
-  {
-   "ts": "2026-12-13T09:01:45.513384+00:00",
-   "game": "The Witcher 4",
-   "title": "Ведьмак четыре: как Цири!",
-   "src": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'"
-  },
   {
    "ts": "2026-12-13T16:01:21.235161+00:00",
    "game": "Injustice 3",
@@ -449,6 +444,12 @@
    "game": "Ghost of Yotei",
    "title": "Ghost of Yotei Legends бесплатно!",
    "src": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus"
+  },
+  {
+   "ts": "2026-12-31T16:01:55.261567+00:00",
+   "game": "Kingdom Come: Deliverance II",
+   "title": "Режиссер KCD 2 делает игру на ИИ",
+   "src": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI"
   }
  ]
 }

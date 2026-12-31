@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.pushsquare.com/#article-209098",
-  "https://www.pushsquare.com/#article-209089",
-  "https://www.nintendolife.com/#article-208894",
-  "Fuu7G5qKGsFrxpAAFm52pD",
-  "E9kDjAqyFdtzm9GzKM5UdS",
-  "v6dHYWNJxhNRJS8SpYdiaP",
   "CDNF8Z8s3XHbo5CgMdqLLQ",
   "https://www.rockpapershotgun.com/cyberpunk-trading-sim-probably-stolen-is-getting-three-big-updates-with-new-starting-scenarios-organ-trading-junk-empires-and-fine-dining",
   "https://www.gematsu.com/?p=1088308",
@@ -2999,10 +2993,15 @@
   "https://www.gamespress.com/Cozy-co-op-crystal-sorting-game-Sorted-in-the-Stars-launches-January-2",
   "https://www.gamespress.com/3D-Dark-Painting-Action-Roguelite-The-Earth-Called-Launches-January-20",
   "https://www.gamespress.com/VELD-RIVER-BRINGS-HISTORICAL-REAL-TIME-STRATEGY-TO-WINDOWS-FOR-JUST-19",
-  "https://www.gematsu.com/?p=1094788"
+  "https://www.gematsu.com/?p=1094788",
+  "AwUoayCJan75V82RYnuqw8",
+  "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
+  "https://www.gematsu.com/?p=1094701",
+  "https://www.pushsquare.com/#article-210574",
+  "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
+  "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
  ],
  "titles": [
-  "Красное золото Lunar New Year",
   "Обучение ИИ на данных игроков",
   "Звезды сцены ждут теста",
   "Ударная подготовка к юбилею",
@@ -3021,7 +3020,8 @@
   "Последний из могикан",
   "Триумф Flat2VR в Мельбурне",
   "Главный по тачдаунам",
-  "Новый бой начинается"
+  "Новый бой начинается",
+  "Новый год — новые аномалии в Зоне"
  ],
  "queue": [
   {
@@ -3050,6 +3050,21 @@
     ]
    },
    "ts": "2026-12-31T14:31:10.334414+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Новый год — новые аномалии в Зоне</b>\n\nСтудия GSC Game World неожиданно выкатила загадочный тизер для Stalker 2: Heart of Chornobyl. Ролик намекает на сюжетное продолжение игры и внезапно отсылает фанатов аж к 2027 году.\n\n#трейлер #анонс\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-15.01.50.png?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-15.01.50.png?width=690&quality=85&format=jpg&auto=webp"
+    ]
+   },
+   "ts": "2026-12-31T16:01:28.626925+00:00",
    "tries": 0
   }
  ],
