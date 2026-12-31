@@ -1,13 +1,5 @@
 {
  "ids": [
-  "ZoWXLL4uSC9AeRzRuNHWmb",
-  "ArLG6WYeMVk8SytuKQGnK8",
-  "MG2Czu9JTgm2nwa6pFX4ST",
-  "https://www.eurogamer.net/grand-theft-auto-gaming-memory-competition-gta-6-win",
-  "https://www.eurogamer.net/introducing-gta-and-not-gta-theme-weeks",
-  "https://www.rockpapershotgun.com/worst-class-ever-takes-asymmetrical-multiplayer-back-to-school-with-a-teacher-player-trying-to-spot-the-naughty-children-among-the-npcs",
-  "https://www.rockpapershotgun.com/crusader-kings-publishers-paradox-announce-ceo-swap-say-theyre-in-a-strong-position-at-a-time-when-much-of-the-industry-is-facing-major-challenges",
-  "https://www.pushsquare.com/#article-209093",
   "https://www.pushsquare.com/#article-209098",
   "https://www.pushsquare.com/#article-209089",
   "https://www.nintendolife.com/#article-208894",
@@ -2999,10 +2991,17 @@
   "8PkxyamSVdguza8PzkmiQk",
   "https://www.nintendolife.com/#article-210027",
   "https://www.nintendolife.com/#article-175628",
-  "https://www.gamespress.com/Gridiron-Football-GM-is-out-now-be-the-head-coach-and-the-GM-of-a-pro-"
+  "https://www.gamespress.com/Gridiron-Football-GM-is-out-now-be-the-head-coach-and-the-GM-of-a-pro-",
+  "https://www.gamespress.com/Oil-Barons-Mark-Your-Calendars-Zombillionaire-Launches-on-Steam-Januar",
+  "https://www.gamespress.com/New-Psychological-Horror-Is-Simon-There-Coming-Soon-to-PS5",
+  "https://www.gamespress.com/Deck-of-Ashes-Is-Out-Now-on-GOG",
+  "https://www.gamespress.com/Your-cards-physically-block-bullets",
+  "https://www.gamespress.com/Cozy-co-op-crystal-sorting-game-Sorted-in-the-Stars-launches-January-2",
+  "https://www.gamespress.com/3D-Dark-Painting-Action-Roguelite-The-Earth-Called-Launches-January-20",
+  "https://www.gamespress.com/VELD-RIVER-BRINGS-HISTORICAL-REAL-TIME-STRATEGY-TO-WINDOWS-FOR-JUST-19",
+  "https://www.gematsu.com/?p=1094788"
  ],
  "titles": [
-  "Любовь вопреки ценнику",
   "Красное золото Lunar New Year",
   "Обучение ИИ на данных игроков",
   "Звезды сцены ждут теста",
@@ -3021,7 +3020,8 @@
   "Финал аркадного года",
   "Последний из могикан",
   "Триумф Flat2VR в Мельбурне",
-  "Главный по тачдаунам"
+  "Главный по тачдаунам",
+  "Новый бой начинается"
  ],
  "queue": [
   {
@@ -3048,6 +3048,21 @@
     "images": []
    },
    "ts": "2026-12-31T13:01:31.678037+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Новый бой начинается</b>\n\nИздательство Aniplex и разработчики из French-Bread поделились свежим геймплейным трейлером файтинга Melty Blood: Type Lumina. Ролик посвящен боевому стилю Сацуки Юмидзуки, а заодно авторы показали красочную вступительную анимацию игры.\n\n#трейлер\n\n🎮 Первый игровой",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Yumizuka_12-31-26.jpg",
+   "link": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Yumizuka_12-31-26.jpg"
+    ]
+   },
+   "ts": "2026-12-31T14:31:10.334414+00:00",
    "tries": 0
   }
  ],
