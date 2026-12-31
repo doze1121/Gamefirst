@@ -3025,21 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Новый бой начинается</b>\n\nИздательство Aniplex и разработчики из French-Bread поделились свежим геймплейным трейлером файтинга Melty Blood: Type Lumina. Ролик посвящен боевому стилю Сацуки Юмидзуки, а заодно авторы показали красочную вступительную анимацию игры.\n\n#трейлер\n\n🎮 Первый игровой",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Yumizuka_12-31-26.jpg",
-   "link": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
-   "media": {
-    "videos": [],
-    "streams": [],
-    "embeds": [],
-    "images": [
-     "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Yumizuka_12-31-26.jpg"
-    ]
-   },
-   "ts": "2026-12-31T14:31:10.334414+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Новый год — новые аномалии в Зоне</b>\n\nСтудия GSC Game World неожиданно выкатила загадочный тизер для Stalker 2: Heart of Chornobyl. Ролик намекает на сюжетное продолжение игры и внезапно отсылает фанатов аж к 2027 году.\n\n#трейлер #анонс\n\n🎮 Первый игровой",
    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-15.01.50.png?width=690&quality=85&format=jpg&auto=webp",
    "link": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
@@ -3073,7 +3058,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-31T17:15:55.748045+00:00",
+ "last_post": "2026-12-31T18:45:57.468951+00:00",
  "published": [
   {
    "ts": "2026-12-23T20:01:07.378193+00:00",
@@ -3499,6 +3484,11 @@
    "ts": "2026-12-31T17:15:55.748045+00:00",
    "title": "Главный по тачдаунам",
    "body": "В Steam в раннем доступе стартовал симулятор менеджера Gridiron Football GM. Игрокам предлагают взять под контроль одну из 32 вымышленных команд, заняться драфтом, обменами и зарплатным бюджетом, а также самостоятельно р"
+  },
+  {
+   "ts": "2026-12-31T18:45:57.468951+00:00",
+   "title": "Новый бой начинается",
+   "body": "Издательство Aniplex и разработчики из French-Bread поделились свежим геймплейным трейлером файтинга Melty Blood: Type Lumina. Ролик посвящен боевому стилю Сацуки Юмидзуки, а заодно авторы показали красочную вступительну"
   }
  ],
  "last_digest": "2026-W52"
