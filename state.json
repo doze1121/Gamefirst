@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/congratulations-to-people-who-feel-mean-shooting-random-npcs-because-gta-6-tries-to-provide-mechanisms-that-encourage-empathy",
   "de806beb-e949-43cf-8717-715716449c62",
   "bf1423c1-6243-460a-83d2-f3e2599abcd4",
   "f2624c77-56cf-46b8-a0a3-5243ed9ca3ae",
@@ -2999,10 +2998,10 @@
   "https://www.gamespress.com/A-Story-of-Questions-Demo-Is-Out-Now-and-You-Cant-Leave-Your-Chair",
   "https://www.gamespress.com/Awesome-Games-Done-Quick-2027-Makes-its-Atlanta-Debut-this-weekend",
   "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-  "t4fxxysBrvZN7ujaZFeMyf"
+  "t4fxxysBrvZN7ujaZFeMyf",
+  "https://www.nintendolife.com/#article-211112"
  ],
  "titles": [
-  "Звезды сцены ждут теста",
   "Ударная подготовка к юбилею",
   "Карта мира Crimson Desert стала еще масштабнее",
   "Новые звезды сцены",
@@ -3021,7 +3020,8 @@
   "Главный по тачдаунам",
   "Новый бой начинается",
   "Новый год — новые аномалии в Зоне",
-  "В ожидании камбэка Windows"
+  "В ожидании камбэка Windows",
+  "Праздник для фанатов EarthBound"
  ],
  "queue": [
   {
@@ -3055,6 +3055,21 @@
     ]
    },
    "ts": "2026-12-31T17:31:34.262062+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Праздник для фанатов EarthBound</b>\n\nОфициальный проект Hobonichi Mother анонсировал праздничный стрим в честь 20-летия культовой RPG Mother 3. На трансляции прозвучит живая музыка из знаменитой серии, которая до сих пор находит отклик у миллионов игроков по всему миру.\n\n#анонс #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/d9cd1b2c8e2c6/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.nintendolife.com/d9cd1b2c8e2c6/1280x720.jpg"
+    ]
+   },
+   "ts": "2026-12-31T19:01:32.015145+00:00",
    "tries": 0
   }
  ],
