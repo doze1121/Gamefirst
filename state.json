@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/how-origame-digital-are-channelling-and-defacing-lovecraft-over-a-trilogy-of-inherently-indigenous-anti-fascist-games",
-  "https://www.gematsu.com/?p=1087577",
-  "https://www.gematsu.com/?p=1088279",
   "https://www.gematsu.com/?p=1088276",
   "https://www.gematsu.com/?p=1088272",
   "https://www.pushsquare.com/#article-209100",
@@ -2999,10 +2996,12 @@
   "https://www.nintendolife.com/#article-211075",
   "https://www.nintendolife.com/#article-211074",
   "NYHP3KpNs757gobjsa42Vh",
-  "https://www.nintendolife.com/#article-211096"
+  "https://www.nintendolife.com/#article-211096",
+  "https://www.gematsu.com/?p=1094719",
+  "https://www.gematsu.com/?p=1094722",
+  "https://www.nintendolife.com/#article-211095"
  ],
  "titles": [
-  "Переливчатый Самус",
   "Любимые игры редакции",
   "Праздничный выбор британцев",
   "Долгий туман Silent Hill",
@@ -3021,7 +3020,8 @@
   "Угольки южноамериканской революции",
   "Карманная читалка для геймеров",
   "Война клонов для Game UI Database",
-  "Правки на горизонте"
+  "Правки на горизонте",
+  "Финал аркадного года"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2026-12-31T06:46:02.274231+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Финал аркадного года</b>\n\nКомпания Hamster Corporation завершила выдающийся год ретро-релизов выпуском аркады Kung-Fu Taikun в рамках серии Arcade Archives. Оригинальный экшен 1984 года от Seibu Kaihatsu предлагает взять под контроль героев Чена и Кимпо, чтобы находить предметы и собирать золотые яйца.\n\n#релиз #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/89028a0e0d06e/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.nintendolife.com/89028a0e0d06e/1280x720.jpg"
+    ]
+   },
+   "ts": "2026-12-31T08:16:01.851748+00:00",
    "tries": 0
   }
  ],
