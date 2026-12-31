@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1088276",
-  "https://www.gematsu.com/?p=1088272",
   "https://www.pushsquare.com/#article-209100",
   "https://www.pushsquare.com/#article-209096",
   "https://www.pushsquare.com/#article-209095",
@@ -2999,10 +2997,11 @@
   "https://www.nintendolife.com/#article-211096",
   "https://www.gematsu.com/?p=1094719",
   "https://www.gematsu.com/?p=1094722",
-  "https://www.nintendolife.com/#article-211095"
+  "https://www.nintendolife.com/#article-211095",
+  "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
+  "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind"
  ],
  "titles": [
-  "Любимые игры редакции",
   "Праздничный выбор британцев",
   "Долгий туман Silent Hill",
   "Любовь вопреки ценнику",
@@ -3021,7 +3020,8 @@
   "Карманная читалка для геймеров",
   "Война клонов для Game UI Database",
   "Правки на горизонте",
-  "Финал аркадного года"
+  "Финал аркадного года",
+  "Последний из могикан"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2026-12-31T08:16:01.851748+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Последний из могикан</b>\n\nЭпизоды вроде масштабного ограбления банка в GTA 6 напоминают, почему мы так любим игры с открытым миром и огромными бюджетами. Авторы переживают, что из-за растущих затрат и кризиса в индустрии таких амбициозных проектов больше просто не будут делать.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp"
+    ]
+   },
+   "ts": "2026-12-31T10:01:30.788977+00:00",
    "tries": 0
   }
  ],
