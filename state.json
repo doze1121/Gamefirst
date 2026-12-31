@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209092",
-  "8xYPkiFh8k6xMVSscxHa8P",
-  "ddrF4tPN2WrNPqoUuTE8dX",
-  "g9ZH7HbvHVZrDUaHsvSxpb",
-  "https://www.eurogamer.net/gta-6-map-leak-online-collectors-edition",
   "https://www.eurogamer.net/slay-the-spire-2-biggest-update-new-character-the-fool",
   "https://www.rockpapershotgun.com/how-origame-digital-are-channelling-and-defacing-lovecraft-over-a-trilogy-of-inherently-indigenous-anti-fascist-games",
   "https://www.gematsu.com/?p=1087577",
@@ -2999,10 +2994,14 @@
   "https://www.pushsquare.com/#article-210647",
   "https://www.pushsquare.com/#article-210686",
   "372d302b-aaab-4bbc-bbd1-c5dbbd99a74e",
-  "401ce05e-7256-4f47-809e-83f11847f33a"
+  "401ce05e-7256-4f47-809e-83f11847f33a",
+  "Fc7wESvEzdj877u4E6qmF4",
+  "https://www.nintendolife.com/#article-211076",
+  "https://www.nintendolife.com/#article-211075",
+  "https://www.nintendolife.com/#article-211074",
+  "NYHP3KpNs757gobjsa42Vh"
  ],
  "titles": [
-  "Pokémon Pokopia на вершине японского топа",
   "Бессмертный файтинг держит удар",
   "Переливчатый Самус",
   "Любимые игры редакции",
@@ -3021,7 +3020,8 @@
   "Главные ожидания Алекса",
   "Еще немного полировки для инквизиторов",
   "Угольки южноамериканской революции",
-  "Карманная читалка для геймеров"
+  "Карманная читалка для геймеров",
+  "Война клонов для Game UI Database"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2026-12-30T20:31:06.720132+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Война клонов для Game UI Database</b>\n\nСоздатель популярного ресурса Game UI Database бьет тревогу: в сети появился ИИ-клон сайта. Бесплатную базу интерфейсов, которую годами собирали вручную, скопировали с помощью алгоритмов ради генерации дешевого контента.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1664-80.jpg",
+   "link": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1664-80.jpg"
+    ]
+   },
+   "ts": "2026-12-31T05:16:02.340078+00:00",
    "tries": 0
   }
  ],
