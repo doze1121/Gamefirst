@@ -1,6 +1,5 @@
 {
  "ids": [
-  "de806beb-e949-43cf-8717-715716449c62",
   "bf1423c1-6243-460a-83d2-f3e2599abcd4",
   "f2624c77-56cf-46b8-a0a3-5243ed9ca3ae",
   "56efffda-53c6-4b24-a0fd-4f431cfd92f8",
@@ -2999,10 +2998,10 @@
   "https://www.gamespress.com/Awesome-Games-Done-Quick-2027-Makes-its-Atlanta-Debut-this-weekend",
   "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
   "t4fxxysBrvZN7ujaZFeMyf",
-  "https://www.nintendolife.com/#article-211112"
+  "https://www.nintendolife.com/#article-211112",
+  "https://www.pushsquare.com/#article-210982"
  ],
  "titles": [
-  "Ударная подготовка к юбилею",
   "Карта мира Crimson Desert стала еще масштабнее",
   "Новые звезды сцены",
   "Охота за скидками",
@@ -3021,7 +3020,8 @@
   "Новый бой начинается",
   "Новый год — новые аномалии в Зоне",
   "В ожидании камбэка Windows",
-  "Мелодии из детства зазвучат вновь"
+  "Мелодии из детства зазвучат вновь",
+  "Симфонии нового поколения"
  ],
  "queue": [
   {
@@ -3055,6 +3055,21 @@
     ]
    },
    "ts": "2026-12-31T19:02:17.339359+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Симфонии нового поколения</b>\n\nКоллеги из Push Square опубликовали свой топ-10 лучших саундтреков для PS5 по итогам 2026 года. В список вошли самые яркие музыкальные работы, которые задавали настроение главным релизам уходящих 12 месяцев.\n\n#PlayStation #индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/67d16d8bcc974/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.pushsquare.com/67d16d8bcc974/1280x720.jpg"
+    ]
+   },
+   "ts": "2026-12-31T20:31:14.211770+00:00",
    "tries": 0
   }
  ],
