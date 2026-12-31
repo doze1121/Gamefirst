@@ -3025,21 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Новый год — новые аномалии в Зоне</b>\n\nСтудия GSC Game World неожиданно выкатила загадочный тизер для Stalker 2: Heart of Chornobyl. Ролик намекает на сюжетное продолжение игры и внезапно отсылает фанатов аж к 2027 году.\n\n#трейлер #анонс\n\n🎮 Первый игровой",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-15.01.50.png?width=690&quality=85&format=jpg&auto=webp",
-   "link": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
-   "media": {
-    "videos": [],
-    "streams": [],
-    "embeds": [],
-    "images": [
-     "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-15.01.50.png?width=690&quality=85&format=jpg&auto=webp"
-    ]
-   },
-   "ts": "2026-12-31T16:01:28.626925+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>В ожидании камбэка Windows</b>\n\nМассового исхода геймеров на Linux, о котором так много говорили, пока не случилось. Аналитики считают, что пик популярности открытой ОС сдвигается, а в Microsoft уже готовят почву для мощного ответного удара по возвращению позиций.\n\n#индустрия\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg",
    "link": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
@@ -3073,7 +3058,7 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-31T18:45:57.468951+00:00",
+ "last_post": "2026-12-31T20:16:04.641592+00:00",
  "published": [
   {
    "ts": "2026-12-24T05:01:14.767101+00:00",
@@ -3499,6 +3484,11 @@
    "ts": "2026-12-31T18:45:57.468951+00:00",
    "title": "Новый бой начинается",
    "body": "Издательство Aniplex и разработчики из French-Bread поделились свежим геймплейным трейлером файтинга Melty Blood: Type Lumina. Ролик посвящен боевому стилю Сацуки Юмидзуки, а заодно авторы показали красочную вступительну"
+  },
+  {
+   "ts": "2026-12-31T20:16:04.641592+00:00",
+   "title": "Новый год — новые аномалии в Зоне",
+   "body": "Студия GSC Game World неожиданно выкатила загадочный тизер для Stalker 2: Heart of Chornobyl. Ролик намекает на сюжетное продолжение игры и внезапно отсылает фанатов аж к 2027 году."
   }
  ],
  "last_digest": "2026-W52"
