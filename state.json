@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209094",
-  "https://news.xbox.com/en-us/?p=228121",
-  "yAXXDe6Hh8GXg3y8CMZV6E",
-  "VxEPStLbZRjTzQMivAU2aH",
   "ZoWXLL4uSC9AeRzRuNHWmb",
   "ArLG6WYeMVk8SytuKQGnK8",
   "MG2Czu9JTgm2nwa6pFX4ST",
@@ -2999,10 +2995,13 @@
   "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
   "https://www.eurogamer.net/queens-domain-best-of-2026",
   "https://www.pushsquare.com/#article-210216",
-  "https://www.gamespress.com/Global-heavy-hitters-Flat2VR-Studios-take-home-multiple-trophies-with-"
+  "https://www.gamespress.com/Global-heavy-hitters-Flat2VR-Studios-take-home-multiple-trophies-with-",
+  "8PkxyamSVdguza8PzkmiQk",
+  "https://www.nintendolife.com/#article-210027",
+  "https://www.nintendolife.com/#article-175628",
+  "https://www.gamespress.com/Gridiron-Football-GM-is-out-now-be-the-head-coach-and-the-GM-of-a-pro-"
  ],
  "titles": [
-  "Долгий туман Silent Hill",
   "Любовь вопреки ценнику",
   "Красное золото Lunar New Year",
   "Обучение ИИ на данных игроков",
@@ -3021,7 +3020,8 @@
   "Правки на горизонте",
   "Финал аркадного года",
   "Последний из могикан",
-  "Триумф Flat2VR в Мельбурне"
+  "Триумф Flat2VR в Мельбурне",
+  "Главный по тачдаунам"
  ],
  "queue": [
   {
@@ -3050,6 +3050,19 @@
     "images": []
    },
    "ts": "2026-12-31T11:16:03.864450+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Главный по тачдаунам</b>\n\nВ Steam в раннем доступе стартовал симулятор менеджера Gridiron Football GM. Игрокам предлагают взять под контроль одну из 32 вымышленных команд, заняться драфтом, обменами и зарплатным бюджетом, а также самостоятельно руководить игрой на поле в роли главного тренера.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": null,
+   "link": "https://www.gamespress.com/Gridiron-Football-GM-is-out-now-be-the-head-coach-and-the-GM-of-a-pro-",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": []
+   },
+   "ts": "2026-12-31T13:01:31.678037+00:00",
    "tries": 0
   }
  ],
