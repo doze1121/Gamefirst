@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/slay-the-spire-2-biggest-update-new-character-the-fool",
   "https://www.rockpapershotgun.com/how-origame-digital-are-channelling-and-defacing-lovecraft-over-a-trilogy-of-inherently-indigenous-anti-fascist-games",
   "https://www.gematsu.com/?p=1087577",
   "https://www.gematsu.com/?p=1088279",
@@ -2999,10 +2998,10 @@
   "https://www.nintendolife.com/#article-211076",
   "https://www.nintendolife.com/#article-211075",
   "https://www.nintendolife.com/#article-211074",
-  "NYHP3KpNs757gobjsa42Vh"
+  "NYHP3KpNs757gobjsa42Vh",
+  "https://www.nintendolife.com/#article-211096"
  ],
  "titles": [
-  "Бессмертный файтинг держит удар",
   "Переливчатый Самус",
   "Любимые игры редакции",
   "Праздничный выбор британцев",
@@ -3021,7 +3020,8 @@
   "Еще немного полировки для инквизиторов",
   "Угольки южноамериканской революции",
   "Карманная читалка для геймеров",
-  "Война клонов для Game UI Database"
+  "Война клонов для Game UI Database",
+  "Правки на горизонте"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2026-12-31T05:16:02.340078+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Правки на горизонте</b>\n\nАркада Sonic Racing: CrossWorlds получит крупный патч с балансными правками уже в январе. Разработчики прислушались к жалобам комьюнити и отзывам киберспортсменов с World Championship, чтобы сделать сетевые заезды честнее и интереснее.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/258067e321b4c/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.nintendolife.com/258067e321b4c/1280x720.jpg"
+    ]
+   },
+   "ts": "2026-12-31T06:46:02.274231+00:00",
    "tries": 0
   }
  ],
