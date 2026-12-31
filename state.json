@@ -1,18 +1,5 @@
 {
  "ids": [
-  "CDNF8Z8s3XHbo5CgMdqLLQ",
-  "https://www.rockpapershotgun.com/cyberpunk-trading-sim-probably-stolen-is-getting-three-big-updates-with-new-starting-scenarios-organ-trading-junk-empires-and-fine-dining",
-  "https://www.gematsu.com/?p=1088308",
-  "https://www.gematsu.com/?p=1088252",
-  "https://www.pushsquare.com/#article-209049",
-  "https://www.pushsquare.com/#article-209099",
-  "https://www.nintendolife.com/#article-209110",
-  "https://www.rockpapershotgun.com/from-2d-to-3d-and-back-to-2d-again-the-original-platforming-classic-super-meat-boy-returns-with-a-slick-remaster-complete-with-new-levels-and-too-many-old-saws",
-  "HV5iLv2aNdC9VssxZ6jE4W",
-  "https://www.eurogamer.net/legend-of-zelda-smaller-before-breath-of-the-wild",
-  "https://www.pushsquare.com/#article-209113",
-  "https://www.pushsquare.com/#article-209111",
-  "https://news.xbox.com/en-us/?p=228231",
   "https://www.rockpapershotgun.com/congratulations-to-people-who-feel-mean-shooting-random-npcs-because-gta-6-tries-to-provide-mechanisms-that-encourage-empathy",
   "de806beb-e949-43cf-8717-715716449c62",
   "bf1423c1-6243-460a-83d2-f3e2599abcd4",
@@ -2999,10 +2986,22 @@
   "https://www.gematsu.com/?p=1094701",
   "https://www.pushsquare.com/#article-210574",
   "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
-  "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
+  "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+  "3UMWr6b8xcUmHnumzhMc9F",
+  "xUwkB7YzvsdvQPiyHRCjzb",
+  "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+  "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
+  "https://www.gematsu.com/?p=1094765",
+  "https://www.pushsquare.com/#article-211069",
+  "https://news.xbox.com/en-us/?p=228881",
+  "https://www.gamespress.com/Free-demo-of-Demolition-Bureau-is-out-now-on-PC",
+  "https://www.gamespress.com/The-End-of-the-Sun-Forge-sums-up-the-year-2026",
+  "https://www.gamespress.com/A-Story-of-Questions-Demo-Is-Out-Now-and-You-Cant-Leave-Your-Chair",
+  "https://www.gamespress.com/Awesome-Games-Done-Quick-2027-Makes-its-Atlanta-Debut-this-weekend",
+  "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+  "t4fxxysBrvZN7ujaZFeMyf"
  ],
  "titles": [
-  "Обучение ИИ на данных игроков",
   "Звезды сцены ждут теста",
   "Ударная подготовка к юбилею",
   "Карта мира Crimson Desert стала еще масштабнее",
@@ -3021,7 +3020,8 @@
   "Триумф Flat2VR в Мельбурне",
   "Главный по тачдаунам",
   "Новый бой начинается",
-  "Новый год — новые аномалии в Зоне"
+  "Новый год — новые аномалии в Зоне",
+  "В ожидании камбэка Windows"
  ],
  "queue": [
   {
@@ -3052,6 +3052,24 @@
     ]
    },
    "ts": "2026-12-31T16:01:28.626925+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>В ожидании камбэка Windows</b>\n\nМассового исхода геймеров на Linux, о котором так много говорили, пока не случилось. Аналитики считают, что пик популярности открытой ОС сдвигается, а в Microsoft уже готовят почву для мощного ответного удара по возвращению позиций.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg",
+   "link": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg",
+     "https://cdn.mos.cms.futurecdn.net/XiVwBANybbwmEEkWwKQzRf-1920-80.jpg",
+     "https://cdn.mos.cms.futurecdn.net/bkwSqn4ocKYaQwBeFt2HHb.png",
+     "https://cdn.mos.cms.futurecdn.net/5Y6T5m3GaQ4mnGXcEPp8GK-1920-80.jpg"
+    ]
+   },
+   "ts": "2026-12-31T17:31:34.262062+00:00",
    "tries": 0
   }
  ],
