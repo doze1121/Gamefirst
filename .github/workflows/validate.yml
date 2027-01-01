@@ -31,3 +31,5 @@ jobs:
           python -m py_compile bot.py video.py preview_short.py
           python -c "import yt_dlp; print('yt-dlp', yt_dlp.version.__version__)"
           deno --version
+      - name: Test post integrity
+        run: python -m unittest -v test_bot

@@ -134,6 +134,40 @@ def find_image(e, link):
     m = re.search(r'<img[^>]+src="([^"]+)"', blob)
     return m.group(1) if m else None
     
+# ====== ПРОВЕРКА ЦЕЛОСТНОСТИ ПОСТА ======
+NEWS_TAGS = {"#новости", "#трейлер", "#релиз", "#анонс", "#индустрия",
+             "#PlayStation", "#Xbox", "#Nintendo"}
+
+
+def complete_post(text, digest=False):
+    """Проверяем структуру и окончание текста, не дописывая факты за модель."""
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    if len(lines) < 3 or not re.fullmatch(r"<b>[^<>]+</b>", lines[0]):
+        return False
+    tags = lines[-1].split()
+    if digest:
+        if tags != ["#итогинедели"]:
+            return False
+    elif not (1 <= len(tags) <= 2 and all(tag in NEWS_TAGS for tag in tags)):
+        return False
+    body = html.unescape(re.sub(r"<[^>]+>", "", " ".join(lines[1:-1]))).strip()
+    # Разрешаем кавычки/скобки после знака конца предложения.
+    return bool(body and re.search(r'[.!?…][»”"\')\]]*$', body))
+
+
+def valid_queued_post(item):
+    """Убираем только добавленные ботом подпись и ссылку на трейлер."""
+    text = item["post"].strip()
+    signature = SIGNATURE.strip()
+    if signature:
+        suffix = "\n\n" + signature
+        if not text.endswith(suffix):
+            return False
+        text = text[:-len(suffix)].rstrip()
+    text = re.sub(r'\n\n<a href="[^"]+">Смотреть трейлер</a>$', '', text)
+    return complete_post(text, digest=bool(item.get("digest")))
+
+
 # ====== ПЕРЕПИСЫВАНИЕ ЧЕРЕЗ ИИ ======
 def rewrite(title, text, source, video, recent_titles):
     recent = "\n".join(f"- {t}" for t in recent_titles) or "—"
@@ -151,8 +185,8 @@ def rewrite(title, text, source, video, recent_titles):
 В конце, после пустой строки, добавь одну строку с 1-2 хэштегами только из списка: #новости #трейлер #релиз #анонс #индустрия #PlayStation #Xbox #Nintendo (для видео обязательно #трейлер). Хэштег платформы (#PlayStation, #Xbox, #Nintendo) ставь только если новость именно про эту платформу; если игра выходит сразу на нескольких платформах или платформа не главная в новости, платформенный хэштег не ставь.
 Если это не игровая новость (скидки, промокоды, подборки «лучшие X», гайды, реклама) или то же событие уже публиковалось выше, ответь одним словом SKIP.
 Отвечай только текстом поста."""
-    out = ask_llm(prompt).strip()
-    return None if out.upper().startswith("SKIP") else out
+    out = ask_llm(prompt, validator=lambda value: value.strip().upper() == "SKIP" or complete_post(value)).strip()
+    return None if out.upper() == "SKIP" else out
 
 
 _gemini_model = None
@@ -676,7 +710,7 @@ def maybe_queue_digest(state, now):
 В конце, после пустой строки, одна строка: #итогинедели
 Отвечай только текстом поста."""
     try:
-        text = ask_llm(prompt).strip()
+        text = ask_llm(prompt, validator=lambda value: complete_post(value, digest=True)).strip()
     except Exception as ex:
         print("LLM error (digest):", ex)
         return  # попробуем в следующий запуск, пока не кончилось воскресенье
@@ -721,6 +755,13 @@ def publish_due(state, now):
     if last and now - datetime.fromisoformat(last) < need:
         print("Ещё рано публиковать, в очереди:", len(state["queue"]))
         return
+    while state["queue"] and not valid_queued_post(state["queue"][0]):
+        rejected = state["queue"].pop(0)
+        print("Пропущен неполный пост из очереди:", post_parts(rejected["post"])[0])
+        if rejected.get("digest"):
+            state["last_digest"] = None
+    if not state["queue"]:
+        return
     item = state["queue"][0]
     if send_post(item["post"], item["image"], item.get("link"), item.get("media")):
         state["queue"].pop(0)
@@ -738,16 +779,26 @@ def publish_due(state, now):
 GEMINI_FALLBACKS = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"]
 
 
-def ask_llm(prompt, json_mode=False):
-    """Если модель перегружена (503) или упёрлась в лимит (429), ждёт и пробует другие модели."""
+def ask_llm(prompt, json_mode=False, validator=None):
+    """Повторяем запрос при сбоях или неполном ответе, затем пробуем резервные модели."""
     if not GEMINI_KEY:
         import anthropic
 
-        msg = anthropic.Anthropic().messages.create(
-            model=CLAUDE_MODEL, max_tokens=1500, messages=[{"role": "user", "content": prompt}]
-        )
-        return msg.content[0].text
-    models = [pick_gemini_model()] + [m for m in GEMINI_FALLBACKS if m != pick_gemini_model()]
+        client = anthropic.Anthropic()
+        last = None
+        for wait in (0, 8, 20):
+            time.sleep(wait)
+            msg = client.messages.create(
+                model=CLAUDE_MODEL, max_tokens=1500, messages=[{"role": "user", "content": prompt}]
+            )
+            result = "".join(block.text for block in msg.content if block.type == "text")
+            if msg.stop_reason == "end_turn" and result.strip() and (validator is None or validator(result)):
+                return result
+            last = f"stop_reason={msg.stop_reason}, неполный или некорректный ответ"
+            print("Claude:", last)
+        raise RuntimeError(f"Claude не вернул полный ответ: {last}")
+    primary = pick_gemini_model()
+    models = [primary] + [m for m in GEMINI_FALLBACKS if m != primary]
     last = None
     for model in models:
         for wait in (0, 8, 20):
@@ -772,25 +823,28 @@ def ask_llm(prompt, json_mode=False):
                 last = f"{model}: нет такой модели"
                 break  # сразу к следующей модели
             r.raise_for_status()
-            if not json_mode:
-                return r.json()["candidates"][0]["content"]["parts"][0]["text"]
             candidates = r.json().get("candidates") or []
             candidate = candidates[0] if candidates else {}
             reason = candidate.get("finishReason", "")
             parts = candidate.get("content", {}).get("parts", [])
             result = "".join(part.get("text", "") for part in parts if not part.get("thought"))
-            if reason not in ("STOP", "") or not result.strip():
-                last = f"{model}: неполный JSON, finishReason={reason}"
+            if reason != "STOP" or not result.strip():
+                last = f"{model}: неполный ответ, finishReason={reason}"
                 print(last)
                 continue
-            try:
-                parsed = json.loads(result)
-                if not isinstance(parsed, dict):
-                    raise ValueError("JSON root is not an object")
-            except (ValueError, TypeError) as ex:
-                last = f"{model}: некорректный JSON: {ex}"
+            if validator is not None and not validator(result):
+                last = f"{model}: ответ не прошёл проверку целостности поста"
                 print(last)
                 continue
+            if json_mode:
+                try:
+                    parsed = json.loads(result)
+                    if not isinstance(parsed, dict):
+                        raise ValueError("JSON root is not an object")
+                except (ValueError, TypeError) as ex:
+                    last = f"{model}: некорректный JSON: {ex}"
+                    print(last)
+                    continue
             return result
     raise RuntimeError(f"Gemini недоступен: {last}")
     
