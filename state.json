@@ -1,10 +1,5 @@
 {
  "ids": [
-  "bf1423c1-6243-460a-83d2-f3e2599abcd4",
-  "f2624c77-56cf-46b8-a0a3-5243ed9ca3ae",
-  "56efffda-53c6-4b24-a0fd-4f431cfd92f8",
-  "cd87cbf1-24d4-4899-aadd-1351f99c1fb0",
-  "108094b2-3b02-471a-aaf4-ba84f49c11ec",
   "a6ec6f00-7a0d-4920-9301-fb38e95c027a",
   "5bdf3ef3-9aab-415a-919b-15c619ea6f0e",
   "cff7cf8c-d93e-4798-844b-1b1c0da0617f",
@@ -2999,10 +2994,14 @@
   "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
   "t4fxxysBrvZN7ujaZFeMyf",
   "https://www.nintendolife.com/#article-211112",
-  "https://www.pushsquare.com/#article-210982"
+  "https://www.pushsquare.com/#article-210982",
+  "PdBv3FXasVpsPBDAp3waAG",
+  "https://www.pushsquare.com/#article-211094",
+  "https://www.nintendolife.com/#article-211093",
+  "https://www.nintendolife.com/#article-211092",
+  "dRVa8BEeMFU8jN2ZUTpmrB"
  ],
  "titles": [
-  "Карта мира Crimson Desert стала еще масштабнее",
   "Новые звезды сцены",
   "Охота за скидками",
   "Отношения Джейсона и Люсии под угрозой",
@@ -3021,7 +3020,8 @@
   "Новый год — новые аномалии в Зоне",
   "В ожидании камбэка Windows",
   "Мелодии из детства зазвучат вновь",
-  "Симфонии нового поколения"
+  "Симфонии нового поколения",
+  "Вторая жизнь отмененного стелса"
  ],
  "queue": [
   {
@@ -3052,6 +3052,22 @@
     ]
    },
    "ts": "2026-12-31T20:31:14.211770+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Вторая жизнь отмененного стелса</b>\n\nСудьба студии Уоррена Спектора остается туманной, но его игра Thick as Thieves все же увидит свет. Проект решили сделать открытым, так что теперь судьбу стелса будут решать энтузиасты из сообщества.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-1920-80.jpg",
+     "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg"
+    ]
+   },
+   "ts": "2027-01-01T05:15:55.751570+00:00",
    "tries": 0
   }
  ],
