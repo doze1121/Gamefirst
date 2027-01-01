@@ -3025,21 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>Конец сказки для NIKKE</b>\n\nВ GODDESS OF VICTORY: NIKKE стартовало новогоднее обновление с трогательным сюжетным собы\n\n🎮 Первый игровой",
-   "image": "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2027/01/011407-d5a79101/NIKKE_NA_2027_Beard_Papa_s_KV.jpg?w=360&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=544922199bf339cc8cd515f1a27e6cf5d4ecbcd97acd7b8d5045025684baaa25",
-   "link": "https://www.gamespress.com/GODDESS-OF-VICTORY-NIKKE-NEW-YEAR-UPDATE-LAUNCHES-TODAY-FEATURING-THE-",
-   "media": {
-    "videos": [],
-    "streams": [],
-    "embeds": [],
-    "images": [
-     "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2027/01/011407-d5a79101/NIKKE_NA_2027_Beard_Papa_s_KV.jpg?w=360&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=544922199bf339cc8cd515f1a27e6cf5d4ecbcd97acd7b8d5045025684baaa25"
-    ]
-   },
-   "ts": "2027-01-01T14:15:56.089396+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Уютный парад симуляторов</b>\n\nЯнварь принесет целую россыпь залипательных симов на любой вкус — от управления рестораном и роли жрицы до спасения кораблей со дна океана. Самое время запастись горячим чаем и готовиться к бесконечным часам медитативного геймплея.\n\n#релиз\n\n🎮 Первый игровой",
    "image": "https://cdn.mos.cms.futurecdn.net/D9EWzuXeFckn2c45DkaLpW-1920-80.jpg",
    "link": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
@@ -3073,13 +3058,8 @@
    "tries": 0
   }
  ],
- "last_post": "2027-01-01T17:01:20.034145+00:00",
+ "last_post": "2027-01-01T18:31:11.386519+00:00",
  "published": [
-  {
-   "ts": "2026-12-24T18:30:54.580237+00:00",
-   "title": "Иллюзия идеальной экосистемы Valve",
-   "body": "Казалось, что в этом году Valve наконец объединит софт и железо в идеальную экосистему для ПК-гейминга. Однако реальность оказалась прозаичнее: купить сейчас удается лишь то, к чему лучше вообще не прикасаться."
-  },
   {
    "ts": "2026-12-24T20:01:07.029499+00:00",
    "title": "Музыка неба в прямом эфире",
@@ -3504,6 +3484,11 @@
    "ts": "2027-01-01T17:01:20.034145+00:00",
    "title": "Праздники на Push Square",
    "body": "Команда портала Push Square подводит итоги года и благодарит читателей за поддержку. Времена для классических игровых медиа сейчас непростые, но сайт продолжает уверенно держаться на плаву."
+  },
+  {
+   "ts": "2027-01-01T18:31:11.386519+00:00",
+   "title": "Конец сказки для NIKKE",
+   "body": "В GODDESS OF VICTORY: NIKKE стартовало новогоднее обновление с трогательным сюжетным собы"
   }
  ],
  "last_digest": "2026-W52"
