@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-12-04 19:00",
   "2026-12-05 12:00",
   "2026-12-05 19:00",
   "2026-12-06 12:00",
@@ -59,7 +58,8 @@
   "2026-12-30 12:00",
   "2026-12-30 19:00",
   "2026-12-31 12:00",
-  "2026-12-31 19:00"
+  "2026-12-31 19:00",
+  "2027-01-01 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -208,15 +208,10 @@
   "2TThPxyTej9wov2348NioW",
   "e140ffff-dfaf-49b7-8843-1a4a3b98cf4d",
   "https://www.pushsquare.com/#article-211094",
-  "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg"
+  "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+  "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
  ],
  "topics": [
-  {
-   "ts": "2026-12-13T16:01:21.235161+00:00",
-   "game": "Injustice 3",
-   "title": "Бэтмен один и тот же голос!",
-   "src": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too"
-  },
   {
    "ts": "2026-12-14T09:01:34.168917+00:00",
    "game": "The Simpsons: Hit & Run",
@@ -450,6 +445,12 @@
    "game": "Kingdom Come: Deliverance II",
    "title": "Режиссер KCD 2 делает игру на ИИ",
    "src": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI"
+  },
+  {
+   "ts": "2027-01-01T09:02:39.826815+00:00",
+   "game": "Grand Theft Auto VI",
+   "title": "GTA 6 продаж выше крыши!",
+   "src": "GTA 6 has sold over 65 million copies, according to new analyst estimates"
   }
  ]
 }
