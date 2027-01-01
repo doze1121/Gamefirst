@@ -1,13 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-208197",
-  "https://news.xbox.com/en-us/?p=228038",
-  "be642d2b-7091-4480-98b4-39425a115f11",
-  "eb053fec-4bb2-4795-9f5a-12850ee3f87a",
-  "33iy5NwCAZeJrG9rjJtYEK",
-  "https://www.eurogamer.net/inxile-office-shooting-tustin-suspect-arrested",
-  "899d8a3d-5f2d-44f3-8376-ceee0d50e720",
-  "d9bf4500-4286-4284-a34a-81b403d3ae96",
   "14d14c4c-3a14-4478-8a0d-6be3bbf4bdc4",
   "82581172-47da-48c7-a955-12fe45919eaf",
   "61783980-7232-44d6-b010-2ffce0fe3c55",
@@ -2999,10 +2991,17 @@
   "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
   "https://www.pushsquare.com/#article-211109",
   "https://www.nintendolife.com/#article-211106",
-  "9XcjrYihBY8fQ7N9mhEqB3"
+  "9XcjrYihBY8fQ7N9mhEqB3",
+  "911bfaad-4b78-4664-b871-19caf756403a",
+  "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+  "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
+  "https://www.pushsquare.com/#article-210645",
+  "https://www.nintendolife.com/#article-210787",
+  "https://www.nintendolife.com/#article-211097",
+  "https://www.gamespress.com/SOCOM-II-RETURNS-FAN-MADE-SOCOM-LEGACY-BRINGS-THE-PS2-CLASSIC-BACK-ONL",
+  "https://www.pushsquare.com/#article-211115"
  ],
  "titles": [
-  "Карманная читалка для геймеров",
   "Война клонов для Game UI Database",
   "Правки на горизонте",
   "Финал аркадного года",
@@ -3021,7 +3020,8 @@
   "Последняя хлопушка года",
   "Праздники на Push Square",
   "Конец сказки для NIKKE",
-  "Уютный парад симуляторов"
+  "Уютный парад симуляторов",
+  "Судебный иск на миллионы"
  ],
  "queue": [
   {
@@ -3055,6 +3055,21 @@
     ]
    },
    "ts": "2027-01-01T15:46:02.274829+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Судебный иск на миллионы</b>\n\nКомпания Sony решила через суд ускорить возврат средств, уплаченных по незаконным входам и пошлинам времен президентства Дональда Трампа в США. При этом судиться с правительством корпорация будет в одиночку: ранее суд постановил, что возвращать эти деньги обычным игрокам и покупателям компания не обязана.\n\n#индустрия #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/917ae1be76731/1280x720.jpg",
+   "link": "https://www.pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.pushsquare.com/917ae1be76731/1280x720.jpg"
+    ]
+   },
+   "ts": "2027-01-01T17:15:54.575091+00:00",
    "tries": 0
   }
  ],
