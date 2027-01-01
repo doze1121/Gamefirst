@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-12-05 12:00",
   "2026-12-05 19:00",
   "2026-12-06 12:00",
   "вручную 2026-12-06 12:18",
@@ -59,7 +58,8 @@
   "2026-12-30 19:00",
   "2026-12-31 12:00",
   "2026-12-31 19:00",
-  "2027-01-01 12:00"
+  "2027-01-01 12:00",
+  "2027-01-01 19:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -209,15 +209,10 @@
   "e140ffff-dfaf-49b7-8843-1a4a3b98cf4d",
   "https://www.pushsquare.com/#article-211094",
   "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
-  "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
+  "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+  "https://www.nintendolife.com/#article-210736"
  ],
  "topics": [
-  {
-   "ts": "2026-12-14T09:01:34.168917+00:00",
-   "game": "The Simpsons: Hit & Run",
-   "title": "Simpsons Hit & Run Remaster в 2027!",
-   "src": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027"
-  },
   {
    "ts": "2026-12-14T11:53:00.272952+00:00",
    "game": "Path of Exile 2",
@@ -451,6 +446,12 @@
    "game": "Grand Theft Auto VI",
    "title": "GTA 6 продаж выше крыши!",
    "src": "GTA 6 has sold over 65 million copies, according to new analyst estimates"
+  },
+  {
+   "ts": "2027-01-01T16:01:31.918954+00:00",
+   "game": "Terranigma",
+   "title": "Terranigma на Switch 2 в январе!",
+   "src": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027"
   }
  ]
 }
