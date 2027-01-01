@@ -1,12 +1,5 @@
 {
  "ids": [
-  "Fixs8cjstTuxzyo8dtfEDB",
-  "https://www.pushsquare.com/#article-209114",
-  "TtMHoYQVkcCNGLUNq8EWJj",
-  "pDkDMrr94s6yDNhYKFqjdP",
-  "https://www.pushsquare.com/#article-209125",
-  "https://www.pushsquare.com/#article-208910",
-  "https://www.nintendolife.com/#article-208975",
   "https://www.eurogamer.net/gta-6-tracklist-leak",
   "12e77390-cfed-4cf2-9574-360326ff37c4",
   "b5b02e21-01c6-47da-be0e-0c43186a6f15",
@@ -2999,10 +2992,16 @@
   "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
   "https://www.nintendolife.com/#article-211068",
   "https://www.nintendolife.com/#article-211102",
-  "https://www.pushsquare.com/#article-210875"
+  "https://www.pushsquare.com/#article-210875",
+  "35704a71-ac2e-4152-86bb-092451f92b7d",
+  "fc4313b9-ac93-4161-927a-7eb411b28619",
+  "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+  "https://www.gematsu.com/?p=1094785",
+  "https://www.nintendolife.com/#article-181925",
+  "https://www.nintendolife.com/#article-211104",
+  "https://www.gamespress.com/GODDESS-OF-VICTORY-NIKKE-NEW-YEAR-UPDATE-LAUNCHES-TODAY-FEATURING-THE-"
  ],
  "titles": [
-  "Еще немного полировки для инквизиторов",
   "Угольки южноамериканской революции",
   "Карманная читалка для геймеров",
   "Война клонов для Game UI Database",
@@ -3021,7 +3020,8 @@
   "Всё в одном флаконе за двадцать баксов",
   "С новым 2027 годом от Nintendo Life!",
   "Последняя хлопушка года",
-  "Праздники на Push Square"
+  "Праздники на Push Square",
+  "Конец сказки для NIKKE"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2027-01-01T12:46:00.359083+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Конец сказки для NIKKE</b>\n\nВ GODDESS OF VICTORY: NIKKE стартовало новогоднее обновление с трогательным сюжетным собы\n\n🎮 Первый игровой",
+   "image": "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2027/01/011407-d5a79101/NIKKE_NA_2027_Beard_Papa_s_KV.jpg?w=360&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=544922199bf339cc8cd515f1a27e6cf5d4ecbcd97acd7b8d5045025684baaa25",
+   "link": "https://www.gamespress.com/GODDESS-OF-VICTORY-NIKKE-NEW-YEAR-UPDATE-LAUNCHES-TODAY-FEATURING-THE-",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2027/01/011407-d5a79101/NIKKE_NA_2027_Beard_Papa_s_KV.jpg?w=360&mode=max&otf=y&quality=90&format=jpg&bgcolor=white&sky=544922199bf339cc8cd515f1a27e6cf5d4ecbcd97acd7b8d5045025684baaa25"
+    ]
+   },
+   "ts": "2027-01-01T14:15:56.089396+00:00",
    "tries": 0
   }
  ],
