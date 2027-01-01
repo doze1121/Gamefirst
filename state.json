@@ -1,15 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1088244",
-  "https://www.pushsquare.com/#article-209121",
-  "https://www.pushsquare.com/#article-209116",
-  "https://www.pushsquare.com/#article-209117",
-  "https://www.pushsquare.com/#article-209118",
-  "https://www.nintendolife.com/#article-209119",
-  "https://www.nintendolife.com/#article-209115",
-  "G7nXzGB2KkaN8iPRFxBpWV",
-  "https://www.nintendolife.com/#article-209132",
-  "https://www.nintendolife.com/#article-209133",
   "https://www.nintendolife.com/#article-209134",
   "eee7a029-05b7-4929-a86c-2da4bddadd32",
   "https://www.eurogamer.net/magic-the-gathering-planeswalker-netflix-animated-series-2027",
@@ -2999,10 +2989,19 @@
   "https://www.gamespress.com/Farming-Strategy-Game-Soilborn-Launches-on-Mac-and-Windows-PC-on-5-Jan",
   "https://www.gamespress.com/Katyusha-Early-Beta-release-date",
   "https://www.gamespress.com/Manga-Artist-Tycoon-Announced-on-Steam-Game-Dev-Tycoon-Meets-Bakuman",
-  "https://www.nintendolife.com/#article-211088"
+  "https://www.nintendolife.com/#article-211088",
+  "93d37bdb-d5ee-4cd7-9efa-7b94d8b4cacb",
+  "04f1ea55-8443-4823-a5fe-6d4b49a5edff",
+  "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
+  "https://www.pushsquare.com/#article-210725",
+  "https://www.gamespress.com/RUNE-MAGES-30-brings-the-Necromancer-and-the-Sorcerer-to-iOS-and-Andro",
+  "https://www.gamespress.com/61-of-new-Steam-games-in-December-disclosed-AI-HANDCHECKED-count-finds",
+  "https://www.gamespress.com/Decks-of-Dexteritys-biggest-update-ever-adds-online-co-op-and-demo-pla",
+  "https://www.gamespress.com/Card-of-Arcana-is-available-now-on-Nintendo-Switch",
+  "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+  "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026"
  ],
  "titles": [
-  "Лучший корпус года",
   "Главные ожидания Алекса",
   "Еще немного полировки для инквизиторов",
   "Угольки южноамериканской революции",
@@ -3021,7 +3020,8 @@
   "Вторая жизнь отмененного стелса",
   "Выживач по заветам Resident Evil",
   "Всё в одном флаконе за двадцать баксов",
-  "С новым 2027 годом от Nintendo Life!"
+  "С новым 2027 годом от Nintendo Life!",
+  "Последняя хлопушка года"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2027-01-01T09:45:55.190826+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Последняя хлопушка года</b>\n\nКоманда Rock Paper Shotgun в спешке подводит праздничные итоги и делится финальной порцией новогоднего юмора. Последний шанс пошутить в уходящем году и насладиться забавными шутками от редакции.\n\n#новости\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+    ]
+   },
+   "ts": "2027-01-01T11:16:28.237242+00:00",
    "tries": 0
   }
  ],
