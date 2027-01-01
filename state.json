@@ -3025,24 +3025,6 @@
  ],
  "queue": [
   {
-   "post": "<b>В ожидании камбэка Windows</b>\n\nМассового исхода геймеров на Linux, о котором так много говорили, пока не случилось. Аналитики считают, что пик популярности открытой ОС сдвигается, а в Microsoft уже готовят почву для мощного ответного удара по возвращению позиций.\n\n#индустрия\n\n🎮 Первый игровой",
-   "image": "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg",
-   "link": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-   "media": {
-    "videos": [],
-    "streams": [],
-    "embeds": [],
-    "images": [
-     "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg",
-     "https://cdn.mos.cms.futurecdn.net/XiVwBANybbwmEEkWwKQzRf-1920-80.jpg",
-     "https://cdn.mos.cms.futurecdn.net/bkwSqn4ocKYaQwBeFt2HHb.png",
-     "https://cdn.mos.cms.futurecdn.net/5Y6T5m3GaQ4mnGXcEPp8GK-1920-80.jpg"
-    ]
-   },
-   "ts": "2026-12-31T17:31:34.262062+00:00",
-   "tries": 0
-  },
-  {
    "post": "<b>Мелодии из детства зазвучат вновь</b>\n\nФанатам культовой серии Mother приготовили отличный подарок к круглой дате. Официальный проект Hobonichi Mother анонсировал праздничный стрим с живым концертом в честь двадцатилетия Mother 3.\n\n#Nintendo #анонс\n\n🎮 Первый игровой",
    "image": "https://images.nintendolife.com/d9cd1b2c8e2c6/1280x720.jpg",
    "link": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
@@ -3073,13 +3055,8 @@
    "tries": 0
   }
  ],
- "last_post": "2026-12-31T20:16:04.641592+00:00",
+ "last_post": "2027-01-01T05:01:51.161739+00:00",
  "published": [
-  {
-   "ts": "2026-12-24T05:01:14.767101+00:00",
-   "title": "Случайный герой Final Fantasy 14 увековечен",
-   "body": "Таинственный монстр по имени «.», который случайно появился и исчез в Final Fantasy 14, неожиданно стал культовым персонажем для сообщества. Теперь разработчики выпустили официальную футболку с этим курьезным мобом, прев"
-  },
   {
    "ts": "2026-12-24T06:30:57.703785+00:00",
    "title": "Щедрый подарок от Team Cherry",
@@ -3504,6 +3481,11 @@
    "ts": "2026-12-31T20:16:04.641592+00:00",
    "title": "Новый год — новые аномалии в Зоне",
    "body": "Студия GSC Game World неожиданно выкатила загадочный тизер для Stalker 2: Heart of Chornobyl. Ролик намекает на сюжетное продолжение игры и внезапно отсылает фанатов аж к 2027 году."
+  },
+  {
+   "ts": "2027-01-01T05:01:51.161739+00:00",
+   "title": "В ожидании камбэка Windows",
+   "body": "Массового исхода геймеров на Linux, о котором так много говорили, пока не случилось. Аналитики считают, что пик популярности открытой ОС сдвигается, а в Microsoft уже готовят почву для мощного ответного удара по возвраще"
   }
  ],
  "last_digest": "2026-W52"
