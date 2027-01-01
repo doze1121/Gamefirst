@@ -1,9 +1,5 @@
 {
  "ids": [
-  "75UqSJFjwCgkA3u8kjBhP9",
-  "ya2KEje94KPJr6FcNWuQKQ",
-  "r8DKexawwBg27emyYWFjDm",
-  "https://www.eurogamer.net/blood-of-dawnwalker-new-game-plus",
   "https://www.gematsu.com/?p=1088244",
   "https://www.pushsquare.com/#article-209121",
   "https://www.pushsquare.com/#article-209116",
@@ -2999,10 +2995,13 @@
   "cdf14f01-774c-4916-9735-d41609a991af",
   "e09fde79-b728-428b-a96c-5a5324ca86ae",
   "KqSFcTP9NK3VLq538ZPekJ",
-  "4f4654b2-2b8f-4931-b092-33ff3738eece"
+  "4f4654b2-2b8f-4931-b092-33ff3738eece",
+  "https://www.gamespress.com/Farming-Strategy-Game-Soilborn-Launches-on-Mac-and-Windows-PC-on-5-Jan",
+  "https://www.gamespress.com/Katyusha-Early-Beta-release-date",
+  "https://www.gamespress.com/Manga-Artist-Tycoon-Announced-on-Steam-Game-Dev-Tycoon-Meets-Bakuman",
+  "https://www.nintendolife.com/#article-211088"
  ],
  "titles": [
-  "Отношения Джейсона и Люсии под угрозой",
   "Лучший корпус года",
   "Главные ожидания Алекса",
   "Еще немного полировки для инквизиторов",
@@ -3021,7 +3020,8 @@
   "Симфонии нового поколения",
   "Вторая жизнь отмененного стелса",
   "Выживач по заветам Resident Evil",
-  "Всё в одном флаконе за двадцать баксов"
+  "Всё в одном флаконе за двадцать баксов",
+  "С новым 2027 годом от Nintendo Life!"
  ],
  "queue": [
   {
@@ -3053,6 +3053,21 @@
     ]
    },
    "ts": "2027-01-01T08:15:52.112200+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>С новым 2027 годом от Nintendo Life!</b>\n\nКоманда портала поздравляет читателей с наступившим и подводит невеселые итоги. Прошлый год выдался тяжелым для индустрии из-за увольнений и роста цен, но Switch 2 уже успешно пережила второй праздничный сезон.\n\n#новости #Nintendo\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/cdc7e7cda5815/1280x720.jpg",
+   "link": "https://www.nintendolife.com/features/editorial-happy-2027-from-team-nintendo-life",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.nintendolife.com/cdc7e7cda5815/1280x720.jpg"
+    ]
+   },
+   "ts": "2027-01-01T09:45:55.190826+00:00",
    "tries": 0
   }
  ],
