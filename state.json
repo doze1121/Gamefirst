@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.eurogamer.net/gta-6-tracklist-leak",
-  "12e77390-cfed-4cf2-9574-360326ff37c4",
-  "b5b02e21-01c6-47da-be0e-0c43186a6f15",
-  "D3Uorwmy2b2vUNnzwTu9CE",
-  "qYVaTvZcF4DZzXZqgAm5cd",
-  "https://www.rockpapershotgun.com/missed-something-on-your-first-go-around-the-blood-of-dawnwalker-ive-got-good-news-as-next-weeks-update-adds-in-new-game-plus",
-  "https://www.pushsquare.com/#article-209126",
   "https://www.nintendolife.com/#article-208197",
   "https://news.xbox.com/en-us/?p=228038",
   "be642d2b-7091-4480-98b4-39425a115f11",
@@ -2999,10 +2992,16 @@
   "https://www.gematsu.com/?p=1094785",
   "https://www.nintendolife.com/#article-181925",
   "https://www.nintendolife.com/#article-211104",
-  "https://www.gamespress.com/GODDESS-OF-VICTORY-NIKKE-NEW-YEAR-UPDATE-LAUNCHES-TODAY-FEATURING-THE-"
+  "https://www.gamespress.com/GODDESS-OF-VICTORY-NIKKE-NEW-YEAR-UPDATE-LAUNCHES-TODAY-FEATURING-THE-",
+  "eb3e849d-33d0-4eeb-ab2d-a945b6e0a825",
+  "09f15ccb-cb8c-4a6a-a690-7b14375bbc0f",
+  "rs65nXE4UqcvQw3Yw8Frf7",
+  "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+  "https://www.pushsquare.com/#article-211109",
+  "https://www.nintendolife.com/#article-211106",
+  "9XcjrYihBY8fQ7N9mhEqB3"
  ],
  "titles": [
-  "Угольки южноамериканской революции",
   "Карманная читалка для геймеров",
   "Война клонов для Game UI Database",
   "Правки на горизонте",
@@ -3021,7 +3020,8 @@
   "С новым 2027 годом от Nintendo Life!",
   "Последняя хлопушка года",
   "Праздники на Push Square",
-  "Конец сказки для NIKKE"
+  "Конец сказки для NIKKE",
+  "Уютный парад симуляторов"
  ],
  "queue": [
   {
@@ -3052,6 +3052,24 @@
     ]
    },
    "ts": "2027-01-01T14:15:56.089396+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Уютный парад симуляторов</b>\n\nЯнварь принесет целую россыпь залипательных симов на любой вкус — от управления рестораном и роли жрицы до спасения кораблей со дна океана. Самое время запастись горячим чаем и готовиться к бесконечным часам медитативного геймплея.\n\n#релиз\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/D9EWzuXeFckn2c45DkaLpW-1920-80.jpg",
+   "link": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://cdn.mos.cms.futurecdn.net/D9EWzuXeFckn2c45DkaLpW-1920-80.jpg",
+     "https://cdn.mos.cms.futurecdn.net/Wa4G6QJyFVuTyZ6QSM5GK.jpg",
+     "https://cdn.mos.cms.futurecdn.net/R7RvcfvkEc45CP6ZLuTJo3.png",
+     "https://cdn.mos.cms.futurecdn.net/QVSvHiPk3jEMedtXY4UuZi-1920-80.jpg"
+    ]
+   },
+   "ts": "2027-01-01T15:46:02.274829+00:00",
    "tries": 0
   }
  ],
