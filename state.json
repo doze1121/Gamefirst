@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.rockpapershotgun.com/forage-and-fight-for-ingredients-in-a-magical-1960s-italy-and-whip-up-some-tasty-meals-cooking-mama-style-in-the-snackbar-at-the-end-of-the-world",
-  "https://www.rockpapershotgun.com/rasen-out-in-early-access-now-is-a-pvp-focused-take-on-dark-souls-that-borrows-one-of-fighting-games-best-techy-tricks",
-  "https://www.pushsquare.com/#article-209131",
   "https://www.gematsu.com/?p=1088361",
   "https://www.nintendolife.com/#article-209138",
   "qoDrvt9UHnDUsu2aDrz2VU",
@@ -2999,10 +2996,12 @@
   "fc74b734-a0f0-4ab2-86c2-95df83018033",
   "5d7a2e15-8204-4034-9b55-b5e5eafe5c6d",
   "https://www.gematsu.com/?p=1094705",
-  "8MEPqGmarp3ctM7CQoCNwf"
+  "8MEPqGmarp3ctM7CQoCNwf",
+  "443b8809-d074-4c83-a122-fd2dcc862657",
+  "8a2b5a72-63a0-47d9-a62f-6cb0a4d14c09",
+  "https://www.pushsquare.com/#article-210653"
  ],
  "titles": [
-  "Правки на горизонте",
   "Финал аркадного года",
   "Последний из могикан",
   "Триумф Flat2VR в Мельбурне",
@@ -3021,7 +3020,8 @@
   "Конец сказки для NIKKE",
   "Уютный парад симуляторов",
   "Судебный иск на миллионы",
-  "Чемоданы собраны, курс на Лас-Вегас"
+  "Чемоданы собраны, курс на Лас-Вегас",
+  "Взгляд в будущее PlayStation"
  ],
  "queue": [
   {
@@ -3055,6 +3055,21 @@
     ]
    },
    "ts": "2027-01-01T19:01:25.439612+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Взгляд в будущее PlayStation</b>\n\nПортал Push Square подвел итоги традиционного голосования, узнав у игроков список самых ожидаемых релизов для PS5 на 2027 год. Тысячи пользователей приняли участие в опросе, чтобы определить главные хиты грядущего периода.\n\n#PlayStation #индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/7614f30d9730b/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.pushsquare.com/7614f30d9730b/1280x720.jpg"
+    ]
+   },
+   "ts": "2027-01-01T20:16:00.288620+00:00",
    "tries": 0
   }
  ],
