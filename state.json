@@ -1,8 +1,5 @@
 {
  "ids": [
-  "a6ec6f00-7a0d-4920-9301-fb38e95c027a",
-  "5bdf3ef3-9aab-415a-919b-15c619ea6f0e",
-  "cff7cf8c-d93e-4798-844b-1b1c0da0617f",
   "cd90574e-9a55-4122-9f93-00402d3d9ca0",
   "75UqSJFjwCgkA3u8kjBhP9",
   "ya2KEje94KPJr6FcNWuQKQ",
@@ -2999,10 +2996,12 @@
   "https://www.pushsquare.com/#article-211094",
   "https://www.nintendolife.com/#article-211093",
   "https://www.nintendolife.com/#article-211092",
-  "dRVa8BEeMFU8jN2ZUTpmrB"
+  "dRVa8BEeMFU8jN2ZUTpmrB",
+  "cdf14f01-774c-4916-9735-d41609a991af",
+  "e09fde79-b728-428b-a96c-5a5324ca86ae",
+  "KqSFcTP9NK3VLq538ZPekJ"
  ],
  "titles": [
-  "Новые звезды сцены",
   "Охота за скидками",
   "Отношения Джейсона и Люсии под угрозой",
   "Лучший корпус года",
@@ -3021,7 +3020,8 @@
   "В ожидании камбэка Windows",
   "Мелодии из детства зазвучат вновь",
   "Симфонии нового поколения",
-  "Вторая жизнь отмененного стелса"
+  "Вторая жизнь отмененного стелса",
+  "Выживач по заветам Resident Evil"
  ],
  "queue": [
   {
@@ -3053,6 +3053,22 @@
     ]
    },
    "ts": "2027-01-01T05:15:55.751570+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Выживач по заветам Resident Evil</b>\n\nРазработчики Queen's Domain сдержали обещание и отказались от сиквелов, но уже строят планы на будущее. Эрик Бергер заявил, что индустрии остро не хватает крутых экшенов на выживание, и намекнул на свой следующий проект в культовом жанре.\n\n#анонс #индустрия\n\n🎮 Первый игровой",
+   "image": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-2560-80.jpg",
+   "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-2560-80.jpg",
+     "https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg"
+    ]
+   },
+   "ts": "2027-01-01T06:45:57.295471+00:00",
    "tries": 0
   }
  ],
