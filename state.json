@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209134",
-  "eee7a029-05b7-4929-a86c-2da4bddadd32",
-  "https://www.eurogamer.net/magic-the-gathering-planeswalker-netflix-animated-series-2027",
-  "https://www.eurogamer.net/gta-vice-city-retrospective",
-  "https://www.nintendolife.com/#article-209076",
-  "https://www.eurogamer.net/the-big-question-whats-the-best-gta",
   "Fixs8cjstTuxzyo8dtfEDB",
   "https://www.pushsquare.com/#article-209114",
   "TtMHoYQVkcCNGLUNq8EWJj",
@@ -2999,10 +2993,15 @@
   "https://www.gamespress.com/Decks-of-Dexteritys-biggest-update-ever-adds-online-co-op-and-demo-pla",
   "https://www.gamespress.com/Card-of-Arcana-is-available-now-on-Nintendo-Switch",
   "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
-  "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026"
+  "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+  "b9c1da59-9108-4d2d-866d-4b09320fb160",
+  "S4yw7nzmANFRjjNUmmnxdB",
+  "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+  "https://www.nintendolife.com/#article-211068",
+  "https://www.nintendolife.com/#article-211102",
+  "https://www.pushsquare.com/#article-210875"
  ],
  "titles": [
-  "Главные ожидания Алекса",
   "Еще немного полировки для инквизиторов",
   "Угольки южноамериканской революции",
   "Карманная читалка для геймеров",
@@ -3021,7 +3020,8 @@
   "Выживач по заветам Resident Evil",
   "Всё в одном флаконе за двадцать баксов",
   "С новым 2027 годом от Nintendo Life!",
-  "Последняя хлопушка года"
+  "Последняя хлопушка года",
+  "Праздники на Push Square"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2027-01-01T11:16:28.237242+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Праздники на Push Square</b>\n\nКоманда портала Push Square подводит итоги года и благодарит читателей за поддержку. Времена для классических игровых медиа сейчас непростые, но сайт продолжает уверенно держаться на плаву.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/205db8923e52f/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/happy-new-year-from-the-push-square-team3",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.pushsquare.com/205db8923e52f/1280x720.jpg"
+    ]
+   },
+   "ts": "2027-01-01T12:46:00.359083+00:00",
    "tries": 0
   }
  ],
