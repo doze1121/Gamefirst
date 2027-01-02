@@ -1,4 +1,4 @@
-"""Короткие вертикальные ролики (YouTube Shorts / Instagram Reels) из игровых новостей.
+"""Короткие вертикальные ролики (YouTube Shorts / TikTok) из игровых новостей.
 
 Запускается после основного бота. В заданное время (по Москве) выбирает самую
 интересную свежую новость, пишет сценарий, озвучивает мужским голосом, собирает
@@ -718,6 +718,21 @@ def make_cover(img, title, channel_handle, path, ct=None):
 
 
 # ====== ОТПРАВКА ======
+def tiktok_caption(data):
+    """Единая подпись TikTok: заголовок без #Shorts и тематические хэштеги."""
+    title = re.sub(r"(?<!\w)#shorts\b", "", str(data.get("yt_title", "")), flags=re.I)
+    title = " ".join(title.split()) or data["screen_title"]
+    seen = {tag.casefold() for tag in re.findall(r"#\w+", title)}
+    tags = []
+    for tag in data.get("hashtags", [])[:7]:
+        tag = tag.strip()
+        key = tag.casefold()
+        if key and key != "#shorts" and key not in seen:
+            tags.append(tag)
+            seen.add(key)
+    return " ".join([title, *tags])
+
+
 def send_to_owner(video, data, cover_path=None):
     if not OWNER_ID:
         print("Не задан TELEGRAM_OWNER_ID, ролик некому отправить")
@@ -747,7 +762,7 @@ def send_to_owner(video, data, cover_path=None):
     text = (
         f"YouTube — название:\n{data['yt_title']}\n\n"
         f"YouTube — описание:\n{desc}\nБольше новостей — в Telegram: {link}\n{tags}\n\n"
-        f"Instagram — подпись:\n{desc}\nБольше новостей — в Telegram: {bot.TG_CHAT} (ссылка в профиле)\n{tags}"
+        f"TikTok — название и хэштеги:\n{tiktok_caption(data)}"
         + (f"\n\nИсточник видеоряда (проверь права на использование):\n{data['source_video_title']}\n{data['source_video_url']}" if data.get("source_video_url") else "")
     )
     requests.post(f"{base}/sendMessage", timeout=30, data={"chat_id": OWNER_ID, "text": text})
@@ -1341,7 +1356,7 @@ def recent_topics():
 def _script_avoiding(items, avoid, category=""):
     listing = "\n".join(f"{i}. [{it['source']}] {it['title']} — {it['text']}" for i, it in enumerate(items))
     avoid_txt = "\n".join(f"- {t['game'] or '—'}: {t.get('src') or t['title']}" for t in avoid) or "—"
-    prompt = f"""Ты сценарист коротких вертикальных видео (YouTube Shorts, Instagram Reels) для игрового канала «{CHANNEL_NAME}».
+    prompt = f"""Ты сценарист коротких вертикальных видео (YouTube Shorts, TikTok) для игрового канала «{CHANNEL_NAME}».
 Свежие новости:
 {listing}
 Категория теста (если задана, строго соблюдай): {category or "любая"}
