@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.gematsu.com/?p=1088361",
   "https://www.nintendolife.com/#article-209138",
   "qoDrvt9UHnDUsu2aDrz2VU",
   "83ruHwNrk7dd9MY837GfKi",
@@ -2999,10 +2998,10 @@
   "8MEPqGmarp3ctM7CQoCNwf",
   "443b8809-d074-4c83-a122-fd2dcc862657",
   "8a2b5a72-63a0-47d9-a62f-6cb0a4d14c09",
-  "https://www.pushsquare.com/#article-210653"
+  "https://www.pushsquare.com/#article-210653",
+  "https://www.nintendolife.com/#article-211117"
  ],
  "titles": [
-  "Финал аркадного года",
   "Последний из могикан",
   "Триумф Flat2VR в Мельбурне",
   "Главный по тачдаунам",
@@ -3021,7 +3020,8 @@
   "Уютный парад симуляторов",
   "Судебный иск на миллионы",
   "Чемоданы собраны, курс на Лас-Вегас",
-  "Взгляд в будущее PlayStation"
+  "Взгляд в будущее PlayStation",
+  "Аниме-драки возвращаются"
  ],
  "queue": [
   {
@@ -3055,6 +3055,21 @@
     ]
    },
    "ts": "2027-01-01T20:16:00.288620+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Аниме-драки возвращаются</b>\n\nФайтинг Melty Blood: Type Lumina готовится ворваться на консоли Nintendo уже в апреле. Разработчики опубликовали сочный вступительный ролик обновленной версии, чтобы подогреть интерес фанатов перед релизом. Игра получила доработанную боевую систему и новых персонажей по мотивам культовой вселенной Tsukihime.\n\n#трейлер #релиз\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/74b70d2cb9d49/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.nintendolife.com/74b70d2cb9d49/1280x720.jpg"
+    ]
+   },
+   "ts": "2027-01-02T05:16:26.960273+00:00",
    "tries": 0
   }
  ],
