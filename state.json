@@ -1,8 +1,5 @@
 {
  "ids": [
-  "qoDrvt9UHnDUsu2aDrz2VU",
-  "83ruHwNrk7dd9MY837GfKi",
-  "0d31616c-e304-4332-aec2-540ee6a91781",
   "2caf9e3c-49ad-4b7a-9796-da1af7496b29",
   "https://www.eurogamer.net/battlefield-call-of-duty-sam-cooper-byron-beede-live-service",
   "xTSY9qGhfXuxdFacFCQfyL",
@@ -2999,10 +2996,12 @@
   "8a2b5a72-63a0-47d9-a62f-6cb0a4d14c09",
   "https://www.pushsquare.com/#article-210653",
   "https://www.nintendolife.com/#article-211117",
-  "https://www.nintendolife.com/#article-211116"
+  "https://www.nintendolife.com/#article-211116",
+  "https://www.gamespress.com/New-Years-release-psychological-horror-game-The-Evil-in-Our-Bed-is-out",
+  "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-415",
+  "https://www.nintendolife.com/#article-211118"
  ],
  "titles": [
-  "Триумф Flat2VR в Мельбурне",
   "Главный по тачдаунам",
   "Новый бой начинается",
   "Новый год — новые аномалии в Зоне",
@@ -3021,7 +3020,8 @@
   "Чемоданы собраны, курс на Лас-Вегас",
   "Взгляд в будущее PlayStation",
   "Аниме-драки возвращаются",
-  "Вторая жизнь для денпа-человечков"
+  "Вторая жизнь для денпа-человечков",
+  "LEGO Stars Wars заглянет на преемника Switch?"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2027-01-02T06:46:00.750788+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>LEGO Stars Wars заглянет на преемника Switch?</b>\n\nВ магазинах GameStop заметили физические боксы и открыли предзаказы на LEGO Star Wars: The Skywalker Saga для пока еще не анонсированной консоли Switch 2. Никаких официальных деталей о дате выхода, ценнике или улучшениях пока нет, но инсайд выглядит интригующе.\n\n#Nintendo #релиз\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/d58ca5a51f089/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.nintendolife.com/d58ca5a51f089/1280x720.jpg"
+    ]
+   },
+   "ts": "2027-01-02T08:15:59.307777+00:00",
    "tries": 0
   }
  ],
