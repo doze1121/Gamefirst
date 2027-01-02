@@ -1,10 +1,5 @@
 {
  "ids": [
-  "Hujyk2dhitPJmdjp8cBK3c",
-  "sEY2jh2wqybsGQgXbtsuc8",
-  "kJmwP4yqqc6svgfSganhHJ",
-  "https://www.eurogamer.net/craig-houston-layoff-treyarch-call-of-duty-layoffs",
-  "https://www.gematsu.com/?p=1088369",
   "https://www.rockpapershotgun.com/intel-are-being-sued-for-misleading-investors-about-a-massive-glut-of-unwanted-pc-inventory-thanks-to-ai-fuelled-price-hikes",
   "w6WRh96mj3a5QKeYvVrPqb",
   "3iea8GwSxgdpEPtPGdvij9",
@@ -2999,10 +2994,14 @@
   "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
   "https://www.nintendolife.com/#article-211098",
   "https://www.nintendolife.com/#article-210736",
-  "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027"
+  "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
+  "b255c2fd-73ca-4d66-b252-44f00f8e403c",
+  "S4jdw9TPm3rCAiCQ56UjxF",
+  "FkRXiEA3vjnm5Stjkh45sm",
+  "https://www.nintendolife.com/#article-199251",
+  "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals"
  ],
  "titles": [
-  "В ожидании камбэка Windows",
   "Мелодии из детства зазвучат вновь",
   "Симфонии нового поколения",
   "Вторая жизнь отмененного стелса",
@@ -3021,7 +3020,8 @@
   "LEGO Stars Wars заглянет на преемника Switch?",
   "Пора готовиться к приходу нового агента 007",
   "Планы на долгие выходные",
-  "Игры как топливо для суперразума"
+  "Игры как топливо для суперразума",
+  "Первые самурайские и духовные приключения года"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2027-01-02T12:45:56.055821+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Первые самурайские и духовные приключения года</b>\n\nSony выкатила январскую подборку PS Plus для подписчиков сервиса. В первый месяц 2027 года геймеров ждут сказочные приключения в Kena: Bridge of Spirits и самурайские баталии в Ghost of Yōtei Legends.\n\n#новости #PlayStation\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/Ghost-of-Yotei-Legends-trailer-screenshot-showing-an-enemy-with-snakes-coming-from-their-face.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://assetsio.gnwcdn.com/Ghost-of-Yotei-Legends-trailer-screenshot-showing-an-enemy-with-snakes-coming-from-their-face.jpg?width=690&quality=85&format=jpg&auto=webp"
+    ]
+   },
+   "ts": "2027-01-02T14:15:56.375139+00:00",
    "tries": 0
   }
  ],
