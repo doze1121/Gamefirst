@@ -1,11 +1,5 @@
 {
  "ids": [
-  "2caf9e3c-49ad-4b7a-9796-da1af7496b29",
-  "https://www.eurogamer.net/battlefield-call-of-duty-sam-cooper-byron-beede-live-service",
-  "xTSY9qGhfXuxdFacFCQfyL",
-  "https://www.nintendolife.com/#article-209078",
-  "https://www.eurogamer.net/umamusume-dev-seven-new-games-2030",
-  "https://www.rockpapershotgun.com/the-sunday-papers-836",
   "https://www.pushsquare.com/#article-209135",
   "https://www.nintendolife.com/#article-209165",
   "5PajJphaKuV6petDXnW4z8",
@@ -2999,10 +2993,15 @@
   "https://www.nintendolife.com/#article-211116",
   "https://www.gamespress.com/New-Years-release-psychological-horror-game-The-Evil-in-Our-Bed-is-out",
   "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-415",
-  "https://www.nintendolife.com/#article-211118"
+  "https://www.nintendolife.com/#article-211118",
+  "https://www.gamespress.com/Language-Learning-Adventure-Word-on-the-Street-Launches-on-the-Epic-Ga",
+  "https://www.gamespress.com/Rivet-Rascals-adds-Japanese-narration-to-its-60-mission-iPhone-and-iPa",
+  "https://www.gamespress.com/BLOODPULSE-REVEALED-ONE-TINY-CREATURE-FEROCIOUS-BOSSES-AND-A-BLOOD-MOO",
+  "https://www.gamespress.com/World-Elite-Soccer-the-free-browser-football-manager-running-since-the",
+  "https://www.gamespress.com/Hunmo-reveals-Snake-Up-gameplay-ahead-of-January-4-launch-on-Steam-PT",
+  "https://www.pushsquare.com/#article-210750"
  ],
  "titles": [
-  "Главный по тачдаунам",
   "Новый бой начинается",
   "Новый год — новые аномалии в Зоне",
   "В ожидании камбэка Windows",
@@ -3021,7 +3020,8 @@
   "Взгляд в будущее PlayStation",
   "Аниме-драки возвращаются",
   "Вторая жизнь для денпа-человечков",
-  "LEGO Stars Wars заглянет на преемника Switch?"
+  "LEGO Stars Wars заглянет на преемника Switch?",
+  "Пора готовиться к приходу нового агента 007"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2027-01-02T08:15:59.307777+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Пора готовиться к приходу нового агента 007</b>\n\nКоманда Push Square открыла первый уик-энд 2027 года традиционным вопросом о планах на выходные. Редакция портала продолжает рубрику, которая выходит уже больше десяти лет. Например, Грэм Банас решил наконец закрыть гештальт и пройти 007 First Light в ожидании следующей игры про Джеймса Бонда.\n\n#индустрия\n\n🎮 Первый игровой",
+   "image": "https://images.pushsquare.com/ca39f29dfd489/1280x720.jpg",
+   "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.pushsquare.com/ca39f29dfd489/1280x720.jpg"
+    ]
+   },
+   "ts": "2027-01-02T09:38:07.558088+00:00",
    "tries": 0
   }
  ],
