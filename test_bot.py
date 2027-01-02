@@ -1,11 +1,13 @@
 import os
 import unittest
+import tempfile
 from datetime import datetime, timezone
 from unittest.mock import Mock, patch
 
 os.environ.setdefault("TELEGRAM_TOKEN", "test-token")
 os.environ.setdefault("TELEGRAM_CHANNEL", "@test")
 import bot
+import video
 
 BROKEN = "<b>Конец сказки для NIKKE</b>\n\nВ GODDESS OF VICTORY: NIKKE стартовало новогоднее обновление с трогательным сюжетным собы"
 VALID = "<b>Новогоднее обновление</b>\n\nВ NIKKE стартовало новое сюжетное событие.\n\n#новости"
@@ -75,6 +77,31 @@ class PostIntegrityTests(unittest.TestCase):
         with patch.object(bot, "GEMINI_KEY", "fake"), patch.object(bot, "pick_gemini_model", return_value="primary"), patch.object(bot.time, "sleep"), patch.object(bot.requests, "post", return_value=response("SKIP")) as post:
             self.assertIsNone(bot.rewrite("title", "source", "test", False, []))
             self.assertEqual(post.call_count, 1)
+
+
+class OwnerVideoMetadataTests(unittest.TestCase):
+    def test_tiktok_caption_uses_title_and_tags_without_shorts(self):
+        data = {"yt_title": "Новая игра удивила фанатов #Shorts", "screen_title": "Новая игра",
+                "hashtags": ["#игры", "#Shorts", "#новости", "#ИГРЫ"]}
+        self.assertEqual(video.tiktok_caption(data), "Новая игра удивила фанатов #игры #новости")
+
+    def test_caption_without_hashtags(self):
+        self.assertEqual(video.tiktok_caption({"yt_title": "Анонс #SHORTS", "screen_title": "Анонс"}), "Анонс")
+
+    def test_owner_message_keeps_youtube_and_source_and_adds_tiktok(self):
+        data = {"yt_title": "Анонс игры #Shorts", "screen_title": "Анонс",
+                "description": "Подробности анонса.", "hashtags": ["#игры", "#новости"],
+                "source_video_title": "Трейлер", "source_video_url": "https://example.com/trailer"}
+        with tempfile.NamedTemporaryFile() as short, patch.object(video, "OWNER_ID", "123"), patch.object(video.requests, "post", return_value=Mock(ok=True)) as post:
+            self.assertTrue(video.send_to_owner(short.name, data))
+        self.assertEqual(post.call_count, 2)
+        message = post.call_args.kwargs["data"]["text"]
+        self.assertIn("YouTube — название:\nАнонс игры #Shorts", message)
+        self.assertIn("YouTube — описание:\nПодробности анонса.", message)
+        self.assertIn("TikTok — название и хэштеги:\nАнонс игры #игры #новости", message)
+        self.assertIn("https://example.com/trailer", message)
+        self.assertNotIn("Instagram", message)
+        self.assertEqual(message.count("Подробности анонса."), 1)
 
 
 if __name__ == "__main__":
