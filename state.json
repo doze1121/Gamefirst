@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.nintendolife.com/#article-209138",
   "qoDrvt9UHnDUsu2aDrz2VU",
   "83ruHwNrk7dd9MY837GfKi",
   "0d31616c-e304-4332-aec2-540ee6a91781",
@@ -2999,10 +2998,10 @@
   "443b8809-d074-4c83-a122-fd2dcc862657",
   "8a2b5a72-63a0-47d9-a62f-6cb0a4d14c09",
   "https://www.pushsquare.com/#article-210653",
-  "https://www.nintendolife.com/#article-211117"
+  "https://www.nintendolife.com/#article-211117",
+  "https://www.nintendolife.com/#article-211116"
  ],
  "titles": [
-  "Последний из могикан",
   "Триумф Flat2VR в Мельбурне",
   "Главный по тачдаунам",
   "Новый бой начинается",
@@ -3021,7 +3020,8 @@
   "Судебный иск на миллионы",
   "Чемоданы собраны, курс на Лас-Вегас",
   "Взгляд в будущее PlayStation",
-  "Аниме-драки возвращаются"
+  "Аниме-драки возвращаются",
+  "Вторая жизнь для денпа-человечков"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2027-01-02T05:16:26.960273+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Вторая жизнь для денпа-человечков</b>\n\nБесплатная ролевая игра The New Denpa Men, чьи серверы закрылись в прошлом месяце, неожиданно получит офлайн-версию. Разработчики из Genius Sonority подтвердили, что трудятся над автономным изданием проекта для Switch.\n\n#Nintendo #анонс\n\n🎮 Первый игровой",
+   "image": "https://images.nintendolife.com/3b784f0dc53d7/1280x720.jpg",
+   "link": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://images.nintendolife.com/3b784f0dc53d7/1280x720.jpg"
+    ]
+   },
+   "ts": "2027-01-02T06:46:00.750788+00:00",
    "tries": 0
   }
  ],
