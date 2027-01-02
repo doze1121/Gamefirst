@@ -1,7 +1,5 @@
 {
  "ids": [
-  "5PajJphaKuV6petDXnW4z8",
-  "https://www.eurogamer.net/blade-runner-2099-triple-a-talks",
   "Hujyk2dhitPJmdjp8cBK3c",
   "sEY2jh2wqybsGQgXbtsuc8",
   "kJmwP4yqqc6svgfSganhHJ",
@@ -2999,10 +2997,11 @@
   "https://www.gamespress.com/Hunmo-reveals-Snake-Up-gameplay-ahead-of-January-4-launch-on-Steam-PT",
   "https://www.pushsquare.com/#article-210750",
   "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
-  "https://www.nintendolife.com/#article-211098"
+  "https://www.nintendolife.com/#article-211098",
+  "https://www.nintendolife.com/#article-210736",
+  "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027"
  ],
  "titles": [
-  "Новый год — новые аномалии в Зоне",
   "В ожидании камбэка Windows",
   "Мелодии из детства зазвучат вновь",
   "Симфонии нового поколения",
@@ -3021,7 +3020,8 @@
   "Вторая жизнь для денпа-человечков",
   "LEGO Stars Wars заглянет на преемника Switch?",
   "Пора готовиться к приходу нового агента 007",
-  "Планы на долгие выходные"
+  "Планы на долгие выходные",
+  "Игры как топливо для суперразума"
  ],
  "queue": [
   {
@@ -3052,6 +3052,21 @@
     ]
    },
    "ts": "2027-01-02T11:16:05.908728+00:00",
+   "tries": 0
+  },
+  {
+   "post": "<b>Игры как топливо для суперразума</b>\n\nГлава Xbox Аша Шарма считает, что главным трендом 2027 года станет вовсе не графика или релизы, а помощь видеоигр в развитии искусственного суперінтеллекта. По её мнению, индустрия сыграет ключевую роль в технологическом прорыве будущего.\n\n#индустрия #Xbox\n\n🎮 Первый игровой",
+   "image": "https://assetsio.gnwcdn.com/asha-sharma-xbox_ETUJlFF.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "link": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
+   "media": {
+    "videos": [],
+    "streams": [],
+    "embeds": [],
+    "images": [
+     "https://assetsio.gnwcdn.com/asha-sharma-xbox_ETUJlFF.jpg?width=690&quality=85&format=jpg&auto=webp"
+    ]
+   },
+   "ts": "2027-01-02T12:45:56.055821+00:00",
    "tries": 0
   }
  ],
