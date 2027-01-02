@@ -1,6 +1,5 @@
 {
  "done": [
-  "2026-12-05 19:00",
   "2026-12-06 12:00",
   "вручную 2026-12-06 12:18",
   "2026-12-06 19:00",
@@ -59,7 +58,8 @@
   "2026-12-31 12:00",
   "2026-12-31 19:00",
   "2027-01-01 12:00",
-  "2027-01-01 19:00"
+  "2027-01-01 19:00",
+  "2027-01-02 12:00"
  ],
  "used": [
   "https://www.pushsquare.com/#article-208542",
@@ -210,15 +210,10 @@
   "https://www.pushsquare.com/#article-211094",
   "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
   "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-  "https://www.nintendolife.com/#article-210736"
+  "https://www.nintendolife.com/#article-210736",
+  "VHK6xGx755Zy8iC4aUsi4e"
  ],
  "topics": [
-  {
-   "ts": "2026-12-14T11:53:00.272952+00:00",
-   "game": "Path of Exile 2",
-   "title": "Path of Exile 2: Один миллион!",
-   "src": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms"
-  },
   {
    "ts": "2026-12-14T16:02:01.227943+00:00",
    "game": "Star Wars: Knights of the Old Republic",
@@ -452,6 +447,12 @@
    "game": "Terranigma",
    "title": "Terranigma на Switch 2 в январе!",
    "src": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027"
+  },
+  {
+   "ts": "2027-01-02T09:01:19.042827+00:00",
+   "game": "Skyblivion",
+   "title": "У Skyblivion появилась дата релиза!",
+   "src": "It's happening! Skyblivion finally has a release date"
   }
  ]
 }
